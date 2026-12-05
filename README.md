@@ -1,46 +1,63 @@
-# Antigravity Pro — 部分源碼 / Partial Source
+# Antigravity Pro
 
-儲存庫：[infycat/android-antigravity-pro](https://github.com/infycat/android-antigravity-pro)
+[简体中文](README.zh-CN.md) · [English](README.en.md)
 
-維護者：[infycat](https://github.com/infycat) · 授權：[Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+**為 Android 打造更完整的 AI 工作介面。**
 
-這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。此儲存庫不提供 APK 下載。**
+多帳戶切換、模型角色配置、可管理的系統提示詞，以及緊湊的專業工作台。
 
-## 公開內容
+[⬇ 前往 Releases](https://github.com/infycat/android-antigravity-pro/releases) · [所有版本與更新紀錄](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
-- 介面：設定元件、系統提示詞編輯器、三頁籤工作台、用量分析、對話操作及 Git／diff 檢視。
-- 測試：settings_ui.test.mjs、pro_workbench_m4.test.mjs、usage_analytics_m3.test.mjs。
-- 完整清單與準備時的雜湊：[r3/PACKAGE_MANIFEST.json](r3/PACKAGE_MANIFEST.json)。程式位於 [r3/source/web](r3/source/web)。
+## 下載與版本
 
-所有九檔程式／測試均保持已核對 r3 的原始位元組。r3/ 目錄完整保存原19檔封裝快照；根目錄只有本首頁、授權／歸屬副本及 Git 排除／換行設定。沒有匯入原專案的 Git 歷史、工作目錄或私人驗收紀錄。
+**正式 APK 尚未發佈。** 本儲存庫是後續正式 APK 的統一下載與版本更新入口；發佈後請在 Releases 的 Assets 下載 `.apk`，不要把 GitHub 的「Source code」ZIP 當成安裝包。目前不提供測試 APK。
 
-## 相依與檢查
+## Pro 有什麼不同？
 
-此快照省略 React／原生 UI 宿主、模型目錄、workspace/task store、usage repository/export、Android bridge、diff worker、登入／Vault、核心及 runtime 實作。它不是可安裝套件，也沒有自動下載相依或啟動服務的腳本。
+- **多帳戶管理** — 在同一應用中管理及切換已登入帳戶，查看各帳戶可取得的方案與模型額度狀態。
+- **系統提示詞管理** — 新增、命名、編輯與啟停提示詞；依模型族群套用專用規則，跨推理等級共用，並可疊加全局提示詞。相同模型的專用規則設有衝突提示。
+- **升級介面** — 統一選單、按鈕、模型圖示與緊湊間距，兼顧橫向大畫面與窄屏；提供明暗外觀與可開關的季節飄雪、積雪及霜花效果。
+- **Orchestrator 角色配置** — 分別選擇架構師與工程師可用的模型及推理等級，工程師以最低支援等級作為初始預設。實際可選模型依帳戶服務權益決定。
+- **用量分析** — 查看可取得的最近 7 天／30 天歷史用量、每日總量及模型明細；同模型的不同推理等級合併統計。歷史 token 用量與服務端剩餘額度是不同資料。
+- **專業工作台** — 工作區、任務、變更與 Git 三個頁籤集中在主內容區，支援捲動與本機搜尋，減少浮動視窗佔用。
+- **對話整理** — 釘選、封存與封存還原入口，讓日常對話和進行中的工作更容易整理。
+- **執行環境狀態** — 集中呈現 Root／Shizuku 及內建工具鏈狀態，協助定位環境尚未就緒或工具缺漏。
 
-- [相依省略與未執行測試](r3/source/DEPENDENCIES.md)
-- [可執行的純本機檢查](r3/source/CHECKS.md)
-- [檢查結果與限制](r3/CHECK_RESULTS.md)
-- [逐檔來源聲明](r3/source/SOURCE_PROVENANCE.md)
+方案與模型權益由服務提供者決定；本應用不授予付費權益。畫面中的額度只顯示服務端可取得的資料，不將百分比換算為未提供的 token 總額。
 
-從儲存庫根目錄進入 `r3/source` 後，可依 CHECKS.md 使用現有 Node.js（22或更新）執行九檔語法檢查及八個可獨立執行的 SettingsUI 案例。兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。已記錄結果依九檔完全相同的 bytes 沿用；這次公開沒有重建 APK、操作裝置或呼叫模型。
+## 介面預覽
 
-## 私密資料與發佈界線
+以下為開發版本的 MuMu 介面截圖，已使用圖像編輯服務遮蔽頭像、姓名、郵箱、私人提示詞與對話標題。遮蔽處理可能改變局部畫面細節；供功能及外觀預覽，並非正式 APK 驗收證據。
 
-不含 .so／APK／core／runtime／抽取桌面 bundle 或圖示、真實帳戶／OAuth 憑證、原提示詞設定／歷史／聊天、簽章材料或私鑰。系統提示詞編輯器的程式碼與測試假資料，不是使用者保存的提示詞或登入資料。
+### 多帳戶管理與額度概覽
 
-本儲存庫只公開這個已審查的部分源碼範圍；不代表完整 APK 的再分發、全部裝置支援、模型服務權益或安全閘門已通過。不得用本儲存庫的授權替未包含的第三方資產提供許可；沒有 Google 官方背書或商標授權的宣稱。
+![多帳戶管理與額度概覽](docs/images/accounts-redacted.png)
 
-r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文，其中「local review」「not uploaded」描述的是歷史準備步驟；本儲存庫現行公開範圍與操作說明以本首頁為準。原始本機 r3 ZIP 的 SHA-256 為 `4edd6ce98b158bcf624833eed68f873a727b475a84c42c3c1251d8bd5d89fcc0`；GitHub 自動產生的源碼 ZIP 含本首頁等檔案，雜湊自然不同，不將兩者混用。
+### 系統提示詞與模型條件管理（私人內容已遮蔽）
 
-## English
+![系統提示詞與模型條件管理（私人內容已遮蔽）](docs/images/system-prompts-redacted.png)
 
-This repository publishes an immutable r3 snapshot of **six client interface modules and three tests** under the included Apache-2.0 LICENSE and NOTICE. It is **partial source, not a standalone Android application or a complete APK build tree**. No APK is published here.
+### 明亮外觀與季節效果
 
-The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. Snapshot documents retain their historical preparation wording; this README describes the public repository.
+![明亮外觀與季節效果](docs/images/appearance-redacted.png)
 
-No native binaries, actual account data, credentials, saved prompts, chats, signing material, private project history, extracted desktop assets or private device evidence are included. Publication of this subset does not clear the complete APK, grant omitted third-party rights or service entitlements, or imply official endorsement.
+## 開源範圍
 
-## 授權與歸屬 / License and attribution
+目前公開 **r3 九檔部分客戶端源碼（六個介面模組、三個測試）**，原始快照保存在 `r3/`。這不是完整 Android 專案，不能單獨建置完整 APK。
 
-保留 [LICENSE](LICENSE)、[NOTICE](NOTICE) 及各檔原有修改聲明。上游來源為 [Antigravity for Android](https://github.com/werdio325-png/antigravity-android)，核對版本與 AI 輔助開發範圍見來源聲明。授權與來源審查限於已識別範圍，不構成對所有未知第三方片段的窮盡原創保證。
+- [部分源碼、相依省略與已執行檢查](docs/PARTIAL_SOURCE.md)
+- [來源聲明](r3/source/SOURCE_PROVENANCE.md)
+- [後續版本發佈方式](docs/RELEASING.md)
+- [Changelog](CHANGELOG.md)
+
+## 回饋與支援
+
+請用 Issues 回報介面或功能問題。附上版本、裝置／Android 版本與重現步驟；截圖請先遮蔽身分與私人內容。
+
+[GitHub Issues](https://github.com/infycat/android-antigravity-pro/issues) · [infycat](https://github.com/infycat)
+
+## 授權與歸屬
+
+已公開程式碼依 LICENSE／NOTICE 提供；未包含的核心、runtime 與其他第三方資產不因此獲得再分發許可。介面預覽中的第三方名稱及標誌用於識別相應服務，不代表官方背書。
+
+[LICENSE](LICENSE) · [NOTICE](NOTICE) · [Upstream](https://github.com/werdio325-png/antigravity-android)

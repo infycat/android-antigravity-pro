@@ -1,0 +1,63 @@
+# Antigravity Pro
+
+[繁體中文](README.md) · [English](README.en.md)
+
+**为 Android 打造更完整的 AI 工作界面。**
+
+多账号切换、模型角色配置、可管理的系统提示词，以及紧凑的专业工作台。
+
+[⬇ 前往 Releases](https://github.com/infycat/android-antigravity-pro/releases) · [所有版本与更新记录](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+
+## 下载与版本
+
+**正式 APK 尚未发布。** 本仓库是后续正式 APK 的统一下载与版本更新入口；发布后请在 Releases 的 Assets 下载 `.apk`，不要把 GitHub 的“Source code”ZIP 当作安装包。目前不提供测试 APK。
+
+## Pro 有什么不同？
+
+- **多账号管理** — 在同一应用中管理及切换已登录账号，查看各账号可取得的方案与模型额度状态。
+- **系统提示词管理** — 新增、命名、编辑与启停提示词；按模型家族应用专用规则，跨推理等级共用，并可叠加全局提示词。同模型的专用规则设有冲突提示。
+- **升级界面** — 统一菜单、按钮、模型图标与紧凑间距，兼顾横向大屏与窄屏；提供明暗外观与可开关的季节飘雪、积雪及霜花效果。
+- **Orchestrator 角色配置** — 分别选择架构师与工程师可用的模型及推理等级，工程师以最低支持等级作为初始默认值。实际可选模型取决于账号服务权益。
+- **用量分析** — 查看可取得的最近 7 天／30 天历史用量、每日总量及模型明细；同模型的不同推理等级合并统计。历史 token 用量与服务端剩余额度是不同数据。
+- **专业工作台** — 工作区、任务、变更与 Git 三个页签集中在主内容区，支持滚动与本地搜索，减少浮动窗口占用。
+- **对话整理** — 置顶、归档与归档还原入口，让日常对话和进行中的工作更容易整理。
+- **执行环境状态** — 集中呈现 Root／Shizuku 及内置工具链状态，帮助定位环境未就绪或工具缺失。
+
+方案与模型权益由服务提供者决定；本应用不授予付费权益。界面中的额度只显示服务端可取得的数据，不将百分比换算为未提供的 token 总额。
+
+## 界面预览
+
+以下为开发版本的 MuMu 界面截图，已使用图像编辑服务遮蔽头像、姓名、邮箱、私人提示词与对话标题。遮蔽处理可能改变局部画面细节；供功能及外观预览，并非正式 APK 验收证据。
+
+### 多账号管理与额度概览
+
+![多账号管理与额度概览](docs/images/accounts-redacted.png)
+
+### 系统提示词与模型条件管理（私人内容已遮蔽）
+
+![系统提示词与模型条件管理（私人内容已遮蔽）](docs/images/system-prompts-redacted.png)
+
+### 明亮外观与季节效果
+
+![明亮外观与季节效果](docs/images/appearance-redacted.png)
+
+## 开源范围
+
+目前公开 **r3 九个部分客户端源码文件（六个界面模块、三个测试）**，原始快照保存在 `r3/`。这不是完整 Android 项目，不能单独构建完整 APK。
+
+- [部分源码、依赖省略与已执行检查](docs/PARTIAL_SOURCE.md)
+- [来源声明](r3/source/SOURCE_PROVENANCE.md)
+- [后续版本发布方式](docs/RELEASING.md)
+- [Changelog](CHANGELOG.md)
+
+## 反馈与支持
+
+请用 Issues 报告界面或功能问题。附上版本、设备／Android 版本与复现步骤；截图请先遮蔽身份与私人内容。
+
+[GitHub Issues](https://github.com/infycat/android-antigravity-pro/issues) · [infycat](https://github.com/infycat)
+
+## 许可与归属
+
+已公开代码按 LICENSE／NOTICE 提供；未包含的核心、runtime 与其他第三方资产不因此获得再分发许可。界面预览中的第三方名称及标志用于识别相应服务，不代表官方背书。
+
+[LICENSE](LICENSE) · [NOTICE](NOTICE) · [Upstream](https://github.com/werdio325-png/antigravity-android)

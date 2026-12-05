@@ -1,0 +1,63 @@
+# Antigravity Pro
+
+[繁體中文](README.md) · [简体中文](README.zh-CN.md)
+
+**A more complete AI workspace for Android.**
+
+Multiple accounts, configurable model roles, managed system prompts and a compact professional workbench.
+
+[⬇ Open Releases](https://github.com/infycat/android-antigravity-pro/releases) · [All versions and release notes](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+
+## Downloads and versions
+
+**No official APK has been released yet.** This repository will be the central download and update location for official APKs. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer. Test APKs are not distributed here.
+
+## What makes it Pro?
+
+- **Multiple accounts** — Manage and switch between signed-in accounts in one app, with available plan and model quota status for each account.
+- **System prompt management** — Create, name, edit and enable prompt profiles. Apply one dedicated rule per model family across reasoning levels, combine it with global prompts, and receive a warning for conflicting dedicated rules.
+- **Refined interface** — Consistent menus, buttons, model icons and compact spacing for wide and narrow layouts. Light and dark themes include optional seasonal snow, accumulation and frost effects.
+- **Orchestrator roles** — Choose available architect and engineer models and their reasoning levels separately. The engineer starts at the lowest supported level. Model availability depends on the account’s service entitlements.
+- **Usage analytics** — Explore available 7-day and 30-day history, daily totals and model details. Reasoning levels of the same model are grouped together. Historical token usage and remaining service quota are separate measurements.
+- **Professional workbench** — Workspace, Tasks and Changes & Git tabs occupy the main content area, with scrolling and local search instead of another floating window.
+- **Conversation organization** — Pin, archive and restore archived conversations to organize daily chats and ongoing work.
+- **Execution environment status** — Inspect Root, Shizuku and bundled toolchain status to identify missing tools or an environment that is not ready.
+
+Plans and model entitlements are controlled by the service provider; this app does not grant paid access. Quota displays use available server data and do not infer an undisclosed token total from a percentage.
+
+## Interface previews
+
+These are MuMu development-build screenshots, privacy-masked using an image editing service. Avatars, names, email addresses, private prompts and conversation titles have been concealed. Editing may affect local visual details; these are feature previews, not official APK acceptance evidence.
+
+### Multiple accounts and quota overview
+
+![Multiple accounts and quota overview](docs/images/accounts-redacted.png)
+
+### System prompts and model conditions (private content concealed)
+
+![System prompts and model conditions (private content concealed)](docs/images/system-prompts-redacted.png)
+
+### Light appearance and seasonal effects
+
+![Light appearance and seasonal effects](docs/images/appearance-redacted.png)
+
+## Partial open source
+
+The public **r3 subset contains nine client source/test files: six interface modules and three tests**. The original snapshot remains under `r3/`. This is not a complete Android project and cannot build the full APK on its own.
+
+- [Partial source, omitted dependencies and recorded checks](docs/PARTIAL_SOURCE.md)
+- [Source provenance](r3/source/SOURCE_PROVENANCE.md)
+- [Future release process](docs/RELEASING.md)
+- [Changelog](CHANGELOG.md)
+
+## Feedback and support
+
+Report UI and feature issues through Issues. Include the version, device/Android version and reproduction steps; conceal identity and private content in screenshots.
+
+[GitHub Issues](https://github.com/infycat/android-antigravity-pro/issues) · [infycat](https://github.com/infycat)
+
+## License and attribution
+
+Published code is provided under LICENSE/NOTICE. This does not grant redistribution rights for omitted core, runtime or other third-party assets. Third-party names and marks in interface previews identify the corresponding services and do not imply official endorsement.
+
+[LICENSE](LICENSE) · [NOTICE](NOTICE) · [Upstream](https://github.com/werdio325-png/antigravity-android)
