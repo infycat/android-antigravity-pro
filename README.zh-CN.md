@@ -10,7 +10,7 @@
 
 ## 下载与版本
 
-**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。此 APK 已附加到 [GitHub Release 草稿](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-a40d63d66ffceaf45ec2)，但草稿尚未发布，因此附件暂不可公开下载；正式 APK 尚未公开发布。发布后请从 Releases 的 Assets 下载 `.apk`，不要把 GitHub 的“Source code”ZIP 当成安装包。
+**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。此 APK 已附加到 [GitHub Release 草稿](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-848cba1644caf96775d6)，但草稿尚未发布，因此附件暂不可公开下载；正式 APK 尚未公开发布。发布后请从 Releases 的 Assets 下载 `.apk`，不要把 GitHub 的“Source code”ZIP 当成安装包。
 
 ## Pro 有什么不同？
 
