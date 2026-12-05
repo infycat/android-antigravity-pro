@@ -7,11 +7,11 @@
 
 2a78213e, covered by the existing MuMu zero-generation acceptance, is now the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The APK is attached to an unpublished GitHub release draft, so it is not publicly downloadable. Locale-aware quota-failover labels/accessibility text, desktop/narrow layouts and cold-restart checks are included in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and public release gates remain open.
 
-## 2026-12-06 Documentation / 文件更新
+## 2026-12-06 Documentation / 文件更新（當時狀態，歷史紀錄）
 
-補充三語Orchestrator官方與本地角色差異、Android有無Root目標與實際API／ABI邊界、產品使用指南、Mermaid腦圖／架構／提示詞與額度切換流程。只更新文件，APK仍為2.5.0/e00a36a5草稿，沒有新增產品驗收或解除公開閘門。
+當時補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。後續候選與固定基準請以本檔最新 2a78213e 項目和 README 為準。
 
-Expanded native/local Orchestrator, rooted/non-rooted Android coverage, usage guidance and Mermaid diagrams. Documentation only; no APK/version or release-clearance change.
+This earlier documentation-only entry is historical. Refer to the latest 2a78213e entry above for the current local baseline and draft status.
 
 # Changelog
 
