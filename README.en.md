@@ -10,7 +10,7 @@ Multiple accounts, configurable model roles, managed system prompts and a compac
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). This APK is attached to the [GitHub release draft](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-a40d63d66ffceaf45ec2), but the draft is unpublished, so its asset is not a public download. No official APK has been publicly released. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer.
+**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). This APK is attached to the [GitHub release draft](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-848cba1644caf96775d6), but the draft is unpublished, so its asset is not a public download. No official APK has been publicly released. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 
