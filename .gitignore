@@ -1,0 +1,26 @@
+# Defense in depth; publication still uses an exact file allowlist.
+*.apk
+*.aab
+*.so
+*.dex
+*.class
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.agybak
+.env
+.env.*
+**/accounts*.json
+**/system-prompts*.json
+**/oauth*.json
+**/*token*.json
+.private/
+.aws/
+.codex/
+.cursor/
+node_modules/
+build/
+dist/
+__pycache__/

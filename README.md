@@ -1,5 +1,7 @@
 # Antigravity Pro — 部分源碼 / Partial Source
 
+儲存庫：[infycat/android-antigravity-pro](https://github.com/infycat/android-antigravity-pro)
+
 維護者：[infycat](https://github.com/infycat) · 授權：[Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。此儲存庫不提供 APK 下載。**

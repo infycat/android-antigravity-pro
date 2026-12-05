@@ -1,0 +1,2 @@
+# Preserve the reviewed snapshot bytes, including historical CRLF.
+* -text

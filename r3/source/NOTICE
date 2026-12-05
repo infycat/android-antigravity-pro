@@ -1,0 +1,37 @@
+Antigravity Pro client-source subset
+Maintained by infycat.
+
+Based on Antigravity for Android:
+https://github.com/werdio325-png/antigravity-android
+The upstream repository declares Apache License 2.0. Preserve its applicable
+copyright, license and attribution notices in distributed source and derivatives.
+See LICENSE. This notice does not claim ownership of Google or other third-party
+software, branding, models, services or assets.
+
+Omitted upstream core/runtime binaries and extracted desktop UI/media are not
+licensed or authorized for redistribution by this notice. Before distributing
+the complete APK, review each packaged asset and include its actual required
+license, notice and corresponding-source arrangements. This source subset is
+not a completed whole-product SBOM or a complete third-party license clearance.
+
+The optional client-derivative-v1 source export adds a fixed file-level
+modification notice to supported source formats. Original attribution and license
+text are retained. SOURCE_EXPORT.json records sourceSHA256 for the reviewed
+private input and sha256 for each delivered copy; no native binary grant follows
+from this preparation notice.
+
+Nine-file conservative subset clarification (2026-12-05)
+
+The selected project-specific source additions and modifications in the six
+interface modules and three tests use Apache License 2.0 (see LICENSE), with
+applicable upstream attribution retained above. Source creation and changes
+include AI assistance for infycat's project requirements. See SOURCE_PROVENANCE.md
+for the per-file record and review limitations. This is not a claim that all
+lines were manually authored by infycat or that unidentified third-party
+material is licensed by this statement.
+
+This copy uses client-derivative-v1 modification notices. It contains neither
+the complete application nor omitted core/runtime/desktop/media components.
+No rights to those components, model-service entitlements, trademarks or official
+endorsement are granted by this subset. It remains a local publication candidate;
+no upload or public release was performed by the preparation task.

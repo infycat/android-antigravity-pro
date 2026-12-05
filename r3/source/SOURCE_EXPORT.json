@@ -1,0 +1,121 @@
+{
+  "status": "PASS_SOURCE_EXPORT_WITH_MODIFICATION_NOTICES_NOT_RELEASE_APPROVAL",
+  "modificationNotices": "client-derivative-v1",
+  "schemaVersion": 1,
+  "mode": "partial-source-review",
+  "files": [
+    {
+      "path": "CHECKS.md",
+      "sourcePath": "CHECKS.md",
+      "sourceSHA256": "d25080d8a1d52a3805003ebc9f3c648bc866b170fb8acd38ff68bde9c96e0f6e",
+      "bytes": 2316,
+      "sha256": "f5c8badd099635baf89abbfe11ad133e72849db2ec7b4e1352ae43fa00bdb737"
+    },
+    {
+      "path": "DEPENDENCIES.md",
+      "sourcePath": "DEPENDENCIES.md",
+      "sourceSHA256": "95fac83424407e35b6851af44e4d752bcc02a73952f52906b4b47acf6c73a23e",
+      "bytes": 3316,
+      "sha256": "ea548414968afbd7af0fa239afcd043a6f4631826bc54b55b9aa9e440939978d"
+    },
+    {
+      "path": "LICENSE",
+      "sourcePath": "LICENSE",
+      "sourceSHA256": "8d8d2cf79af9a91ef15495930c25a28072ba50ddac622be2194de5ee30896e88",
+      "bytes": 10340,
+      "sha256": "8d8d2cf79af9a91ef15495930c25a28072ba50ddac622be2194de5ee30896e88"
+    },
+    {
+      "path": "NOTICE",
+      "sourcePath": "NOTICE",
+      "sourceSHA256": "59e2be303fb9db0d299da02e093d599c0f29ca40e413c260101814a967b55d1d",
+      "bytes": 2137,
+      "sha256": "59e2be303fb9db0d299da02e093d599c0f29ca40e413c260101814a967b55d1d"
+    },
+    {
+      "path": "README.md",
+      "sourcePath": "README.md",
+      "sourceSHA256": "fd0bc677ad96a07d8d93aa3979b56c4fe6d4a321b146b115bc2aff1f26d38bb4",
+      "bytes": 2664,
+      "sha256": "8e9c80bbdcbd74054ce50545f60c163142294bc886425ef9451f747f6905ac5c"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.md",
+      "sourcePath": "SOURCE_PROVENANCE.md",
+      "sourceSHA256": "3f729a730af88f9368e7242a2b840e4cba0b92f1802520d2cf0a0ee5582bc11e",
+      "bytes": 4949,
+      "sha256": "868deb77cc048044c539c45093e1edf6cfda173dc63390ad92a38f147c55f884"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/conversation_actions.js",
+      "sourcePath": "web/src/patches/web_optimizations/conversation_actions.js",
+      "sourceSHA256": "f6442b4f7f197743249a4c53f6890c1f4e7fe9a22e3840eaa5388d9ccb31d9b3",
+      "bytes": 1855,
+      "sha256": "b6f56eeb0de5ae50c472a12e3c364553cea3e142e1dbcdc7c5b10c8c877083d3"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/pro_workbench.js",
+      "sourcePath": "web/src/patches/web_optimizations/pro_workbench.js",
+      "sourceSHA256": "80e58107ca73789c6651bd7705ac6179cd9c083af6e106deb01c1412e4bac476",
+      "bytes": 38527,
+      "sha256": "324a5b8cc4a09e207127548542679cf18df9feb60d8493d91e2b169e6ae90b23"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/settings_ui.js",
+      "sourcePath": "web/src/patches/web_optimizations/settings_ui.js",
+      "sourceSHA256": "c581066a99b4bb5620150b51e1de1dd98308cf217c31b4c0774b13b3124d7eb7",
+      "bytes": 36968,
+      "sha256": "1581da7565a813586b0a027fd4ab8e32338afe23957c64f8953e33dc9b13dc73"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/system_prompts.js",
+      "sourcePath": "web/src/patches/web_optimizations/system_prompts.js",
+      "sourceSHA256": "80d11a798030b29a9a4ae509b8fa9ede05951be834651fd02f56d51e06c8a7e0",
+      "bytes": 87536,
+      "sha256": "d8f717f023b705ad5d719b8ea970672dea1071b25039daa2fe9e6c151f5aee2c"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/usage_analytics.js",
+      "sourcePath": "web/src/patches/web_optimizations/usage_analytics.js",
+      "sourceSHA256": "b1b408315e04d2d6f3deb49920281ccd9afa118c9f9c209d15ef5d28f06f59e0",
+      "bytes": 49612,
+      "sha256": "c19a7b512e03eec1cf4cd36a5cce5a501e529e1bdd596af0972235c7b93cce7f"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/workbench_diff_git.js",
+      "sourcePath": "web/src/patches/web_optimizations/workbench_diff_git.js",
+      "sourceSHA256": "c43f3a56da67caf0e68720d750f2a87accc99e596d0fbd34be34d14b67e51a94",
+      "bytes": 36972,
+      "sha256": "5b85dc49acef844525615df322c89504378a745db7305b1503fb9b8bf0f48af4"
+    },
+    {
+      "path": "web/tests/pro_workbench_m4.test.mjs",
+      "sourcePath": "web/tests/pro_workbench_m4.test.mjs",
+      "sourceSHA256": "69d3a8848b34ec5c8781ab18629d78e4cbd6672e30a3208b639c48431d33113b",
+      "bytes": 35684,
+      "sha256": "a3ff7b1d19c3f9f5d8860f140452bc18f7140a2da18871095d7e8de8224d98a3"
+    },
+    {
+      "path": "web/tests/settings_ui.test.mjs",
+      "sourcePath": "web/tests/settings_ui.test.mjs",
+      "sourceSHA256": "b748831f020501bb966895100a0901aa21755bc8bbc82fbde8a73dc730553822",
+      "bytes": 18323,
+      "sha256": "65ae422e22d0fe935d7778db3e04422edb6b7b3ad85e878520c6565c644eca9d"
+    },
+    {
+      "path": "web/tests/usage_analytics_m3.test.mjs",
+      "sourcePath": "web/tests/usage_analytics_m3.test.mjs",
+      "sourceSHA256": "a90c5b6f6019fce3539dc7fa9a51e95e197bd2c9b26b456c293b280140304987",
+      "bytes": 29495,
+      "sha256": "fc1bc86977cb0af8eb9dbf21dc9de9484ea497bb73b3236dc4e195a37e648c2d"
+    }
+  ],
+  "containsGitHistory": false,
+  "containsNativeBinaries": false,
+  "published": false,
+  "limitations": [
+    "Pattern scan is not an exhaustive secret detector",
+    "Per-component ownership/license review and full APK acceptance remain independent gates",
+    "This partial source export does not contain upstream core/runtime or extracted desktop assets"
+  ]
+}

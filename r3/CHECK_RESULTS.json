@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_SOURCE_PACKAGE_CHECKS_WITH_REUSED_CODE_TEST_EVIDENCE",
+  "scope": "nine-file independent partial-source r3; not the complete APK",
+  "sourceManifestPath": "source/SOURCE_EXPORT.json",
+  "sourceManifestSHA256": "b83bbdb3e97934a13577f16a6b80c6fa551ecc0a68c94c883898f4a831d0be4d",
+  "sourcePayloadFiles": 15,
+  "sourceFilesIncludingManifest": 16,
+  "codeAndTestFiles": 9,
+  "sourceOriginKnownGaps": 0,
+  "license": "Apache-2.0 with retained NOTICE",
+  "sourceProvenance": "source/SOURCE_PROVENANCE.md",
+  "currentPackageChecks": [
+    "Exact approved source inventory",
+    "All payload SHA-256 values",
+    "No indirect or extra source inputs",
+    "Known-secret and private-path patterns: no match",
+    "Original LICENSE unchanged; prior NOTICE preserved plus scope clarification",
+    "All nine code/test payloads byte-identical to retained r2",
+    "ZIP exact member set, every member content/hash, regular-file attributes and CRC",
+    "Source inputs and protected39 unchanged after packaging"
+  ],
+  "codeTests": {
+    "evidence": "Previously executed r2 source-only checks, reused by exact nine-file payload equality; not rerun for packaging",
+    "syntaxFilesPassed": 9,
+    "settingsCasesPassed": 8,
+    "settingsIntegrationCasesNotRun": [
+      "patch_main.py passes ...",
+      "site-wide WebView 110 CSS scan ..."
+    ],
+    "unavailableSuiteFiles": [
+      "web/tests/pro_workbench_m4.test.mjs",
+      "web/tests/usage_analytics_m3.test.mjs"
+    ],
+    "omittedTestsCountAsPassed": false
+  },
+  "limits": [
+    "No full-APK buildability or Android/model validation is claimed.",
+    "Bounded provenance/secret-pattern review is not an exhaustive originality or unknown-secret warranty.",
+    "No automatic permission for omitted third-party components, services, branding or endorsement."
+  ],
+  "nodeTestsRerun": false,
+  "apkBuilt": false,
+  "deviceOperations": 0,
+  "modelRequests": 0,
+  "baselinePromoted": false,
+  "uploaded": false,
+  "published": false
+}
