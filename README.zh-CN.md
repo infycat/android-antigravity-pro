@@ -43,6 +43,16 @@
 
 ![明亮外观与季节效果](docs/images/appearance-redacted.png)
 
+## 使用与功能详解
+
+- [产品指南：账号、官方／本地 Orchestrator、提示词与工作台](docs/PRODUCT_GUIDE.md)
+- [Android、ABI、Root／Shizuku与验证范围](docs/COMPATIBILITY.md)
+- [架构、脑图、提示词与额度切换流程](docs/ARCHITECTURE.md)
+
+**Pro是Android客户端增强，不等于服务端Pro订阅。** 官方Orchestrator通常面向符合正式付费Pro或以上权益的账号，以后端实际可用性为准，可用时使用官方原生流程。其他有可用模型的方案可配置本地架构师／工程师，不解锁付费模型；首次工程师采用最低可用推理等级，已有配置保留，相同enum阻止保存。
+
+**目标覆盖有Root和无Root的Android设备**，不限定模拟器。当前最低Android7.0／API24，仍受核心ABI、WebView和ROM约束；主要已有验收是MuMu／API35，不能宣称所有设备已实测。Root／Shizuku仅用于额外系统操作。
+
 ## 开源范围
 
 新增 [r4 额度切换增量四档源码／测试](r4/README.md)，原 r3 快照保持不变。

@@ -43,6 +43,16 @@ New **automatic account switching and resume on quota exhaustion** toggle (off b
 
 ![Light appearance and seasonal effects](docs/images/appearance-redacted.png)
 
+## Usage and detailed documentation
+
+- [Product guide: accounts, native/local Orchestrator, prompts and workbench](docs/PRODUCT_GUIDE.md)
+- [Android, ABI, Root/Shizuku and verified coverage](docs/COMPATIBILITY.md)
+- [Architecture, mind map, prompt routing and quota failover](docs/ARCHITECTURE.md)
+
+**Pro means an enhanced Android client, not a backend Pro subscription.** Official Orchestrator generally serves eligible paid Pro-or-higher accounts, subject to actual server availability; use its native route when available. Other plans with enabled regular models may configure local architect/engineer roles without unlocking paid models. A new engineer configuration uses the lowest available effort; existing choices are preserved and identical role enums are rejected.
+
+**The product targets rooted and non-rooted Android devices**, not emulators alone. The current minimum is Android7.0/API24; core ABI, WebView and ROM requirements still apply. Existing evidence is primarily MuMu/API35 and does not establish all-device validation. Root/Shizuku only add optional privileged system operations.
+
 ## Partial open source
 
 New: [r4 quota-failover source and tests](r4/README.md), containing two original implementations and two test files. The original r3 snapshot remains unchanged.

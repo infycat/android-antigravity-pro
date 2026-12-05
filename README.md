@@ -43,6 +43,16 @@
 
 ![明亮外觀與季節效果](docs/images/appearance-redacted.png)
 
+## 使用與功能詳解
+
+- [產品使用指南：帳戶、官方／本地 Orchestrator、提示詞、工作台、用量與通知](docs/PRODUCT_GUIDE.md)
+- [Android 系統、ABI、Root／Shizuku與已驗證範圍](docs/COMPATIBILITY.md)
+- [架構圖、功能腦圖、提示詞與額度切換流程](docs/ARCHITECTURE.md)
+
+**這個 Pro 是 Android 客戶端升級，不等同服務端 Pro 訂閱。** 官方 Orchestrator 通常供符合正式付費 Pro 或以上權益的帳戶使用，以服務端實際可用性為準；可用時直接使用官方原生流程。其他仍有可用模型的方案，可使用本地架構師／工程師角色配置，不解鎖付費模型。工程師初次配置採最低可用推理等級，既有配置保留；兩角色相同 enum 會被阻擋。
+
+**Android 支援目標包含有 Root 和無 Root 裝置**，不是只支援模擬器。當前APK最低Android7.0／API24；核心ABI、WebView及ROM仍有要求，既有主要驗收是MuMu／API35，不能宣稱全部裝置已驗證。Root／Shizuku只影響額外系統工具權限。
+
 ## 開源範圍
 
 目前公開 **r3 九檔部分客戶端源碼**（原始快照保存在 `r3/`），以及 [r4 額度切換增量四檔源碼／測試](r4/README.md)。這不是完整 Android 專案，不能單獨建置完整 APK。

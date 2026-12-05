@@ -1,3 +1,9 @@
+## 2026-12-06 Documentation / 文件更新
+
+補充三語Orchestrator官方與本地角色差異、Android有無Root目標與實際API／ABI邊界、產品使用指南、Mermaid腦圖／架構／提示詞與額度切換流程。只更新文件，APK仍為2.5.0/e00a36a5草稿，沒有新增產品驗收或解除公開閘門。
+
+Expanded native/local Orchestrator, rooted/non-rooted Android coverage, usage guidance and Mermaid diagrams. Documentation only; no APK/version or release-clearance change.
+
 # Changelog
 
 ## 2.5.0 / e00a36a5 — r4 部分源碼與額度切換預覽 / Partial source and quota failover preview
