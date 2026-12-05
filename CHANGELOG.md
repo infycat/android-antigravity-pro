@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.5.0 / e00a36a5 — r4 部分源碼與額度切換預覽 / Partial source and quota failover preview
+
+- 新增額度不足自動切換帳戶並續跑（預設關閉），保留原模型／Orchestrator 角色，同任務最多三個帳戶。
+- 新增四檔 r4 原創增量實作／測試、來源聲明、LICENSE／NOTICE、相依省略與 15 項可執行 JS 測試說明；原 r3 不變。
+- 三語 README 更新多帳戶功能與新的打碼帳號頁預覽。
+- 真實耗盡額度後的跨帳戶生成未實測；完整 APK 仍未公開發行。
+
+Added opt-in quota-only account handoff and native retry, preserving models/roles and limiting each task to three accounts. Published r4 partial source/test files and updated the multilingual account preview. Real exhaustion/cross-account generation is untested. No public APK release.
+
 ## 2026-12-06 — 產品首頁與匿名預覽 / Product page and privacy-masked previews
 
 - 新增繁體中文、简体中文及 English 產品介紹、Pro 功能說明與 Releases 入口。

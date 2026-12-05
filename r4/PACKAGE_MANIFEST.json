@@ -1,0 +1,24 @@
+{
+  "snapshot": "r4-e00a36a5",
+  "date": "2026-12-06",
+  "codeFiles": {
+    "web/src/patches/web_optimizations/quota_failover.js": {
+      "sha256": "0b16b0e3b1b4bc7bc4861e96824d3e9c77018f10883b0cca667a76de760fee0d",
+      "bytes": 6966
+    },
+    "web/tests/quota_failover.test.mjs": {
+      "sha256": "928871e8aff4b1dfb3eaaf38ca5441d0d07af55e1459a0101c7de7bb7310568f",
+      "bytes": 6055
+    },
+    "app/src/main/java/com/agy/accounts/QuotaFailover.java": {
+      "sha256": "a8e24b1f8ab8192b27578112dc4a452b84ee08c8220610425733e183664a7767",
+      "bytes": 5956
+    },
+    "tools/java_tests/src/QuotaFailoverTestSuite.java": {
+      "sha256": "787ca95e893d1410bd48a61d7b5e901c5fb2e5bf13e713efb7b4538f1cb33891",
+      "bytes": 3019
+    }
+  },
+  "apkSHA256": "e00a36a546d2052f3f9ec2f95120110d9ff50cdbb79582c99f30dc8eb77ee2fc",
+  "realExhaustionCrossAccountGenerationTested": false
+}

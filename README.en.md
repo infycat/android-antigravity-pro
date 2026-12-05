@@ -10,7 +10,7 @@ Multiple accounts, configurable model roles, managed system prompts and a compac
 
 ## Downloads and versions
 
-**No official APK has been released yet.** This repository will be the central download and update location for official APKs. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer. Test APKs are not distributed here.
+**The internal baseline is 2.5.0/e00a36a5; no official APK is publicly released yet.** This repository will be the central download and update location for official APKs. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer. Test APKs are not distributed here.
 
 ## What makes it Pro?
 
@@ -31,7 +31,9 @@ These are MuMu development-build screenshots, privacy-masked using an image edit
 
 ### Multiple accounts and quota overview
 
-![Multiple accounts and quota overview](docs/images/accounts-redacted.png)
+New **automatic account switching and resume on quota exhaustion** toggle (off by default): after an explicit server quota-exhaustion error, select a signed-in account with verifiable quota for the same model and invoke the native retry for the original conversation. Up to three accounts per task; retain the Orchestrator architect/executor configuration. Stop on unknown quota, unrelated errors or an uncertain retry result. **Actual cross-account generation following real quota exhaustion has not been tested.** Completed checks cover zero-generation simulation, settings and isolated preference persistence through cold restart.
+
+![Multiple accounts and quota overview](docs/images/accounts-failover-e00a36a5-redacted.png)
 
 ### System prompts and model conditions (private content concealed)
 
@@ -42,6 +44,8 @@ These are MuMu development-build screenshots, privacy-masked using an image edit
 ![Light appearance and seasonal effects](docs/images/appearance-redacted.png)
 
 ## Partial open source
+
+New: [r4 quota-failover source and tests](r4/README.md), containing two original implementations and two test files. The original r3 snapshot remains unchanged.
 
 The public **r3 subset contains nine client source/test files: six interface modules and three tests**. The original snapshot remains under `r3/`. This is not a complete Android project and cannot build the full APK on its own.
 
