@@ -1,3 +1,12 @@
+## 2.5.0 / 2a78213e — 最新候選與固定基準 / Latest candidate and local baseline
+
+- 已通過既有 MuMu 零生成驗收的 2a78213e 現為本機唯讀固定基準；58b433ed 與其他舊固定副本保留。
+- 2a78213e APK 已附加到 GitHub Release 草稿；草稿尚未發布，因此附件不是公開下載。
+- 英文介面下額度不足自動切換區塊文案與無障礙名稱即時更新；桌面／窄屏及冷重啟驗收沿用該候選收據。
+- 真實額度耗盡後的跨帳戶生成仍未實測，正式公開閘門未全部完成。
+
+2a78213e, covered by the existing MuMu zero-generation acceptance, is now the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The APK is attached to an unpublished GitHub release draft, so it is not publicly downloadable. Locale-aware quota-failover labels/accessibility text, desktop/narrow layouts and cold-restart checks are included in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and public release gates remain open.
+
 ## 2026-12-06 Documentation / 文件更新
 
 補充三語Orchestrator官方與本地角色差異、Android有無Root目標與實際API／ABI邊界、產品使用指南、Mermaid腦圖／架構／提示詞與額度切換流程。只更新文件，APK仍為2.5.0/e00a36a5草稿，沒有新增產品驗收或解除公開閘門。
