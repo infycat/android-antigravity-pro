@@ -1,11 +1,14 @@
 ## 2.5.0 / 2a78213e — 本機固定基準與 r5 部分源碼 / Local baseline and r5 partial source
 
 - 已通過既有 MuMu 零生成驗收的 2a78213e 現為本機唯讀固定基準；58b433ed 與其他舊固定副本保留。
+- r5 的兩個自有程式／測試檔新增 MIT 作為 Apache-2.0 以外的授權選項；根目錄、r3／r4及既有 Apache-2.0 授權保持不變。
 - 公開 r5 增量：額度切換區塊多語系文案與對應合成測試；完整 APK 仍未公開，Releases 頁目前沒有版本附件。
 - 英文介面下額度不足自動切換區塊文案與無障礙名稱即時更新；桌面／窄屏及冷重啟驗收沿用該候選收據。
 - 真實額度耗盡後的跨帳戶生成仍未實測，正式公開閘門未全部完成。
 
-2a78213e, covered by existing MuMu zero-generation acceptance, is the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. No APK is publicly released or downloadable from Releases. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
+2a78213e, covered by existing MuMu zero-generation acceptance, is the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The two first-party r5 code/test files now offer MIT as an alternative to Apache-2.0; the root license and existing r3/r4 Apache-2.0 grants remain unchanged.
+
+The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. No APK is publicly released or downloadable from Releases. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
 
 ## 2026-12-06 Documentation / 文件更新（當時狀態，歷史紀錄）
 

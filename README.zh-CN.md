@@ -72,6 +72,6 @@
 
 ## 许可与归属
 
-已公开代码按 LICENSE／NOTICE 提供；未包含的核心、runtime 与其他第三方资产不因此获得再分发许可。界面预览中的第三方名称及标志用于识别相应服务，不代表官方背书。
+r3／r4 按根目录 Apache-2.0 LICENSE／NOTICE 提供；r5 列出的两个自有程序／测试文件另可选择 MIT（见 [r5/LICENSE-MIT](r5/LICENSE-MIT)），现有 Apache-2.0 授权继续保留。任何一种授权都不涵盖未包含的核心、runtime、第三方资产或服务权益。界面预览中的第三方名称及标志用于识别相应服务，不代表官方背书。
 
 [LICENSE](LICENSE) · [NOTICE](NOTICE) · [Upstream](https://github.com/werdio325-png/antigravity-android)

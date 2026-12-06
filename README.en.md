@@ -72,6 +72,6 @@ Report UI and feature issues through Issues. Include the version, device/Android
 
 ## License and attribution
 
-Published code is provided under LICENSE/NOTICE. This does not grant redistribution rights for omitted core, runtime or other third-party assets. Third-party names and marks in interface previews identify the corresponding services and do not imply official endorsement.
+r3/r4 use the repository-root Apache-2.0 LICENSE/NOTICE. The two first-party code/test files listed in r5 may additionally be used under MIT (see [r5/LICENSE-MIT](r5/LICENSE-MIT)); the existing Apache-2.0 grant is preserved. Neither license grants rights to omitted core, runtime, third-party assets or service entitlements. Third-party names and marks in previews identify services and do not imply endorsement.
 
 [LICENSE](LICENSE) · [NOTICE](NOTICE) · [Upstream](https://github.com/werdio325-png/antigravity-android)

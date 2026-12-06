@@ -35,3 +35,11 @@ the complete application nor omitted core/runtime/desktop/media components.
 No rights to those components, model-service entitlements, trademarks or official
 endorsement are granted by this subset. It remains a local publication candidate;
 no upload or public release was performed by the preparation task.
+
+r5 license scope (2026-12-06)
+
+The two code/test files listed in r5/PACKAGE_MANIFEST.json may be used under
+either Apache-2.0 or MIT, at the recipient's option. The accompanying
+LICENSE-MIT contains the alternative MIT terms. The root LICENSE and this
+NOTICE continue to preserve Apache-2.0 notices and do not grant rights to
+omitted binaries, service access, or other third-party assets.

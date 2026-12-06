@@ -6,7 +6,7 @@ Included:
 
 - `quota_failover.js`: English and Traditional Chinese UI/status text through the app's shared i18n API, live language-change updates, and listener cleanup. Account selection, quota classification, switching and retry behavior are unchanged from r4.
 - `quota_failover.test.mjs`: synthetic regression tests for the existing controller and locale updates. It does not call a model or switch a real account.
-- `PACKAGE_MANIFEST.json`, `SOURCE_PROVENANCE.md`, `CHECKS.md`, and copies of the repository's `LICENSE` and `NOTICE`.
+- `PACKAGE_MANIFEST.json`, `SOURCE_PROVENANCE.md`, `CHECKS.md`, the repository `NOTICE`, the Apache-2.0 license copy, and `LICENSE-MIT`. The two manifest-listed r5 code/test files are dual-licensed under Apache-2.0 or MIT; r3/r4 and other assets retain their existing terms.
 
 From the repository root, run the included checks with Node.js:
 

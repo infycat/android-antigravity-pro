@@ -8,7 +8,7 @@ Added the four-file r4 incremental source snapshot and the two-file r5 locale in
 
 儲存庫：[infycat/android-antigravity-pro](https://github.com/infycat/android-antigravity-pro)
 
-維護者：[infycat](https://github.com/infycat) · 授權：[Apache-2.0](../LICENSE) · [NOTICE](../NOTICE)
+維護者：[infycat](https://github.com/infycat) · r3／r4：[Apache-2.0](../LICENSE) · [NOTICE](../NOTICE) · r5 兩個程式／測試檔：Apache-2.0 或 [MIT](../r5/LICENSE-MIT)（二選一）
 
 這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。目前尚無已發佈 APK；日後正式 APK 統一透過本儲存庫的 Releases 提供。**
 
@@ -41,7 +41,7 @@ r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文，其�
 
 ## English
 
-This repository publishes an immutable r3 snapshot of **six client interface modules and three tests** under the included Apache-2.0 LICENSE and NOTICE. It is **partial source, not a standalone Android application or a complete APK build tree**. No APK is published yet; future official APK downloads will be listed in this repository’s Releases.
+This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree; no APK is published in Releases.
 
 The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. Snapshot documents retain their historical preparation wording; this README describes the public repository.
 

@@ -18,8 +18,12 @@
       "bytes": 10340
     },
     "NOTICE": {
-      "sha256": "59e2be303fb9db0d299da02e093d599c0f29ca40e413c260101814a967b55d1d",
-      "bytes": 2137
+      "sha256": "b876fd3ec0b6100baffd49c03acb00ea55a7e78a7dc3df1b46e290d733fffa61",
+      "bytes": 2535
+    },
+    "LICENSE-MIT": {
+      "sha256": "43d8283ff4176c4e4c5fa4541b8985358a970d7efa82523b262a3d0fd0937f89",
+      "bytes": 1063
     }
   },
   "realExhaustionCrossAccountGenerationTested": false,
