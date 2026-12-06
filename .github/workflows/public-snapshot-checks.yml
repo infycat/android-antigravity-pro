@@ -21,10 +21,10 @@ jobs:
           node-version: "22"
       - name: Verify frozen snapshot manifests
         run: python tools/verify_snapshot_manifests.py
-      - name: Check JavaScript syntax in published snapshots
+      - name: Check JavaScript and module syntax in published snapshots
         shell: bash
         run: |
-          find r3 r4 r5 -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+          find r3 r4 r5 -type f \( -name '*.js' -o -name '*.mjs' \) -print0 | xargs -0 -n1 node --check
       - name: Run complete standalone quota failover suites
         run: |
           node r4/source/web/tests/quota_failover.test.mjs

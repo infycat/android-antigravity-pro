@@ -6,11 +6,11 @@
 
 多账号切换、模型角色配置、可管理的系统提示词，以及紧凑的专业工作台。
 
-[查看 Releases（目前尚无 APK）](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[查看公开候选版 Pre-release v2.5.0](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## 下载与版本
 
-**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。对应的增量部分源码见 [r5](r5/README.md)；与 r3、r4 一样，它不是完整 APK 建置树。GitHub 公开 Releases 页面目前没有已发布版本或可下载 APK；版本与附件以 [Releases](https://github.com/infycat/android-antigravity-pro/releases) 页面实际列出的内容为准，GitHub“Source code”ZIP 不是安装包。
+**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。GitHub 目前有公开 Pre-release 候选版和 APK 附件，但不是稳定正式版；完整 APK 来源与发布闸门尚未结案。增量部分源码见 [r5](r5/README.md)，与 r3、r4 一样不能重建完整 APK。该 Release 的 checksum sidecar 内档名与 APK 附件不符，修正前不要用它做按文件名比对的 checksum 验证。GitHub“Source code”ZIP 不是安装包。
 
 ## Pro 有什么不同？
 

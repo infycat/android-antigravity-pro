@@ -6,11 +6,11 @@
 
 Multiple accounts, configurable model roles, managed system prompts and a compact professional workbench.
 
-[View Releases (no APK published yet)](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[View public candidate pre-release v2.5.0](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it is not a complete APK build tree. The public GitHub Releases page currently lists no published version or downloadable APK. Use that [Releases](https://github.com/infycat/android-antigravity-pro/releases) page for versions and assets actually listed there; GitHub’s “Source code” ZIP is not an installer.
+**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). GitHub currently has a public pre-release candidate with an APK asset, but it is not a stable release; complete-APK provenance and release gates remain open. Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it cannot rebuild the APK. The release checksum sidecar embeds a filename that does not match the APK asset, so do not use it for filename-based checksum verification until corrected. GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 

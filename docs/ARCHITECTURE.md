@@ -96,10 +96,11 @@ flowchart TD
 flowchart TB
   SRC[私有完整建置來源 Private build inputs] --> APK[本機固定 APK 2a78213e]
   APK --> G[來源 安全 相容性與完整性閘門]
-  G --> WAIT[發布閘門未結案]
-  G -->|全部結案後 After clearance| REL[公開 Release Assets]
+  G --> WAIT[穩定正式版閘門未結案]
+  APK -->|目前遠端存在公開候選版| PRE[公開 Pre-release APK 候選]
+  G -->|全部結案後 After clearance| REL[穩定正式版 Release]
   SUB[部分源碼快照 r3 r4 r5] --> GH[公開部分源碼與文件]
   LOCAL[帳戶 憑證 提示詞 簽章私鑰] --> KEEP[只留本機 Never publish]
 ```
 
-公開源碼提交與 APK 建置來源分開記錄，不宣稱此子集能重現完整 APK。GitHub 公開 Releases 頁目前沒有已發布版本或 APK 附件。APK 含必要核心／runtime 時，須另核資產授權，不能沿用部分源碼的授權結論。
+公開源碼提交與 APK 建置來源分開記錄，不宣稱此子集能重現完整 APK。GitHub 目前有公開的 v2.5.0／2a78213e Pre-release APK 候選，但不是穩定正式版，完整 APK 的來源、認證安全及再分發閘門仍未結案。該 Release 的 checksum sidecar 內檔名與 APK 附件不符，修正前不能作為可靠的檔名式驗證依據。APK 含必要核心／runtime 時，須另核資產授權，不能沿用部分源碼的授權結論。

@@ -2,31 +2,31 @@
 
 ## 2026-12-06 — 公開倉庫維護 / Public repository maintenance
 
-- 對齊三語首頁、產品指南、架構圖及發布說明的公開 APK 狀態；Releases 頁目前沒有已發布版本或 APK。
-- 新增 r3／r4／r5 封存快照雜湊驗證與 GitHub Actions；只執行可重現的快照檢查，不偽裝成完整 APK 建置。
+- 對齊三語首頁、產品指南、架構圖及發布說明：遠端存在公開 Pre-release APK 候選，但不是穩定正式版；Release 文字誤稱「草稿／尚未公開」，checksum sidecar 檔名不符 APK 並含內部建置識別。
+- 新增 r3／r4／r5 封存快照雜湊驗證與 GitHub Actions；檢查 `.js`／`.mjs` 語法及可獨立測試，不偽裝成完整 APK 建置。
 - Workflow 採用支援 Node.js 24 的官方 Actions 版本，消除舊版執行環境棄用警告。
 - 對四張公開預覽 PNG 作無損重新編碼，像素完全相同，連結名稱不變。
 
-Aligned public APK status across the three READMEs, product guide, architecture and release docs. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
-
-## 2026-12-06 — 產品文件整理 / Earlier product documentation update
-
-- 補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。
-- 本段記錄較早的文件更新；目前基準與 APK 發布狀態以首頁及上方最新紀錄為準。
-
-Earlier documentation update covering official/local Orchestrator roles, rooted/non-rooted Android targets and actual API/ABI boundaries, the product guide and Mermaid architecture. Current baseline and APK release status are stated in the latest entry above.
+Aligned public APK status across the three READMEs, product guide, architecture and release docs: a public pre-release candidate exists, while its body incorrectly calls it a draft/not public and its checksum sidecar filename mismatches the APK asset. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
 
 ## 2.5.0 / 2a78213e — 本機固定基準與 r5 部分源碼 / Local baseline and r5 partial source
 
 - 已通過既有 MuMu 零生成驗收的 2a78213e 現為本機唯讀固定基準；58b433ed 與其他舊固定副本保留。
 - r5 的兩個自有程式／測試檔新增 MIT 作為 Apache-2.0 以外的授權選項；根目錄、r3／r4及既有 Apache-2.0 授權保持不變。
-- 公開 r5 增量：額度切換區塊多語系文案與對應合成測試；完整 APK 仍未公開，Releases 頁目前沒有版本附件。
+- 公開 r5 增量：額度切換區塊多語系文案與對應合成測試。遠端 v2.5.0 Pre-release 附候選 APK，但不是穩定正式版；完整 APK 發布閘門仍未結案。
 - 英文介面下額度不足自動切換區塊文案與無障礙名稱即時更新；桌面／窄屏及冷重啟驗收沿用該候選收據。
 - 真實額度耗盡後的跨帳戶生成仍未實測，正式公開閘門未全部完成。
 
 2a78213e, covered by existing MuMu zero-generation acceptance, is the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The two first-party r5 code/test files now offer MIT as an alternative to Apache-2.0; the root license and existing r3/r4 Apache-2.0 grants remain unchanged.
 
-The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. No APK is publicly released or downloadable from Releases. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
+The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. A public v2.5.0 pre-release includes an APK candidate but is not a stable release. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
+
+## 2026-12-06 — 產品文件整理 / Earlier product documentation update
+
+- 補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。
+- 本段記錄較早的文件更新；目前基準與公開候選 APK 狀態以首頁及上方最新紀錄為準。
+
+Earlier documentation update covering official/local Orchestrator roles, rooted/non-rooted Android targets and actual API/ABI boundaries, the product guide and Mermaid architecture. Current baseline and public candidate APK status are stated in the latest entry above.
 
 ## 2.5.0 / e00a36a5 — r4 部分源碼與額度切換預覽 / Partial source and quota failover preview
 

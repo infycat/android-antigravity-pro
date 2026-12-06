@@ -1,8 +1,8 @@
 ## 2026-12-06 最新狀態 / Current status
 
-目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。公開 Releases 頁目前沒有已發布版本或 APK 附件；完整 APK 公開閘門仍未結案。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
+目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 v2.5.0／2a78213e Pre-release APK 候選，但不是穩定正式版；完整 APK 公開閘門仍未結案。該 Release 的 checksum sidecar 內檔名不符 APK 附件，修正前不應用它做檔名式驗證。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
 
-The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). The public Releases page currently has no published version or APK asset; complete-APK release gates remain open. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
+The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). GitHub has a public v2.5.0/2a78213e pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. Its checksum sidecar embeds a filename that differs from the APK asset; do not use it for filename-based verification until corrected. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
 
 # 部分源碼說明 / Partial source
 
@@ -10,7 +10,7 @@ The current local fixed baseline is 2.5.0/2a78213e and the latest incremental pa
 
 維護者：[infycat](https://github.com/infycat) · r3／r4：[Apache-2.0](../LICENSE) · [NOTICE](../NOTICE) · r5 兩個程式／測試檔：Apache-2.0 或 [MIT](../r5/LICENSE-MIT)（二選一）
 
-這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。目前尚無已發佈 APK；日後正式 APK 統一透過本儲存庫的 Releases 提供。**
+這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。GitHub 目前有公開 Pre-release 候選 APK；它不是穩定正式版，並且 checksum sidecar 的內檔名與 APK 附件不符。**
 
 ## 公開內容
 
@@ -29,7 +29,7 @@ The current local fixed baseline is 2.5.0/2a78213e and the latest incremental pa
 - [檢查結果與限制](../r3/CHECK_RESULTS.md)
 - [逐檔來源聲明](../r3/source/SOURCE_PROVENANCE.md)
 
-從儲存庫根目錄執行 `python tools/verify_snapshot_manifests.py` 可核對三個快照的列檔大小與 SHA-256。GitHub Actions 另外檢查 r3/r4/r5 JavaScript 語法及完整獨立 r4/r5 測試。r3 的兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。這些檢查不建置 APK、不操作裝置或呼叫模型。
+從儲存庫根目錄執行 `python tools/verify_snapshot_manifests.py` 可核對三個快照的列檔大小與 SHA-256。GitHub Actions 另外檢查 r3/r4/r5 的 `.js`／`.mjs` 語法及完整獨立 r4/r5 測試。r3 的兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。這些檢查不建置 APK、不操作裝置或呼叫模型。
 
 ## 私密資料與發佈界線
 
@@ -41,7 +41,7 @@ r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文；mani
 
 ## English
 
-This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree; the public Releases page currently has no APK.
+This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree. A public pre-release APK candidate exists, but it is not a stable release; its checksum sidecar filename does not match the APK asset.
 
 The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. The r3 manifest's `published:false` and its preparation wording record the export-time state, not the current public visibility of r3; frozen snapshot files remain unchanged.
 
