@@ -1,8 +1,8 @@
 ## 2026-12-06 最新狀態 / Current status
 
-目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 v2.5.0／2a78213e Pre-release APK 候選，但不是穩定正式版；完整 APK 公開閘門仍未結案。該 Release 的 checksum sidecar 內檔名不符 APK 附件，修正前不應用它做檔名式驗證。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
+目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 v2.5.0／2a78213e Pre-release APK 候選，但不是穩定正式版；完整 APK 公開閘門仍未結案。APK 與舊版封存 APK 的 checksum sidecar 內檔名均與各自附件不符；APK sidecar 另含內部建置標籤。r4 部分源碼 ZIP sidecar 檔名相符。修正前不應依賴兩個 APK sidecar 做檔名式驗證。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
 
-The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). GitHub has a public v2.5.0/2a78213e pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. Its checksum sidecar embeds a filename that differs from the APK asset; do not use it for filename-based verification until corrected. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
+The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). GitHub has a public v2.5.0/2a78213e pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. The APK and archived-APK checksum sidecars record filenames that differ from their respective assets; the APK sidecar also includes an internal build label. The r4 source ZIP sidecar filename matches its asset. Do not rely on the two APK sidecars for filename-based verification until corrected. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
 
 # 部分源碼說明 / Partial source
 

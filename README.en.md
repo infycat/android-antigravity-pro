@@ -10,7 +10,7 @@ Multiple accounts, configurable model roles, managed system prompts and a compac
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). GitHub currently has a public pre-release candidate with an APK asset, but it is not a stable release; complete-APK provenance and release gates remain open. Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it cannot rebuild the APK. The release checksum sidecar embeds a filename that does not match the APK asset, so do not use it for filename-based checksum verification until corrected. GitHub’s “Source code” ZIP is not an installer.
+**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). GitHub currently has a public pre-release candidate with an APK asset, but it is not a stable release; complete-APK provenance and release gates remain open. Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it cannot rebuild the APK. The APK and archived-APK checksum sidecars record filenames that do not match their respective assets; the current APK sidecar also includes an internal build label. The r4 source ZIP sidecar filename matches its asset. Do not rely on the two APK sidecars for filename-based verification until corrected. GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 
