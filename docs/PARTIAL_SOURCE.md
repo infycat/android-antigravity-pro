@@ -1,8 +1,8 @@
-## 2026-12-06 更新 / Update
+## 2026-12-06 最新狀態 / Current status
 
-新增 [r4 額度切換增量](../r4/README.md)：兩份原創實作與兩份測試；[r5 對應 2a78213e 的多語系增量](../r5/README.md)：一份介面實作及一份合成測試。r3、r4 位元組保持不變。完整 APK 公開條件仍未結案；目前沒有公開 APK 下載。尚未實測真實耗盡額度後的跨帳戶生成，請勿把零生成／設定／隔離持久化 PASS 當成真實生成結果。下方 r3 的九檔說明保持原快照範圍，不是整個儲存庫目前新增檔案數。
+目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。公開 Releases 頁目前沒有已發布版本或 APK 附件；完整 APK 公開閘門仍未結案。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
 
-Added the four-file r4 incremental source snapshot and the two-file r5 locale increment corresponding to local baseline 2a78213e; r3 and r4 are unchanged. Complete APK release gates remain open, and there is no public APK download. Actual cross-account generation after real quota exhaustion is untested. Zero-generation simulation, settings and isolated persistence results are narrower evidence.
+The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). The public Releases page currently has no published version or APK asset; complete-APK release gates remain open. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
 
 # 部分源碼說明 / Partial source
 
@@ -29,7 +29,7 @@ Added the four-file r4 incremental source snapshot and the two-file r5 locale in
 - [檢查結果與限制](../r3/CHECK_RESULTS.md)
 - [逐檔來源聲明](../r3/source/SOURCE_PROVENANCE.md)
 
-從儲存庫根目錄進入 `r3/source` 後，可依 CHECKS.md 使用現有 Node.js（22或更新）執行九檔語法檢查及八個可獨立執行的 SettingsUI 案例。兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。已記錄結果依九檔完全相同的 bytes 沿用；這次公開沒有重建 APK、操作裝置或呼叫模型。
+從儲存庫根目錄執行 `python tools/verify_snapshot_manifests.py` 可核對三個快照的列檔大小與 SHA-256。GitHub Actions 另外檢查 r3/r4/r5 JavaScript 語法及完整獨立 r4/r5 測試。r3 的兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。這些檢查不建置 APK、不操作裝置或呼叫模型。
 
 ## 私密資料與發佈界線
 
@@ -37,13 +37,13 @@ Added the four-file r4 incremental source snapshot and the two-file r5 locale in
 
 本儲存庫只公開這個已審查的部分源碼範圍；不代表完整 APK 的再分發、全部裝置支援、模型服務權益或安全閘門已通過。不得用本儲存庫的授權替未包含的第三方資產提供許可；沒有 Google 官方背書或商標授權的宣稱。
 
-r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文，其中「local review」「not uploaded」描述的是歷史準備步驟；本儲存庫現行公開範圍與操作說明以本首頁為準。原始本機 r3 ZIP 的 SHA-256 為 `4edd6ce98b158bcf624833eed68f873a727b475a84c42c3c1251d8bd5d89fcc0`；GitHub 自動產生的源碼 ZIP 含本首頁等檔案，雜湊自然不同，不將兩者混用。
+r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文；manifest 的 `published:false`、`local review` 與 `not uploaded` 都描述當時的匯出狀態，不代表目前 GitHub 倉庫沒有公開 r3。為保持快照來源雜湊，這些檔案不在此次維護中改寫。原始本機 r3 ZIP 的 SHA-256 為 `4edd6ce98b158bcf624833eed68f873a727b475a84c42c3c1251d8bd5d89fcc0`；GitHub 自動產生的源碼 ZIP 含本首頁等檔案，雜湊自然不同，不將兩者混用。
 
 ## English
 
-This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree; no APK is published in Releases.
+This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree; the public Releases page currently has no APK.
 
-The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. Snapshot documents retain their historical preparation wording; this README describes the public repository.
+The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. The r3 manifest's `published:false` and its preparation wording record the export-time state, not the current public visibility of r3; frozen snapshot files remain unchanged.
 
 No native binaries, actual account data, credentials, saved prompts, chats, signing material, private project history, extracted desktop assets or private device evidence are included. Publication of this subset does not clear the complete APK, grant omitted third-party rights or service entitlements, or imply official endorsement.
 

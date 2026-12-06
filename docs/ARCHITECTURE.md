@@ -94,12 +94,12 @@ flowchart TD
 
 ```mermaid
 flowchart TB
-  SRC[私有完整建置來源 Private build inputs] --> APK[固定 APK e00a36a5]
+  SRC[私有完整建置來源 Private build inputs] --> APK[本機固定 APK 2a78213e]
   APK --> G[來源 安全 相容性與完整性閘門]
-  G --> DRAFT[目前 Release 草稿]
+  G --> WAIT[發布閘門未結案]
   G -->|全部結案後 After clearance| REL[公開 Release Assets]
-  SUB[白名單 r3 與 r4] --> GH[公開部分源碼與文件]
+  SUB[部分源碼快照 r3 r4 r5] --> GH[公開部分源碼與文件]
   LOCAL[帳戶 憑證 提示詞 簽章私鑰] --> KEEP[只留本機 Never publish]
 ```
 
-公開源碼提交與APK建置來源分開記錄，不宣稱此子集能重現完整APK；Release草稿不是公開下載。APK含必要核心/runtime時，應另核資產授權，不能沿用部分源碼的授權結論。
+公開源碼提交與 APK 建置來源分開記錄，不宣稱此子集能重現完整 APK。GitHub 公開 Releases 頁目前沒有已發布版本或 APK 附件。APK 含必要核心／runtime 時，須另核資產授權，不能沿用部分源碼的授權結論。

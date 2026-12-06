@@ -1,0 +1,31 @@
+name: Public snapshot checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-partial-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify frozen snapshot manifests
+        run: python tools/verify_snapshot_manifests.py
+      - name: Check JavaScript syntax in published snapshots
+        shell: bash
+        run: |
+          find r3 r4 r5 -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Run complete standalone quota failover suites
+        run: |
+          node r4/source/web/tests/quota_failover.test.mjs
+          node r5/source/web/tests/quota_failover.test.mjs

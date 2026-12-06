@@ -1,3 +1,20 @@
+# Changelog / 更新紀錄
+
+## 2026-12-06 — 公開倉庫維護 / Public repository maintenance
+
+- 對齊三語首頁、產品指南、架構圖及發布說明的公開 APK 狀態；Releases 頁目前沒有已發布版本或 APK。
+- 新增 r3／r4／r5 封存快照雜湊驗證與 GitHub Actions；只執行可重現的快照檢查，不偽裝成完整 APK 建置。
+- 對四張公開預覽 PNG 作無損重新編碼，像素完全相同，連結名稱不變。
+
+Aligned public APK status across the three READMEs, product guide, architecture and release docs. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
+
+## 2026-12-06 — 產品文件整理 / Earlier product documentation update
+
+- 補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。
+- 本段記錄較早的文件更新；目前基準與 APK 發布狀態以首頁及上方最新紀錄為準。
+
+Earlier documentation update covering official/local Orchestrator roles, rooted/non-rooted Android targets and actual API/ABI boundaries, the product guide and Mermaid architecture. Current baseline and APK release status are stated in the latest entry above.
+
 ## 2.5.0 / 2a78213e — 本機固定基準與 r5 部分源碼 / Local baseline and r5 partial source
 
 - 已通過既有 MuMu 零生成驗收的 2a78213e 現為本機唯讀固定基準；58b433ed 與其他舊固定副本保留。
@@ -9,14 +26,6 @@
 2a78213e, covered by existing MuMu zero-generation acceptance, is the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The two first-party r5 code/test files now offer MIT as an alternative to Apache-2.0; the root license and existing r3/r4 Apache-2.0 grants remain unchanged.
 
 The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. No APK is publicly released or downloadable from Releases. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
-
-## 2026-12-06 Documentation / 文件更新（當時狀態，歷史紀錄）
-
-當時補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。後續候選與固定基準請以本檔最新 2a78213e 項目和 README 為準。
-
-This earlier documentation-only entry is historical. Refer to the latest 2a78213e entry above for the current local baseline and public-release status.
-
-# Changelog
 
 ## 2.5.0 / e00a36a5 — r4 部分源碼與額度切換預覽 / Partial source and quota failover preview
 

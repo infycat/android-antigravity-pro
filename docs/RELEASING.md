@@ -1,12 +1,12 @@
-## 2026-12-06 更新 / Update
+## 2026-12-06 最新狀態 / Current status
 
-新增 [r4 額度切換增量](../r4/README.md)：兩份原創實作與兩份測試；原 r3 不變。內部 APK 版本為 2.5.0/e00a36a5，完整 APK 公開條件仍未結案；目前沒有公開 APK 下載。尚未實測真實耗盡額度後的跨帳戶生成，請勿把零生成／設定／隔離持久化 PASS 當成真實生成結果。下方 r3 的九檔說明保持原快照範圍，不是整個儲存庫目前新增檔案數。
+目前本機固定基準為 2.5.0／2a78213e，對應的增量部分源碼為 [r5](../r5/README.md)。公開 Releases 頁目前沒有已發布版本或 APK 附件；完整 APK 的來源、認證安全、授權及裝置發布閘門尚未全部結案。真實耗盡額度後的跨帳戶生成仍未實測。零生成模擬與隔離持久化結果不等於真實生成驗收。
 
-Added the four-file r4 incremental source snapshot; original r3 is unchanged. Internal APK version: 2.5.0/e00a36a5. APK public-release gates remain open, and there is no public APK download. Actual cross-account generation after real quota exhaustion is untested. Zero-generation simulation, settings and isolated persistence results are narrower evidence.
+The current local fixed baseline is 2.5.0/2a78213e and its incremental partial-source snapshot is [r5](../r5/README.md). The public Releases page currently has no published version or APK asset. Complete-APK provenance, authentication, licensing and device-release gates remain open. Real cross-account generation after quota exhaustion is untested; zero-generation simulation and isolated persistence are not substitutes.
 
 # APK 版本與下載 / APK releases and downloads
 
-本儲存庫是 Antigravity Pro 的正式版本入口。目前尚無已發佈 APK；[Releases](https://github.com/infycat/android-antigravity-pro/releases) 是完整版本列表。
+本儲存庫是 Antigravity Pro 的正式版本入口。目前公開頁面沒有已發佈 APK；[Releases](https://github.com/infycat/android-antigravity-pro/releases) 是完整版本列表。尚未公開的固定基準不代表可下載版本。
 
 ## 給使用者
 
@@ -22,12 +22,16 @@ Added the four-file r4 incremental source snapshot; original r3 is unchanged. In
 4. 上傳後重新下載核對檔案、大小及 SHA-256，確認 Release 已公開且 Assets 齊全，再更新 README 的最新穩定版入口與 CHANGELOG。
 5. 保留歷史版本；不覆寫舊 tag 或既有版本。公開發佈需明確授權，不以提交文件或候選驗收自動觸發。
 
-本部分源碼倉庫不含完整 APK 建置相依，因此未配置偽裝成完整建置流程的 Actions，也不自動下載私有核心或 runtime。
+本部分源碼倉庫不含完整 APK 建置相依，因此 Actions 只驗證公開快照的 manifest／SHA-256、JavaScript 語法及可獨立執行的 r4／r5 測試；不建置 APK、不下載私有核心或 runtime，也不宣稱這些檢查通過完整 APK 發布閘門。
+
+既有 r3／r4／r5 manifest 保留歷史格式及雜湊；新快照使用 [統一 manifest 格式](SNAPSHOT_MANIFEST_SCHEMA.md)，不回寫舊快照。
 
 ## English
 
-No official APK is currently published. The Releases index is the canonical version list. After the first stable release, `/releases/latest` will point to the newest stable release; it is not advertised as a working download before that exists.
+The public Releases page currently has no published APK. The Releases index is the canonical version list. A locally fixed baseline is not a downloadable release. After the first stable release, `/releases/latest` will point to the newest stable release; it is not advertised as a working download before that exists.
 
 Each future release must clear its provenance/redistribution, authentication security, signing and applicable device checks. Identify the actual build revision separately from this partial-source snapshot when they differ. Publish a new version/tag with bilingual notes, platform requirements, verified support, limitations, filename, byte size and SHA-256. Attach the APK and checksum, then independently download and verify the assets before updating stable links and the changelog. Keep older versions intact and require explicit publication authorization.
 
-This partial-source repository cannot build the full APK and has no automatic full-app build or private-binary download workflow.
+This partial-source repository cannot build the full APK. Its Actions workflow checks snapshot manifests and hashes, JavaScript syntax, and the standalone r4/r5 suites only; it does not build the APK, download private binaries, or claim complete-APK release clearance.
+
+Existing r3/r4/r5 manifests retain their historical schemas and hashes. New snapshots use the [uniform manifest format](SNAPSHOT_MANIFEST_SCHEMA.md); older snapshots are not rewritten.

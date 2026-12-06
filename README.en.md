@@ -6,11 +6,11 @@
 
 Multiple accounts, configurable model roles, managed system prompts and a compact professional workbench.
 
-[⬇ Open Releases](https://github.com/infycat/android-antigravity-pro/releases) · [All versions and release notes](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[View Releases (no APK published yet)](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it is not a complete APK build tree. No official APK is publicly released. Use the [Releases](https://github.com/infycat/android-antigravity-pro/releases) page for versions and assets actually listed there; GitHub’s “Source code” ZIP is not an installer.
+**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it is not a complete APK build tree. The public GitHub Releases page currently lists no published version or downloadable APK. Use that [Releases](https://github.com/infycat/android-antigravity-pro/releases) page for versions and assets actually listed there; GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 

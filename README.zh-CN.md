@@ -6,11 +6,11 @@
 
 多账号切换、模型角色配置、可管理的系统提示词，以及紧凑的专业工作台。
 
-[⬇ 前往 Releases](https://github.com/infycat/android-antigravity-pro/releases) · [所有版本与更新记录](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[查看 Releases（目前尚无 APK）](https://github.com/infycat/android-antigravity-pro/releases) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## 下载与版本
 
-**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。对应的增量部分源码见 [r5](r5/README.md)；与 r3、r4 一样，它不是完整 APK 建置树。正式 APK 尚未公开发布；版本与附件以 [Releases](https://github.com/infycat/android-antigravity-pro/releases) 页面实际列出的内容为准，GitHub“Source code”ZIP 不是安装包。
+**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。对应的增量部分源码见 [r5](r5/README.md)；与 r3、r4 一样，它不是完整 APK 建置树。GitHub 公开 Releases 页面目前没有已发布版本或可下载 APK；版本与附件以 [Releases](https://github.com/infycat/android-antigravity-pro/releases) 页面实际列出的内容为准，GitHub“Source code”ZIP 不是安装包。
 
 ## Pro 有什么不同？
 
