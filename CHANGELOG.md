@@ -4,6 +4,7 @@
 
 - 對齊三語首頁、產品指南、架構圖及發布說明的公開 APK 狀態；Releases 頁目前沒有已發布版本或 APK。
 - 新增 r3／r4／r5 封存快照雜湊驗證與 GitHub Actions；只執行可重現的快照檢查，不偽裝成完整 APK 建置。
+- Workflow 採用支援 Node.js 24 的官方 Actions 版本，消除舊版執行環境棄用警告。
 - 對四張公開預覽 PNG 作無損重新編碼，像素完全相同，連結名稱不變。
 
 Aligned public APK status across the three READMEs, product guide, architecture and release docs. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
