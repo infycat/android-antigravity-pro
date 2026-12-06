@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "tag": "v2.5.0-e4392687",
+  "version": "2.5.0",
+  "candidate": "e4392687",
+  "releaseType": "public-prerelease-preview",
+  "stableRelease": false,
+  "fixedBaseline": {
+    "version": "2.5.0",
+    "candidate": "2a78213e",
+    "sha256": "2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea",
+    "promoted": false
+  },
+  "apk": {
+    "filename": "Antigravity-Pro-v2.5.0-e4392687-android.apk",
+    "bytes": 165069920,
+    "sha256": "e4392687f2a16d2fbcb4a32e94e6f946201b5373291f2dec386477b84428c283",
+    "bypassCoreSha256": "427d898571875366fa5ab061916ed8715ca6f11a511641170d831cd647ee1669",
+    "signingCertificateSha256": "acccd7d21891de2b6fd7a8461ff2648f11dc360ecfe87396742c4806be6977f7"
+  },
+  "sourceSnapshot": {
+    "path": "r6/",
+    "snapshot": "r6-e4392687",
+    "exportedSourceFiles": 370,
+    "payloadFiles": 376,
+    "fullApkBuildSource": false,
+    "sourceExportManifestSha256": "032b42f864f24a092e80d46772a869930342d22fa7bfa19984e8adf9a21b8e01",
+    "excludedSensitiveSourceFiles": 1
+  },
+  "verification": {
+    "apkSha256": "PASS",
+    "bypassCore": "PASS",
+    "apkHygiene": "PASS_0_ERRORS",
+    "nodeTests": "PASS_207_OF_207",
+    "javaTestsExitCode": 0,
+    "publicReleaseTests": "PASS_9_OF_9",
+    "sourceExportExitCode": 0,
+    "sourceCheckoutExitCode": 0,
+    "sourceCheckerSyntaxFiles": 67,
+    "sourceCheckerAvailableWebTestFiles": 25,
+    "reportedTierRequestsHttp200": "23_OF_23_REPORTED_NOT_RETESTED",
+    "previousXiaomi11TResult": "developer-reported-not-retested-this-round"
+  },
+  "limitations": [
+    "This is a Public Pre-release preview, not a Stable release. Stable-only release gates remain open.",
+    "The local fixed baseline remains 2a78213e; this candidate does not promote it.",
+    "The public r6 source snapshot is partial and cannot build the full APK.",
+    "The Xiaomi 11T in-place upgrade result was developer-reported and was not retested in this publication round.",
+    "The reported 23 tier-related HTTP 200 results were not re-run in this publication round.",
+    "Four upstream-dependent source test suites remain unavailable and are not counted as passed.",
+    "Real quota exhaustion followed by cross-account generation has not been tested.",
+    "Broad Android device compatibility is not established by this candidate."
+  ]
+}

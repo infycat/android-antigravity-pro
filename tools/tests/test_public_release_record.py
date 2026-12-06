@@ -4,18 +4,30 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import verify_public_release_record as check
 ROOT=Path(__file__).resolve().parents[2]
-RECORD=ROOT/"docs/releases/20261207-5755f472/release.json"
-SIDECAR=RECORD.parent/"Antigravity-Pro-v2.5.0-5755f472-android.apk.sha256"
+RECORDS=sorted((ROOT/"docs/releases").glob("*/release.json"))
+def load(path):
+ record=json.loads(path.read_text(encoding="utf-8"));sidecar=(path.parent/(record["apk"]["filename"]+".sha256")).read_bytes()
+ return record,sidecar
 class ReleaseRecordTests(unittest.TestCase):
-    def setUp(self):
-        self.record=json.loads(RECORD.read_text(encoding="utf-8")); self.sidecar=SIDECAR.read_bytes()
-    def test_current_record(self): check.validate(self.record,self.sidecar)
-    def test_rejects_wrong_sidecar_filename_or_hash(self):
-        with self.assertRaises(ValueError): check.validate(self.record,self.sidecar.replace(b"5755f472",b"wrongxxx"))
-    def test_rejects_baseline_promotion(self):
-        self.record["fixedBaseline"]["promoted"]=True
-        with self.assertRaises(ValueError): check.validate(self.record,self.sidecar)
-    def test_rejects_unexpected_asset_name(self):
-        self.record["apk"]["filename"]="internal-region-bypass.apk"
-        with self.assertRaises(ValueError): check.validate(self.record,self.sidecar)
-if __name__=="__main__": unittest.main()
+ def test_all_current_release_records(self):
+  self.assertGreaterEqual(len(RECORDS),2)
+  for path in RECORDS:
+   with self.subTest(tag=path.parent.name):
+    record,sidecar=load(path);check.validate(record,sidecar)
+ def test_rejects_wrong_sidecar_filename_or_hash(self):
+  for path in RECORDS:
+   record,sidecar=load(path)
+   with self.subTest(tag=record["tag"]),self.assertRaises(ValueError):check.validate(record,sidecar.replace(record["candidate"].encode(),b"wrongxxx",1))
+ def test_rejects_baseline_promotion(self):
+  for path in RECORDS:
+   record,sidecar=load(path);record["fixedBaseline"]["promoted"]=True
+   with self.subTest(tag=record["tag"]),self.assertRaises(ValueError):check.validate(record,sidecar)
+ def test_rejects_unexpected_asset_name(self):
+  for path in RECORDS:
+   record,sidecar=load(path);record["apk"]["filename"]="internal-region-bypass.apk"
+   with self.subTest(tag=record["tag"]),self.assertRaises(ValueError):check.validate(record,sidecar)
+ def test_rejects_stable_promotion(self):
+  for path in RECORDS:
+   record,sidecar=load(path);record["stableRelease"]=True
+   with self.subTest(tag=record["tag"]),self.assertRaises(ValueError):check.validate(record,sidecar)
+if __name__=="__main__":unittest.main()

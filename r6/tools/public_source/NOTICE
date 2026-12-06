@@ -1,0 +1,21 @@
+Antigravity Pro client-source subset
+Maintained by infycat.
+
+Based on Antigravity for Android:
+https://github.com/werdio325-png/antigravity-android
+The upstream repository declares Apache License 2.0. Preserve its applicable
+copyright, license and attribution notices in distributed source and derivatives.
+See LICENSE. This notice does not claim ownership of Google or other third-party
+software, branding, models, services or assets.
+
+Omitted upstream core/runtime binaries and extracted desktop UI/media are not
+licensed or authorized for redistribution by this notice. Before distributing
+the complete APK, review each packaged asset and include its actual required
+license, notice and corresponding-source arrangements. This source subset is
+not a completed whole-product SBOM or a complete third-party license clearance.
+
+The optional client-derivative-v1 source export adds a fixed file-level
+modification notice to supported source formats. Original attribution and license
+text are retained. SOURCE_EXPORT.json records sourceSHA256 for the reviewed
+private input and sha256 for each delivered copy; no native binary grant follows
+from this preparation notice.

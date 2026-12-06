@@ -1,0 +1,2642 @@
+{
+  "schemaVersion": 2,
+  "snapshot": "r6-e4392687",
+  "kind": "incremental-partial-source",
+  "baseSnapshot": "r5-2a78213e",
+  "baselineApkSha256": "2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea",
+  "entries": [
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "bytes": 6996,
+      "sha256": "86d1f1a9d5fe4495867ccf59e7ccde246939b3bf77c95e9cee467b8e10a8bbcf",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/AccountManager.java",
+      "bytes": 61808,
+      "sha256": "350e129043c4310fd1ff7c1895d802b4991f84af6379deda6971ee121cc4f124",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/AccountOAuthServer.java",
+      "bytes": 16036,
+      "sha256": "f6b97a71cb9e7d63e6699de9f391d2a8e2bb0ecd7d4afe68045ffa5929f333ac",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/AccountVault.java",
+      "bytes": 59061,
+      "sha256": "52241991342c9b0bd0b5750f2d302346be79b0c73349617ec226f402196ac3ab",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/AndroidKeystoreVaultCrypto.java",
+      "bytes": 5071,
+      "sha256": "d281c1fafecac87b1a90a5fa8fbdc3b19a9bbcbd1d392bdf875e59abfa2d0d9f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/VaultCryptoProvider.java",
+      "bytes": 1008,
+      "sha256": "7b70784e0892fc2f5e1af8274f16632b50dd17a883253461ae6598d90f5d938a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/accounts/VaultFileTransaction.java",
+      "bytes": 6580,
+      "sha256": "2c874c67d86d929388b6dbd0209d52d74db4c37140fa2e6480bff3a6f043af38",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/backup/AndroidStorageSpaceProvider.java",
+      "bytes": 1074,
+      "sha256": "f019f0fb71dc1b6a9eea8686e830a47d7f9b0de67a43f2d35e1be291d0cb3792",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/backup/BackupManager.java",
+      "bytes": 76236,
+      "sha256": "8694f25d1ca4d3cabf03d5133524d11add880412529bb10770b1832ee9411f58",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/backup/StorageSpaceProvider.java",
+      "bytes": 294,
+      "sha256": "f32a63e1a4b1cd582768ea389db78d51c764d07a24f52ddd7d8f5857514f69c5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/bridge/AndroidBridge.java",
+      "bytes": 34110,
+      "sha256": "db675b5ed1de76f5ac7fb8eda549efbf76c4b7f72d1cadef11ddc00b1f892c7c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/bridge/EngineBridge.java",
+      "bytes": 984,
+      "sha256": "c42e32a9336cc6db0abde8fc15f58b10dc068c10c3680c96448f2c487b2a575b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/bridge/EngineConfigJson.java",
+      "bytes": 2116,
+      "sha256": "fb545a44600b985387e0d412e35d090d98e4c56706b9953a61297841f368f551",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/bridge/ThemeBridge.java",
+      "bytes": 1000,
+      "sha256": "1aa55b32e0894d743bd3491b18680cb5d78b83915d4d3e2cc61e52478898f85b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/bridge/UiBridge.java",
+      "bytes": 2392,
+      "sha256": "a70b9ac08fe203f6bc86345aef89db34b470156c4557e25047fd70498c6f38ff",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreEnvironment.java",
+      "bytes": 5613,
+      "sha256": "0ba89dfa4cda4efe21cb68ad629ef2b92be2bcf454f4af1bb9b59e75192e1293",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreLauncher.java",
+      "bytes": 3325,
+      "sha256": "e9abc95599eba0ec1c249fef066482e7291fc0ef422701e41f73e20e0068384d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreLogWriter.java",
+      "bytes": 9269,
+      "sha256": "c95692e3617ac9d0599770a0879179b547d0fd51e0d5aae256e935ac5603c3ea",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreProcessSupervisor.java",
+      "bytes": 22496,
+      "sha256": "b6063b2b2a54362dc82b0c9c86ffadcd174bfb0d6302b3d5477985546939a722",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreReadyProbe.java",
+      "bytes": 17343,
+      "sha256": "f14ed78e0e5d77ee2d0e44893691b710a4defb562db6e6df572915a20095ef38",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreRestartPolicy.java",
+      "bytes": 653,
+      "sha256": "8644f8d5710edef6ed3c0403d47c3e7efb078118e3b86f62347df493a59ee4fc",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreRuntimeState.java",
+      "bytes": 2031,
+      "sha256": "08172bb317dc947c04567dee26fa66c6aa7a32b205927fea20fbe96bd8f922bc",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreServerService.java",
+      "bytes": 7866,
+      "sha256": "bd17fa045b46a63ee09d1d01025ee0fdb1bd12d94dd9b68f96db66ffa9c9bc70",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/CoreServiceLauncher.java",
+      "bytes": 868,
+      "sha256": "345f6dbe4be1600499eb5f1f1e8b042a2ceb9b30647c5e5061b2b7258a0074de",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/ForegroundNotification.java",
+      "bytes": 2570,
+      "sha256": "8be1f37cc346532513bd5314a467d1c9ea78a1069c9ecc2490cb0c3233d74321",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/OpenUrlWatcher.java",
+      "bytes": 6254,
+      "sha256": "64c15763cf6d76e59928679eb1f6cd2e82df1bc3f3962ac91087fe47c5b667d5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/StartupDiagnostic.java",
+      "bytes": 6012,
+      "sha256": "370a26c24f1100b8d8095f4fad9535355d6ec8517e5536d0ae8127d999d57c31",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/StartupStage.java",
+      "bytes": 282,
+      "sha256": "1ed26de24fd81877924f6afc48ca35a42007d4fc47049c82369ff37bda3fca69",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/core/WakeLockHolder.java",
+      "bytes": 7784,
+      "sha256": "3422e75059e66b910b2738b37a4c4df037de2c268a68acc6b1b35b22a42bac79",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/GatewayAuth.java",
+      "bytes": 2044,
+      "sha256": "25c1d6a0554e02c0de497cbe6c4fd286abcdfb0ec23b7f55c78a8277fe19b56b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/GatewayDispatcher.java",
+      "bytes": 5563,
+      "sha256": "eebf72537cd075c21c7a25208e2d0cd871c9fb4bb08d961650d8453de0a07b37",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/GatewayRequestReader.java",
+      "bytes": 3749,
+      "sha256": "d434b6a7da6cf0c842f1fd7bc2683936d39bedf39d37899dee9b58db39b01164",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/GatewayUiSnapshot.java",
+      "bytes": 2779,
+      "sha256": "38e63dd3cb3a1e897a8261f8fdcab7bafa5a41a5cbc289d012bdb4a921137feb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/BrowserHandler.java",
+      "bytes": 1309,
+      "sha256": "d8af66416a8d9644d5f7d1bd058cb245cf58c3310f2d940255183ae015749f30",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/ClipboardHandler.java",
+      "bytes": 3326,
+      "sha256": "a94562e55f554d2f9498b6fd2847366abfea7afdf0fe6b067de07c4b6bba99f6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/DeviceHandler.java",
+      "bytes": 4528,
+      "sha256": "55c44976da76c9e65153804d54414c8801a3f21820911e388f4b4e6fdfa5b085",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/ExecHandler.java",
+      "bytes": 6515,
+      "sha256": "f7ff9bec68b2fa018e8f18bbd51ce6185a734728e8bba443144dd0b122affe04",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/NotificationHandler.java",
+      "bytes": 4452,
+      "sha256": "9a48a278d3acb83c3854b2e6fe45aa411486fd4cc1dffae93ac6176022b69c6e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/handlers/PowerHandler.java",
+      "bytes": 4202,
+      "sha256": "56294f363deeb9251af18ecf4d56cba7096aaae88562d4975c793dc9f0c1f4a6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/gateway/SystemGatewayServer.java",
+      "bytes": 8239,
+      "sha256": "05b68d907fc612065ca1562b87c060d22c7a840d740c4f757a955c2d2f798168",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/BootstrapExtractor.java",
+      "bytes": 4564,
+      "sha256": "daa04c15ecc3a83879b3be13644ddad797e59789573d89a90e396f4149f53d3d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/BusInstaller.java",
+      "bytes": 1280,
+      "sha256": "32b9e2262dbd8b26119d47aef02315fd6e7a29d673da1555227334486c8dda6c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/EnvBundleManifest.java",
+      "bytes": 4275,
+      "sha256": "fa243d3ffd60cd825872f10f803ba337ab5ef1ee8c280f7c864cf97ac9644260",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/EnvInstaller.java",
+      "bytes": 20903,
+      "sha256": "87831a8dc68b0174c32435573d4dcd5858a984ac0702761180bace2a456f2bd5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/EnvPaths.java",
+      "bytes": 3436,
+      "sha256": "d9dbef469ffdcdf95dc1d34a757c8ef199f0139ff76b90630af9636457d1b133",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/NativeEnvPlatform.java",
+      "bytes": 1037,
+      "sha256": "414507c6004fc3016c277af9c7f47db302946d57c7bdec0e0b6f40122e20da24",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/OverlayCopier.java",
+      "bytes": 1766,
+      "sha256": "205e13091d6fa444fc930b1701c678120aedba5e5f38f58ba7594a210ebcdb6c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/PkgInstaller.java",
+      "bytes": 2464,
+      "sha256": "6bda3f834d3ca7c8ca7f2fbe43a1f257e408209fb2689192c70b9f9217eef108",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/PrefixSandboxEnv.java",
+      "bytes": 4464,
+      "sha256": "289c105db74e5cce95b12e89fcf0326521565342f8627dc0c0c62312cba7271c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/SeedPackageInstaller.java",
+      "bytes": 12288,
+      "sha256": "f2307b69b62949cdb5c35a82ce769765b3b68d4d8cb3f468396461d875868b22",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TarExtractor.java",
+      "bytes": 8209,
+      "sha256": "f81718d9c110b6c8bbd93ae0b652e14ee823d176184775587fb78981b12ffe43",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TarHeader.java",
+      "bytes": 1704,
+      "sha256": "68babeadebd61791878941e5e6e0f594d351087c49dc64896566cf464d270cdd",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TarPath.java",
+      "bytes": 1058,
+      "sha256": "d95bf0fa1476e4f7c0314cce218b6e7d83fa0d8f3b31d8d76390de023b77b88c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TarRunner.java",
+      "bytes": 1862,
+      "sha256": "ba1e23326db08ede708ac4af3447b987c998c4e083bd1c79d50b72bed9dc2430",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TermuxHooksRemover.java",
+      "bytes": 1219,
+      "sha256": "b36882c95ed9add8e2f25e1d9bc47bb2a116077838148b180b91d72d938b6cfe",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TermuxPrefixRewriter.java",
+      "bytes": 2729,
+      "sha256": "80933512c51b37b165ce4cfc24b74df8250b60eddf65ada61d0bb137618de544",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TermuxShebangRewriter.java",
+      "bytes": 7734,
+      "sha256": "8e23809ede54a0a90c2669fd77118e483887dc4778b086b85bc5325f9cdc2340",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TermuxSymlinkFixer.java",
+      "bytes": 2807,
+      "sha256": "b8aeb0cc73bcf334504909ad766d46c51cc8b7b4151c18adf44ccb706ec936a7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/install/TextFileDetector.java",
+      "bytes": 893,
+      "sha256": "a2ab869a70ba9602421a0a57b487068c8c2142daf0af504106cf21a88711b59f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/log/CommandHistory.java",
+      "bytes": 1749,
+      "sha256": "897a5210adf1014960a0740b1d54e96a72b20aa3a3f3034e7336a68bf6377c34",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/log/CommandRecord.java",
+      "bytes": 1680,
+      "sha256": "41f99ae1c0f2d4ccfdc82ea42c98b76b82a466acdd20716a256697f9a8339eca",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/log/CrashRecorder.java",
+      "bytes": 3758,
+      "sha256": "7ec415d8dc919f394128d10de11567f2e4d259c14da02aaeab2aa0fbb5ba9e32",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/log/LogRedactor.java",
+      "bytes": 1021,
+      "sha256": "3c8c9ae7ac3384c827e0cb4498e3dfa6cea6cb8e8c8fc4b2478618e9de38bb6a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/log/LogRingBuffer.java",
+      "bytes": 3500,
+      "sha256": "292079476a25e53b999a73dfd9ef6c43f5de5e0150ef792f51669198152bb4d3",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/net/DnsCollector.java",
+      "bytes": 2727,
+      "sha256": "4d742bec3339d7d434f1fb70abee9149d99828fb4199ad632d4c950116c81358",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/net/HealingLogStore.java",
+      "bytes": 6094,
+      "sha256": "dfb06be570066b24cfd1bd96976a4830b2a0f8e55b97eedba2c522d1e6b23a3f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/net/NetQuotaHealingManager.java",
+      "bytes": 41354,
+      "sha256": "f57ffa4b860d6e04c03414e86c1a1b8a091d73ca08579e81a86e4239070803ef",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/net/NetworkMonitor.java",
+      "bytes": 4098,
+      "sha256": "650c9572305f73c113be13c31c1a0a3c5265f4e1a7459fba42b3c5716b057809",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/net/SystemProxyResolver.java",
+      "bytes": 16260,
+      "sha256": "edfa50a974e274b778241dc5e60249661fe2f5e004a6f914564b844b079498b1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/AuthUrlMatcher.java",
+      "bytes": 1638,
+      "sha256": "f049ee5bc43604d17e848ae1129cc038adb47121a7d27457d4e3cf4f7e818f84",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/CustomTabLauncher.java",
+      "bytes": 9240,
+      "sha256": "9e91ff1781c2656e0a122e0a63f44ebda2dadbdd477132aec238b9140a48f8af",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/DeepLinkHandler.java",
+      "bytes": 1868,
+      "sha256": "acb551bbaf61c265e9d739c273278fac8ab520f54d1826e65f3139bab94e66a2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/OAuthConstants.java",
+      "bytes": 1889,
+      "sha256": "5062442581add4194579c514cbad272c94f4abffbcc16d7e36d7f5c6e0fe25eb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/OAuthManager.java",
+      "bytes": 2212,
+      "sha256": "4978d7b6b6feb70f852ef5c34d6b5f2bc21c390a2cf00a7e0b9dfeaf0de4cf5a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/oauth/OAuthTokenStore.java",
+      "bytes": 3062,
+      "sha256": "9cdbff33c1e2e35bd10492e4f0ada9506cec88a3994569818cf5ad07830d13f9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/prompts/CoreOffsetProfile.java",
+      "bytes": 2521,
+      "sha256": "789bdb7dc79503cd4f18d9e792d19c2a69aee9644e591a84cd54fb13d1b97386",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/prompts/CoreProfileRegistry.java",
+      "bytes": 3225,
+      "sha256": "994f57782df876955e855a211950c44a15f7355adab2d584240cc315670eb659",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/prompts/DerivedCoreManager.java",
+      "bytes": 21558,
+      "sha256": "69bfb4da7f974adc81b8ab7e145833db9ce42a72cc75b110aae1be19d3d7c346",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/prompts/DerivedCoreValidator.java",
+      "bytes": 14817,
+      "sha256": "029bf98a9990c5e280b44274e4758ae167b9a858461933aae38094a08592c49d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/prompts/PromptManager.java",
+      "bytes": 63671,
+      "sha256": "30dfb0e4214de98e5fb6c904c3e5af9594d39c1db1544833c26f0da140e2525f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/CoreInstaller.java",
+      "bytes": 12973,
+      "sha256": "4aabeeb245444068d329d89afda33b32fbad02900baee669f4d165c1c474fc02",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/EmulatorCoreCompat.java",
+      "bytes": 5062,
+      "sha256": "5fc13298591a5f08e3e956152910be2d6639696c08696eb75dbfaad68100469f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/EmulatorRunnerInstaller.java",
+      "bytes": 4382,
+      "sha256": "db4a1ce89d498707b163825ce94c4088040557778b89a6e5ab20246b637f0942",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/EnvInstallScheduler.java",
+      "bytes": 16003,
+      "sha256": "17e5bf16d22270ad5dd7b5a37bae2d98cdff5194eac14f3398a2cc12e9007a17",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/ManifestVerifier.java",
+      "bytes": 6765,
+      "sha256": "d7dde840edd1e047d46be207e82df0dc61eec6085eb95e2fe690b316c32c4039",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/NetworkConfigWriter.java",
+      "bytes": 1272,
+      "sha256": "59535cabff7a889c463855bd305121a073964f0ee77bcc5730fa9cc3cd5d1da9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/NetworkMonitorHolder.java",
+      "bytes": 1222,
+      "sha256": "d304cbfd36288d60575a44d85304917c7eb6c1b20c876699b82ede3462971190",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/OnboardingSeeder.java",
+      "bytes": 2626,
+      "sha256": "b7ec1f374b1d1086933985b569ec071e341048747e0c9b9b4926d300ae0f22d7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/RuntimeConfig.java",
+      "bytes": 1312,
+      "sha256": "77806737bb43fd170f28c3dbfd94d1cf9d5c8a86e85f72f1d3f4d6f547cb29cf",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/RuntimeManager.java",
+      "bytes": 6480,
+      "sha256": "b6a89a3e7cc5a6ca5ffeb7cfd44f634ae40b5e47010cd22c21fda8b7a4fe5108",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/RuntimePaths.java",
+      "bytes": 2441,
+      "sha256": "29b5ecc528d605eb1d0548fe3f11439d5a4f03b0fa2bdfd0b51cdec88e55cda9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/ShellBridgeInstaller.java",
+      "bytes": 14871,
+      "sha256": "f81464f8a4bf1c458d16888f030be5c64fb759d845d9261597999da1d46766e0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/runtime/TorchReceiver.java",
+      "bytes": 2799,
+      "sha256": "f30fa1821ab014f82a32c08aaa63982e9cf5734fa8bfaf5229e6b4852c3abb5d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/EnvDiagnostics.java",
+      "bytes": 27287,
+      "sha256": "267d2b9ff350c909b25cecfca23b01cefcc2c1e9e0d1f42f0455ffd2449dc3ef",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/RishExecutor.java",
+      "bytes": 3870,
+      "sha256": "360e7f97b08f743abeab01c5730a86ba49c0fa904f959c94d10e966fcbe9744b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/RishLocator.java",
+      "bytes": 868,
+      "sha256": "d8e5585eaac2f46a8c39a329483ac2c2a37c38829e01bd45cf7a054ae34a41d5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/RootStatusPolicy.java",
+      "bytes": 645,
+      "sha256": "8299aac4ed838ee4ff98bfc425bd513e931bb963718299e2272290b4bd20b746",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/ShizukuBinderClient.java",
+      "bytes": 21391,
+      "sha256": "f1a6d7fe51b179b21cc2382edc35443bdca363c6a4b812f87b90a88d92083104",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/ShizukuBridge.java",
+      "bytes": 1944,
+      "sha256": "02f1c1ee5441dc56a58b78094452a1364781e5d29bf8ac874123b214c87a219c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/ShizukuClientProvider.java",
+      "bytes": 2277,
+      "sha256": "8ecab91a14f1327be0f9cc35ee41c025ba6273ec7b73d100d3c1e3d2f90edba9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/shell/ToolProbePolicy.java",
+      "bytes": 2022,
+      "sha256": "7155b253f65aca71e3272cb8dfb88f3d83744e4d0eb594cb5a30009091bcf122",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ActivityPainter.java",
+      "bytes": 1840,
+      "sha256": "f71f01da85fb583139acbc051c1660b1d62eb3b0531fab44e8ab07466fc32c85",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/LauncherIconSwitcher.java",
+      "bytes": 3198,
+      "sha256": "750c074814cd137aa13965e8aa655e56c9cf54ec2c3d1c36528cb728686e87e9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ThemeColors.java",
+      "bytes": 772,
+      "sha256": "a1750cb5f5f1ce51f01d98eaf4fb4aaf88af8c4c57da5857a9ac41e78f161b12",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ThemeController.java",
+      "bytes": 4623,
+      "sha256": "bf9c99c09c506efebe183247cfb4b15eb3d7e2309b653ce1021f8f1e5294e098",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ThemeManager.java",
+      "bytes": 2072,
+      "sha256": "166bffbf9bd0d7ac67321e305f5618090ec83b830636086fe1c70cff80fab726",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ThemePrefs.java",
+      "bytes": 728,
+      "sha256": "14209edfdd170eec3940317a74259d3fa6f64a9cf3ef03859e59b776015473aa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/ThemeResolver.java",
+      "bytes": 1819,
+      "sha256": "964dbc000f0dbae3ea793575d36975a8fbc5e236af6a6490822b4f887861d78e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/theme/WebViewPainter.java",
+      "bytes": 403,
+      "sha256": "cc42c002193c2f9439e6c7649c76037ab76ae193a957e27e2a286a4b55cbaa19",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/download/FileDownloader.java",
+      "bytes": 18953,
+      "sha256": "09b5ef9805d33926466c02393167872ce2ab6d2567943af3f98b71138e58ca27",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/launcher/LauncherDarkActivity.java",
+      "bytes": 415,
+      "sha256": "804c1b35f8b830f5f8ce0f8e7c9236df2c2d40d1ad790f358add09262f3d0c35",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/launcher/LauncherLightActivity.java",
+      "bytes": 418,
+      "sha256": "32f9cc97d2c65a320069f5aac88f8e5ce6aa1e24ff9ed0099daa6932737536e1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/lifecycle/AppLifecycle.java",
+      "bytes": 1068,
+      "sha256": "55c2fbcf5f6f2978ddaa0a67f525b4c89fadf9966f029d958748813769b0a41a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/lifecycle/BackNavigator.java",
+      "bytes": 496,
+      "sha256": "7727f780e3e2d5b08af1bebe12b0796b23c9314e9552dc68d12eead546975518",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/lifecycle/ThemeRefresher.java",
+      "bytes": 1441,
+      "sha256": "e81717dda8b2d13c8fe9b1cb10ddb324b97eb93eef2bf1f9d38b2ff2d9f1e7db",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/MainActivity.java",
+      "bytes": 27480,
+      "sha256": "66636d770240bd42827bb3905c63223d20d41fe3303047f0f3345a710c15e8d9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/LogExporter.java",
+      "bytes": 12215,
+      "sha256": "79fc8e2ca9ae339cd26b0ba42b707bb77658fa41cdc1683228255587ee4d6489",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/NativeSplashDotsView.java",
+      "bytes": 5754,
+      "sha256": "168dbf83ddca040a1187af8993bdc98b07e97ea6e3783a4c5f9966abab5a8b62",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashAnim31.java",
+      "bytes": 3956,
+      "sha256": "0beb84a176fb3d582dae5f6d51b6c5eb9351deb6644b1ed0d5bf7e924cf53974",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashController.java",
+      "bytes": 5179,
+      "sha256": "b7a3a98ef5dceab16dc10c3b1475d7d1bd074664edd3b589b4046aee2e3a59fa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashExitInstaller.java",
+      "bytes": 580,
+      "sha256": "5b7920bf8ec51c1cb8785196df52f2d9531adc68f2deed486845bbb0477dd297",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashLoadingHtml.java",
+      "bytes": 3941,
+      "sha256": "d1e2b9ccbab378b574535e42673929673a6be397300086162e04e5d1f75c8dac",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashOverlayHtml.java",
+      "bytes": 6713,
+      "sha256": "b7c6b32cd5d505ac9444cadb75f541b8c90b2542f2c12e725d84c0345b0a31c8",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashRetryBridge.java",
+      "bytes": 2285,
+      "sha256": "e1c85687754aae1a7472c80ddf5ed3a06e8fb6ee8da786d47cf820b6b1012ac4",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/splash/SplashRetryListener.java",
+      "bytes": 169,
+      "sha256": "0c8020251c4f66da1b01d17e9671e2f3cf696c3053549948a1a3091606659c59",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/AgyWebChromeClient.java",
+      "bytes": 2682,
+      "sha256": "f47d86ca5b17c733fe3c9790e5e3aadbfb40a6fb19fdb0b0840361a12a0a3d94",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/AgyWebViewClient.java",
+      "bytes": 6972,
+      "sha256": "78788e7d84677ea15b3463ee3808fe13fff3140e74e059cc19317cc89c808448",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/AppHtmlInjector.java",
+      "bytes": 3618,
+      "sha256": "24d80ace5bcd919cd72c40d03c2267ab95b7f31911ec55b13b8317416d29af48",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/AppLoader.java",
+      "bytes": 1904,
+      "sha256": "558e645ebb48671d7af707ada6f4ad214619d8b788323c86db96a5d1141d05a5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/DesktopModePrefs.java",
+      "bytes": 749,
+      "sha256": "c8521c3f7e780b9bb5779fc5e567dbd0226f8be30e742f204162925ea16ba04f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/LocalAssetServer.java",
+      "bytes": 2853,
+      "sha256": "bdbbd01abb863156c2504f17f2e07cb45bf4a393d3dcd36c84152a73e328353c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/PopupWindowHandler.java",
+      "bytes": 3481,
+      "sha256": "43b5d40f82839de7134ce02b418679162979f9a9f13fa451393c5c0a2fa621c3",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/WebSettingsFactory.java",
+      "bytes": 3178,
+      "sha256": "7f668509f8e89dc7735c78459d15496ac10060398d02e8e944e1fd23591cd529",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/WebViewFactory.java",
+      "bytes": 2227,
+      "sha256": "a9f2fa92a9ee1af867ec678e01ec254c1f3735ddacedf3357b707ac8af37aec2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/WebViewHost.java",
+      "bytes": 16053,
+      "sha256": "e4abd222438c2566b45d8fc2d37755bf8b36267279dbb65a3be4d99ebf111b69",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/ui/webview/WebViewLifecycle.java",
+      "bytes": 1528,
+      "sha256": "39c38d9cf01941625cae428c1126bbd1b88ae8e4ecffc5b90fee2ec1cc5193f8",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageEventContract.java",
+      "bytes": 17729,
+      "sha256": "f86378e4e7e09019518a925c70c74fad998e559a9ece45fa4a0c58dbb1c8cbf2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageFilePublication.java",
+      "bytes": 5754,
+      "sha256": "ffa8cc50225de2600c007cdcf221d4afce159888f8036a27aa5fa8414946738d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageIndexManager.java",
+      "bytes": 32167,
+      "sha256": "ae0863801c01f8ec8da348abeac5ca7ea6283254db4eec0e06ffa43d5a677b05",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageIndexSqliteStore.java",
+      "bytes": 36441,
+      "sha256": "9d93dee5ca8eea228ba16c01851d0650233520ac03eb468a1fe93483a0b67701",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageMigrationVerifier.java",
+      "bytes": 11628,
+      "sha256": "928debfe22b63520b0efb40987c8bb7bb773e0de7eb9354ba5c1535d0e746963",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/usage/UsageStorageBackend.java",
+      "bytes": 4698,
+      "sha256": "e4e076a6a2c769261861a36f8d8975d398d47744de41c1bc9fdf5af1c5930a4e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/AppFileProvider.java",
+      "bytes": 5121,
+      "sha256": "c80f167ff1ba8d2c0186b44f4cbd87c6f3aef8a8496b0090a0ddba7dd5ac4593",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/AssetPicker.java",
+      "bytes": 685,
+      "sha256": "ada5aed90d40a08277427835177ce470f7dadc60da6512a965e6c955317258e0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/AssetReader.java",
+      "bytes": 515,
+      "sha256": "e2a46054d181abddc28551212fdc2eda0ea806bf5d23b368a3ae1ebb24b71b34",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/AssetUnpacker.java",
+      "bytes": 2315,
+      "sha256": "02e827fd8deb3b439bb145a7a7b8d83078178e8e3fa1a72a44760826c37f4cc5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/AtomicFileWriter.java",
+      "bytes": 3816,
+      "sha256": "029719617743f5f576ba9511e44ae22f019eeeb0a44fc0b4ed142889774b31ef",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/CoreUrl.java",
+      "bytes": 534,
+      "sha256": "c09ac231afa94f5005a503d2a45e94700f9b413746b0eeead4f47449cae44a3a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/DocumentsContractHelper.java",
+      "bytes": 2557,
+      "sha256": "90f8d875e15cf0a9f9c4a5934585c4fa9819e315791722783d01aef40f179869",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/ErrorText.java",
+      "bytes": 415,
+      "sha256": "a95d455c4af3e816a42fb83c4299be358e2cbd28935ef8a7f8c6433a9b004f08",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/FileModeUtil.java",
+      "bytes": 2892,
+      "sha256": "6092927457523fccb933afe659bac72fdee9bf6bd55d0491459156dac657e759",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/FileSharePolicy.java",
+      "bytes": 1165,
+      "sha256": "56c559de54942e216ff378b8835849e3d10b47b404ccf4d9828f10e8c6c3e830",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/IoUtil.java",
+      "bytes": 2745,
+      "sha256": "a8a121aab5f3e5a4ccd03e928d62b0eeed168dad851f83e536bbe0c5274a29a5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/MainThreadPost.java",
+      "bytes": 404,
+      "sha256": "40757a83208cc77107e2f31a9f1231a9bea73679a4c61265fceb2f35fa2a3f0b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/MimeTypes.java",
+      "bytes": 1671,
+      "sha256": "4d1fe698c7f496ef31fc873ff18c4c13631b2fe73a114ce023e69162f59f1a11",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/PathSafety.java",
+      "bytes": 479,
+      "sha256": "f29c1cfb9ec6b205bcd9a4fab01d0f877ebef98b72140b97621acf3f0603cb26",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/ProcessUtils.java",
+      "bytes": 1392,
+      "sha256": "c6c5cc1bf628cf62666100a6ed6f4812117d3871e552bfbf2f2717ec10e12740",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/SensitiveDataRedactor.java",
+      "bytes": 6366,
+      "sha256": "3de55a3cf08842c7871114bda699246ada00eb67289d711171007e6cc7248170",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/Sha256.java",
+      "bytes": 1545,
+      "sha256": "6d22baf3ae4971b385145594e13752da5f87380faaef504982aa5557b8ae580c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/ShellQuote.java",
+      "bytes": 371,
+      "sha256": "539af8095b48922cf773a055c28f3c9f6848a58c688213a0ba47e067c673287a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/StreamDrain.java",
+      "bytes": 442,
+      "sha256": "0d26b5bae6810eef672cdaca371225a42107ea7a88d7ab3b6d78bf12f65016d9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/TrustedCoreOrigin.java",
+      "bytes": 542,
+      "sha256": "47d5373524db804c224073ffa62c91585afad70facf3379824f85ae20d101fb7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/UriDispatcher.java",
+      "bytes": 4564,
+      "sha256": "6e8552a174d3641960ded46336275f4f91e748b982dbbcb5dc447d727c8864bc",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/util/ViewParams.java",
+      "bytes": 434,
+      "sha256": "ce856ed4914cd2e2d9d6a1175e019caa68b19650385f1a406258e08c8cc9ba3b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/workbench/WorkspaceGitBridge.java",
+      "bytes": 48687,
+      "sha256": "0074679caa516247e3aaafe4660bfaf044fc01c7d708b073fff729a4868206d7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "app/src/main/java/com/agy/workspace/WorkspaceIndexManager.java",
+      "bytes": 45945,
+      "sha256": "f0134f5f41fd1fc1ec83e3e00d51b1758a88af2064fe3017f42d18ad44727252",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "config/app.env",
+      "bytes": 863,
+      "sha256": "7d0524e89534fd9387e4e527af26b94aa77d0360952aa62cfc406401c3a3c608",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 10340,
+      "sha256": "8d8d2cf79af9a91ef15495930c25a28072ba50ddac622be2194de5ee30896e88",
+      "role": "license",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/01_gen_config.py",
+      "bytes": 6830,
+      "sha256": "fa139a9612b4d0d88cdb4e3ffb5304f2827dae0e21078be6c1be78d900854bc6",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/02_r_java.sh",
+      "bytes": 1555,
+      "sha256": "733fc9fd540f7700d9a8b68a23d657520ed7b34284a13533ce36dbe9c07025e9",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/03_compile_java.sh",
+      "bytes": 1421,
+      "sha256": "b79196f7865a7c6b9f8e95c2472e243c0ba0e68223edb1683eab5c355ce5f751",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/04_dex.sh",
+      "bytes": 1411,
+      "sha256": "6323390d6d79dc0fa42c549acb43d9c2dce4d49ad65cd49d6bbe829a52bb4726",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/05_stage_assets.py",
+      "bytes": 15201,
+      "sha256": "83b230598cfc4343c35612cddfc2159275e3f3ab01676a8e3241a1625666a8ae",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/06_package.sh",
+      "bytes": 2568,
+      "sha256": "17f982261dd084086a224f9e7c3092335b97c33a48a5649119a31bccdd0a4dbe",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/08_sign.sh",
+      "bytes": 1778,
+      "sha256": "658feab1c68330ddbfa4aca89c1ff1a4fa7a1aece125f7ba8265566df7551f55",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/09_verify.sh",
+      "bytes": 1155,
+      "sha256": "9747d83c86f15842536afb4aeeda2febfda42100f55b0725ce2127e5bb431212",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/align.py",
+      "bytes": 6618,
+      "sha256": "6f01a5c48ec972fbe4a66df901f31fbbf8d86989c8487421ddf5cffeb706799e",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/build_apk.sh",
+      "bytes": 11426,
+      "sha256": "304d45541d5876979b549326bb440cbd057a18f19f097b14bcc092d5cce3ce58",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/README.md",
+      "bytes": 19150,
+      "sha256": "280dd7ba2baa057ca398e5ac553363d4f374b71cb1524351e4a1028305633c56",
+      "role": "documentation",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/tests/run_all.sh",
+      "bytes": 851,
+      "sha256": "dddff645343bc2eb1e6260f4bc90d22eefdef89f72fb84fddc040d381fa759ed",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "modules/builder/tests/test_builder.py",
+      "bytes": 18678,
+      "sha256": "9036fe57dbcd40994ab331d90720b1b7c244ccedc5b2280dd80740e4ca758a84",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 867,
+      "sha256": "c9bbc40628007679021b87b5c8cf507ecd6f401b108dc2e92c73a430ead9738b",
+      "role": "documentation",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "SNAPSHOT_PROVENANCE.md",
+      "bytes": 807,
+      "sha256": "e749db57aeec520aa3601580e4f3e54a3a25b2e305eb5b95dcebe73cf8c377f2",
+      "role": "documentation",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "SOURCE_ALLOWLIST.json",
+      "bytes": 62173,
+      "sha256": "6e4bd8ed79236f62034c9bbb074231675fcf2f29e25dbcebb8823d0a9469de7b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "SOURCE_EXPORT.json",
+      "bytes": 130847,
+      "sha256": "032b42f864f24a092e80d46772a869930342d22fa7bfa19984e8adf9a21b8e01",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "SOURCE_REVIEW.json",
+      "bytes": 10308,
+      "sha256": "fba18a55719d0f858f05bc1139bd8d8dc340e1140770904b212d4222136ee37e",
+      "role": "documentation",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "SOURCE_REVIEW.md",
+      "bytes": 7746,
+      "sha256": "5f41dd51be44541912aeab4c35953cc2764062195fee56511bff188a74e17c62",
+      "role": "documentation",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/build_public_sbom.py",
+      "bytes": 1437,
+      "sha256": "524ad0094b374a7bb90d91b05583d72f81528794ffc32b4781a46c39a0234141",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/run_tests.ps1",
+      "bytes": 12325,
+      "sha256": "f50f3a95e68f72a1c078779597b11bf943e4c14b33aaca335623b788b3a0655d",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/app/Activity.java",
+      "bytes": 200,
+      "sha256": "b223f4bf90b2fcb2205c8b7d40cf87d09e8d544550dcf5756f4856c686f809db",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/app/AlertDialog.java",
+      "bytes": 1207,
+      "sha256": "cb751fec4c5f0e7eab9c41a7e23a3a75909bffef543cfe7197d347339a7ad679",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/ClipboardManager.java",
+      "bytes": 109,
+      "sha256": "a0073e590c1a09cd12b231a5accf34ddfcbca611db4cc16c2d23957f7465deee",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/ClipData.java",
+      "bytes": 283,
+      "sha256": "7c164e7f0b8411a1b16e802d2bfe968c4ce58c30cd7b5443ea0dcda90d458aa2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/Context.java",
+      "bytes": 2557,
+      "sha256": "d407dde87667d9c45a06ee8c141325f64e36dd184411007d0c318f1040d1e5b3",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/DialogInterface.java",
+      "bytes": 158,
+      "sha256": "c309d49b95f13acfd1d72cd0f6915dc2b7808ee6c515e9010f608d82e2e6ed93",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/Intent.java",
+      "bytes": 1652,
+      "sha256": "f983ad5a0ba3c10847c68d9a4542a5b74f7b2fc82523f54f7b169a0973e2d6c7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/pm/PackageInfo.java",
+      "bytes": 286,
+      "sha256": "1734c7972807ab5a96e47641b594cbf7aa4a920cf1d66482b12e0e3a2ce836e7",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/pm/PackageManager.java",
+      "bytes": 245,
+      "sha256": "1e587048f603b9215c6ca9ec6098760c175659cbe153790146539b2af3ed7a4a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/res/AssetManager.java",
+      "bytes": 829,
+      "sha256": "eee48c6e1cf9805296e476b1e5baf0cc174cee88402caeeb1deb1c7ef04af28d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/res/Resources.java",
+      "bytes": 1453,
+      "sha256": "eba35556aa473d878127f67668b374a1adb91012a7e5d8b73dd06bfe31547317",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/content/SharedPreferences.java",
+      "bytes": 4756,
+      "sha256": "1076ba66b036da3b80f254b1b0fd2dafd639f7a780c38c77bdd930758352ed0f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/ConnectivityManager.java",
+      "bytes": 1671,
+      "sha256": "6c1df07d5e5966c3ce56900aa657953655a6356958158d561553418836ba0eae",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/LinkProperties.java",
+      "bytes": 691,
+      "sha256": "bf4c5193cc9d2a90c877e95aab7bcae297db8cf3495be265bf8ca8a634dcb8aa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/Network.java",
+      "bytes": 47,
+      "sha256": "c909e8b6de9b25df1dd5c5d34c4c89c0357a24c000367705cbaa2536af3b44fe",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/NetworkCapabilities.java",
+      "bytes": 392,
+      "sha256": "f26594cc43c7da9e7ab4ebaf586223414a870adf29dcdaa8d786c3bc484a571d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/ProxyInfo.java",
+      "bytes": 809,
+      "sha256": "61151e0255140f29ce301ebe39020a4c80a33f9bdd7a9c9fb99c1b2d64a0b529",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/net/Uri.java",
+      "bytes": 327,
+      "sha256": "bb71139f26d58e3d5e6ccab25baefe1ab2416c53c0b515ca117bceea19c084de",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/Build.java",
+      "bytes": 610,
+      "sha256": "27b19ccbd557e9a296fba28393159a1378a1e12b11bc04373111bfa6a4343021",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/Environment.java",
+      "bytes": 320,
+      "sha256": "bba62c89f75f126fe7298efafe17dfd2f864fa46e260134980048731080d5926",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/Handler.java",
+      "bytes": 240,
+      "sha256": "7e6c3f338df1569b8830a76f2c09d27635d896848315af800bf709c5408f9684",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/Looper.java",
+      "bytes": 205,
+      "sha256": "eee8ba180afae51e8ce4ecdb89f54104aad95430e2a64e6abe23e75d90a8a9f8",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/PowerManager.java",
+      "bytes": 1055,
+      "sha256": "9e069ae3a45475eecad1d0ece42e727ec37498bbe3f9c11110452e127c024eb9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/Process.java",
+      "bytes": 553,
+      "sha256": "0aa29498b74f04dc576efb19094e347cfecb4882adce904c18600a5bd1fea8da",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/os/StatFs.java",
+      "bytes": 692,
+      "sha256": "dcacf700773eb2d8f519405ef9ece2c1ba25d3f56c84c41407a0ed879734b5a4",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/security/keystore/KeyGenParameterSpec.java",
+      "bytes": 1553,
+      "sha256": "32c6c035e6058f5a23fe31c45fce92630e6e6c16b7902535f0c0208349e720eb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/security/keystore/KeyInfo.java",
+      "bytes": 370,
+      "sha256": "5d88399ef7e7c3805115ecf029b5eef8adb9036b8ac216d091e3048d2cfed695",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/security/keystore/KeyProperties.java",
+      "bytes": 391,
+      "sha256": "fadcd3eff849b1628b5034bdcfc4b96f9978f34d94580691b472cc56a624f6ab",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/system/ErrnoException.java",
+      "bytes": 227,
+      "sha256": "9a0bec5e5685611431a7f8d747e61e134c8ddee48e502ce61d9e20cbd53b0e98",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/system/Os.java",
+      "bytes": 1514,
+      "sha256": "a7d8ebeb35abe09773a59f66561bcd6c387cd665f2a28a25067a97ecf33cf97d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/system/OsConstants.java",
+      "bytes": 381,
+      "sha256": "72420ba4e7d73f99cfe96794090ba51f567cffbd1131915c47edbb42a3d71a27",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/system/StructStat.java",
+      "bytes": 153,
+      "sha256": "503a605ec3f1e53d28463b16d70aa2865e2bba723d32ee3cbbbea10469f691fa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/util/Base64.java",
+      "bytes": 1943,
+      "sha256": "9f7e2fbfc4069a82f86486644363afa533098ad475f23884908b4cbe16f5291c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/util/Log.java",
+      "bytes": 450,
+      "sha256": "5d5f99a7f0e93d5bc811c9d6c35ad3bbb83b1831a7ed2daf5d588fcdcab730e0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/webkit/WebView.java",
+      "bytes": 176,
+      "sha256": "b3f33210737d9898199e29d4ab576f4559afd7b9009302edd06517cdebb1ec9a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/android/widget/Toast.java",
+      "bytes": 313,
+      "sha256": "ae2745af29ad894a3fcb4ab982d5c4f9b0c52405a17aceec5ba14507ff1d30bb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/BuildConfig.java",
+      "bytes": 750,
+      "sha256": "712e332493dac9e808acd481fe286c4fd1b99705d50b79c0b5ead78f454c6fad",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/core/CoreEnvironment.java",
+      "bytes": 221,
+      "sha256": "43b85097115d1f7fcf9bba2c5b66b400f5bee5602c982f3c05c6d4f8d7756deb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/core/CoreLauncher.java",
+      "bytes": 345,
+      "sha256": "4837a1b5515e377b36430bfcdb2fe0ea4736d818f9207fa402de1407d531bded",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/core/CoreServerService.java",
+      "bytes": 517,
+      "sha256": "c79037169ec77f260e72add8782e107a828e3b03004d9daa63be96f79c09011b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/core/CoreServiceLauncher.java",
+      "bytes": 250,
+      "sha256": "b8979e6e2c953262a5a41572840095504683f8c76f6301de6d69953f1a40ffd6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/core/OpenUrlWatcher.java",
+      "bytes": 238,
+      "sha256": "edfb45e5952abd7cd964c894fb687a04182fd74db22cee820a8ab6eab5843825",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/install/EnvBundleManifest.java",
+      "bytes": 373,
+      "sha256": "e0d1d588a1ae7571140efb8f080f66e2caf587642858515384bd4891c5e41d7f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/install/EnvInstaller.java",
+      "bytes": 574,
+      "sha256": "6c7b9c80d074b43e798c80bf309b20f6c56163d2e5eb86abe03637eed0d5af67",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/install/SeedPackageInstaller.java",
+      "bytes": 397,
+      "sha256": "12c9b6979ae244f874613fafe15579174ec4aae3927433263625efd8504febd6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/oauth/CustomTabLauncher.java",
+      "bytes": 190,
+      "sha256": "b501448c519e6f70734f474ac8fc5b5abd44e639a10d404c2b1d838441543e5e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/R.java",
+      "bytes": 3354,
+      "sha256": "2ae653649d5494020950c9ef2746bde8ebef7127e826600931af019bae8b819b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/runtime/NetworkConfigWriter.java",
+      "bytes": 147,
+      "sha256": "ba9f0e32840c2b78a86f353eaded682ea31d2036d597dd95e733684b3ae9b3bc",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/runtime/NetworkMonitorHolder.java",
+      "bytes": 210,
+      "sha256": "549b845c11d2842882de7d3d717f1b85ad399253f47f2ca72829aac66961d050",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/runtime/OnboardingSeeder.java",
+      "bytes": 193,
+      "sha256": "0bf4bcf2685b8f730a993432b36926cd4cc32ff08fbd64159b3f805871190d4d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/runtime/ShellBridgeInstaller.java",
+      "bytes": 392,
+      "sha256": "da446269563c5c11b77ac2aeab2bc61dcf4b36b507094f86d86fd600a0e65295",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/shell/EnvDiagnostics.java",
+      "bytes": 307,
+      "sha256": "b9e0e78d2008c4d00ad459c3165df82995a12c5ed5aafd68ea8be6f9ddb34176",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/ui/MainActivity.java",
+      "bytes": 205,
+      "sha256": "2cf52362683adfa8fcb493fc1303af19787301b399b8023562b8f4f4aa288123",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/usage/UsageIndexSqliteStore.java",
+      "bytes": 7650,
+      "sha256": "462e7a38a2b33d05090a910154b3b8993246009e91bf8c13a0382171c9daa6f6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/com/agy/util/AssetUnpacker.java",
+      "bytes": 1226,
+      "sha256": "0107f47b2739d0a4b569904664c59b293954b70ea39eab0b6f972cd50e72a5a0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/org/json/JSONArray.java",
+      "bytes": 6022,
+      "sha256": "d49a1570f3150d2426201789e8c2440b429cb7c893588757d45c52913a535f68",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/org/json/JSONException.java",
+      "bytes": 214,
+      "sha256": "85414fb5a2a85610d0fcf17041db7ce9372d5784b6e4840b1f0145c322e16c49",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/shims/org/json/JSONObject.java",
+      "bytes": 14958,
+      "sha256": "526ab489e451e5ccd2e0cf2350876fc7596bcc3f463abe9a5de6d62455634a50",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/AssetPublicationRegression.java",
+      "bytes": 1123,
+      "sha256": "0f476da4db931337aec980e1ca9b16c0a1aaad0c1fbbc53ee6ea499643acf09d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/AtomicFileWriterTestSuite.java",
+      "bytes": 2313,
+      "sha256": "9d17ff132cb932a2dff9b4c8458508978d5e764fdbcebd82e9433e54a93665ed",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/EmulatorRunnerInstallerTestSuite.java",
+      "bytes": 2679,
+      "sha256": "ab64efcf6df127ed3517214b9a77fdcfa33b1843c1c7fe6b9ce53847bbfbddaa",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/FileSharePolicyTest.java",
+      "bytes": 1341,
+      "sha256": "d362606870732ed8f2ebd7e9bc561a8b46f05c66e71d9959efc021a43bdc41af",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/GatewayAuthTestSuite.java",
+      "bytes": 1980,
+      "sha256": "68d8bd4d9ea8d324b4daa8152ea8c0f3b5a8d42dccfc44a0f305989312799995",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/GatewayFramingTest.java",
+      "bytes": 1732,
+      "sha256": "52840c41b028de03d88213a24398872b0fa8bf89dc81669ab90edd52d52bfcf3",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/LoadCodeAssistTierTestSuite.java",
+      "bytes": 20391,
+      "sha256": "7bd56c7f014a9ce80bc6714db6c8eab817f023ebd6a6e6ec188856270b05aea3",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M1RuntimeTestSuite.java",
+      "bytes": 72087,
+      "sha256": "a14677f4ba847b843a9efb27355822f08b9fae313c07cb7a3e762ae4ad677068",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M2PromptsTestSuite.java",
+      "bytes": 43153,
+      "sha256": "ca1674cc52d1dba3a40932b891ee57869f97e5b6ebc29c9fade5680568a07da9",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M3UsageIndexTestSuite.java",
+      "bytes": 40221,
+      "sha256": "097c8f451a3816b9397e91a19db83880ada3737f92f32aef76c5db67cb21fae9",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M3VaultBackupTestSuite.java",
+      "bytes": 59801,
+      "sha256": "53bce0d3d3a5231fb735c90726a7383d394566edf1ac34bced74355e76e44be5",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M4WorkbenchGitTestSuite.java",
+      "bytes": 24208,
+      "sha256": "0d6ed24a2b623adf0eb82eda8d61aa2752ba41c33c43f7ae2a2154ca0b9cf557",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/M4WorkspaceTestSuite.java",
+      "bytes": 23716,
+      "sha256": "e95ffbdcfd09149c48fc98fd0986aa66b4cd8da51f2bf79a729b9ae1d7c36de4",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/NetQuotaHealingTestSuite.java",
+      "bytes": 24304,
+      "sha256": "73a8f269369ba768f909d40bfd5b5d0587bca0d83421708e08fd205002d783d5",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/NextPublicationSafetyTestSuite.java",
+      "bytes": 2963,
+      "sha256": "fe1d6f35e5181a3219093b9df37811f30f3fafa812eb5bd03cf7d3884f0eac82",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/PublicationCompatibilityTestSuite.java",
+      "bytes": 4790,
+      "sha256": "9e0fd9a48164ce62d93c7b357cfbdf8d910eb1c3eaa92fee1167b7c5e10c6327",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/StreamPublicationTestSuite.java",
+      "bytes": 3087,
+      "sha256": "14610a39e057328e4f2167db2757769bcf725a013f719b28e5b34012418176c4",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/UsageFilePublicationTestSuite.java",
+      "bytes": 4977,
+      "sha256": "b213ce5ae9ccc0a0a0b9d0693d38c4c06d19eed3e7e793743084216545a28cda",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/VaultIntegrationTestSuite.java",
+      "bytes": 6172,
+      "sha256": "8539d0e69600f4273089c3fa2b6b315b96611e8a51a0c562b7126263bb673d3a",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/java_tests/src/VaultTransactionTestSuite.java",
+      "bytes": 5007,
+      "sha256": "0a5af04a19fee66e95d98e9d54a949bdf329c276b3098c44b2320998d70ae5a6",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/public_source/export_public_source.py",
+      "bytes": 8287,
+      "sha256": "1c3b75f38fab7974c9542e2773629a4f2be98f1b7d39a2b45c8a519cea37cc00",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/public_source/NOTICE",
+      "bytes": 1190,
+      "sha256": "3dd723cdadf40ac1e07e5975c4df6b08e28e85daebaf1aef290aaa6a33756d07",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/public_source/test_export_public_source.py",
+      "bytes": 8521,
+      "sha256": "2b8f1c45610684d74f6bdd22a51206382601a93347e9bc51f52cfa7a9af56fc2",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/public_source/verify_source_checkout.py",
+      "bytes": 6118,
+      "sha256": "b2fe4a9e3f8c154914a46aa5db05c23d9bdae3ef4dc8606cba42b0ccfccac8a1",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/sign_public_apk.py",
+      "bytes": 2861,
+      "sha256": "940163b37c2842d29fd53c81665a41c0a508babb86fe10f4811bf25f1d63d161",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/test_public_apk_hygiene.py",
+      "bytes": 1697,
+      "sha256": "bf9205f558409a31ad223825c398243bbc83a0c5bd5b9e5428fafedb92348429",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/test_public_release_gate.py",
+      "bytes": 9008,
+      "sha256": "ce3ff655657c598ef5c3be30fc9cb3f8b05c6ba6afd19f6b23603046af42e1a4",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/verify_bypass_apk.py",
+      "bytes": 815,
+      "sha256": "64f7053e84bbb8bfcdd0a697f4230b508f4e67811342a2880c5c3ba8372b2bfc",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/verify_public_apk_hygiene.py",
+      "bytes": 2346,
+      "sha256": "5257bf54f7d5bb3bbc434766498fa4fdb0283fd668c51ad05b1c845678ed2f86",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "tools/verify_public_release.py",
+      "bytes": 9757,
+      "sha256": "0531317e4b27c0781a1a794127763a812675de2cde4c6c030eda44ee5a631e25",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/diff_worker.js",
+      "bytes": 16691,
+      "sha256": "7cbda40d32a5ac8c52f52aee441d50e3e70216b7c1291e42f8c31e007331df54",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/patch_main.py",
+      "bytes": 175636,
+      "sha256": "73074352e0115916614f1b246f6eae97ed761a5e1c0b72794c860513b29d3a6d",
+      "role": "tooling",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/boot/custom-elements-guard.js",
+      "bytes": 504,
+      "sha256": "c307e0aa7e9942e30ffe470cda2e169bd23daef653789e10ad8a812c6af91255",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/boot/theme-bootstrap.js",
+      "bytes": 1303,
+      "sha256": "c9c43922b8a290c0b508c7eec182b4956bb3b99dde04ace213b3e3f4a6f83fd1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/config.js",
+      "bytes": 923,
+      "sha256": "e2d35fbe00dd2397d5ad65d0134e5b5603893ba2766fbff90e9aa0c104bd38e8",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/csrf.js",
+      "bytes": 943,
+      "sha256": "4e2966b4fbba67254dee0538f6e8e9d2e95c80ab93bc52d23ba26e22b0d401d8",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/endpoints.js",
+      "bytes": 4000,
+      "sha256": "4f7cdbf5df1382d1ae81f1037c396f40666702ea18659389b9c5b9f1e13f0f1e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/fetch-rewrite.js",
+      "bytes": 20559,
+      "sha256": "488b074f263512ae96f64446fba4b1e993f1b2bbb274bae74c714fcb0c7fcd1e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/namespace.js",
+      "bytes": 865,
+      "sha256": "2fdfee905276a16421ec790b0665f63eb0f6ec9363606b75f9b71ff350136755",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/polyfills-process.js",
+      "bytes": 1069,
+      "sha256": "c9db028cf849098cf0b91d2510a3ef703fc5b09b121025a0b0b41008ea2d5a0a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/core/public-api.js",
+      "bytes": 500,
+      "sha256": "90f6274ad9be5f73f9ab91c07ecda01532f6be0699f90edb9ab2d7cbba8ed218",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/config.js",
+      "bytes": 6960,
+      "sha256": "15bb074e5d23a62b54204c7bbb7347f46c4e41740f2722440c0fd79594ce9503",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict.js",
+      "bytes": 119011,
+      "sha256": "d09017bb1f57f24dbc12f488538b917d0b4f3129d7c36a10bdadb1ecfce1c11b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_extended.js",
+      "bytes": 119985,
+      "sha256": "a38d7c28c94b823f7d4cf47c68255452f48730347622bfd5d82a5a984db4a09d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_marketplace.js",
+      "bytes": 39772,
+      "sha256": "46fcbcd09ccd558993194473f4191c918e898ce4effe1a0671bd89d33286d0d2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_plugin_details.js",
+      "bytes": 24715,
+      "sha256": "3fd0fa47260a19202570665e7e4c6907646b113acab8d37c30c5c4b03636ecf5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_plugin_readmes.js",
+      "bytes": 65070,
+      "sha256": "fb7d4c0c90a9590bf9d003f3ca81290544b52015c19c4f8838d36020116415c1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_plugin_skills.js",
+      "bytes": 129339,
+      "sha256": "4f6341e4c4d23a5a01d672ced855a35164b5eb67020400efcd4363bf18996419",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_settings_workspace.js",
+      "bytes": 85280,
+      "sha256": "9f2d775daa1d173465e7b186ff6a2a810a31dd4fb82826b692fc12b686c06b3f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/dict_ui_remaining.js",
+      "bytes": 75562,
+      "sha256": "5f068f7f9c1b04909edf2d109718b666fb3b86a35ac55ba5b92e7ee36987216f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/install.js",
+      "bytes": 7217,
+      "sha256": "1fbc4844f5c0bef8e4628d0ab771e11a787d83ac684ddd7e1947e1e67e2d00aa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/public-api.js",
+      "bytes": 573,
+      "sha256": "522f91dabd2bb8541217085efcd23399b229c3985c2cf9993b4f9f8b698fb652",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/translate.js",
+      "bytes": 18485,
+      "sha256": "c5d504aef2b997d781159c59e94bfac0f7219b9e96a0b8bb6060af74f284e9c0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/i18n_zh/zh_hans.js",
+      "bytes": 10420,
+      "sha256": "bfb1a6c4f4a074da3f7567befd7655bb8bfe720afdfe826256fb91ce494a446b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/arm.js",
+      "bytes": 1032,
+      "sha256": "8564f2e5a0db50d62c30545d4b2bd7599c4cf01192cb234a5318200843f847c1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/console-hook.js",
+      "bytes": 470,
+      "sha256": "1b72b2df2cf1e536e464d7558d452a40cd53341c4659d2f64468fe2e9c4f526a",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/detect-ui.js",
+      "bytes": 1080,
+      "sha256": "043583485a91342f8a7a7aebcf02588c1ab4b0f04b7724bc472650b563c2b6f0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/error-capture.js",
+      "bytes": 1164,
+      "sha256": "d329b32dcb124bdc4c814bf280f57c34d41c21718b92cdf0f94989ab006ac4cf",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/public-api.js",
+      "bytes": 320,
+      "sha256": "403d3beaeba9c8989f1630c0389e826e8ba108f3a7f20370a3fa9983598409aa",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/startup_ready/signal.js",
+      "bytes": 762,
+      "sha256": "eae5a93810309e0ea5be620692ff136c273364f10da9b5fe5dd177f2fee82cde",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/theme_sync/config.js",
+      "bytes": 747,
+      "sha256": "acd2201d20138c4c8962afb84e852e1a77ab16fb2ffeecb24aa5a3039aa4e5ab",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/theme_sync/install.js",
+      "bytes": 1890,
+      "sha256": "9d92b8b3c1c76d4545705b62269af183e0fbd0a825ae41eba748d9a38cfc0376",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/theme_sync/notify.js",
+      "bytes": 3822,
+      "sha256": "9c3b2125097d87d1aa5b7d239d5e853ff2af008aa6e94e019df8a60c46528e6e",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/theme_sync/public-api.js",
+      "bytes": 655,
+      "sha256": "8597a5c4fec359d4e7d29b4f7b72554b17e92f5cb3ca3d6bd521da630e2279be",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/theme_sync/resolve.js",
+      "bytes": 1050,
+      "sha256": "32f0d2413426f85fec27db6a71c6f6d54226c63552585a58a80fb06eb78e880b",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/config.js",
+      "bytes": 749,
+      "sha256": "e16cbff6e883f9335b2b32325be9159bd4c33723b9f439f5711df1da33ba68cb",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/detect.js",
+      "bytes": 698,
+      "sha256": "99d21672952e491e9c57fa9ac854fe095fa1b1cf95d4883de5bd0995e4f0ba06",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/install.js",
+      "bytes": 694,
+      "sha256": "3878ffbb195c1760e2108a88d95b3e8a2424681480b1e8ceab3b640592ebcf4c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/open.js",
+      "bytes": 571,
+      "sha256": "a7b8cf9b7fda697dedc8a562bc9541ef80179dce7db1c1dae31fcea5d86d5895",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/prism_model_selector.js",
+      "bytes": 66133,
+      "sha256": "8d146379a540e1afd3c846968e5f600273e2c2f48da0994aedda7b90738cafde",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/public-api.js",
+      "bytes": 759,
+      "sha256": "f9be39d2ae5bfe1153137981687afa09f95703ecb48ab7afd175b211fe7e7ac1",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/register.js",
+      "bytes": 805,
+      "sha256": "fd143809f2142dd05a9ddcd9c0f0d79d0152c2648030196307aa8e115da3f87d",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/scan.js",
+      "bytes": 1085,
+      "sha256": "d3cf19ccc872f5296a024b1ffae49615b4bc3481e72313088b131cb7121994c6",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/state.js",
+      "bytes": 223,
+      "sha256": "deab0b77f54832b684c9f7ff938871a10e720daae0779ff48dd75b7f67c19caf",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/touch_model_menu/synth.js",
+      "bytes": 1602,
+      "sha256": "bbaaacca568b0bbde5f89daec9bb69488d5e7585ceff6056a858088f2544897c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/account_switcher.js",
+      "bytes": 102611,
+      "sha256": "10fc81f1efe61eded9e9c2729a73d3182b322d06dd98b5ed3c22abe02cf551b2",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/backup_restore.js",
+      "bytes": 37590,
+      "sha256": "6dcf6c8e88ec262f93fc52bfcb09b6222fc9bd40ae018646efff5e7288a8b0af",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/context_powertools.js",
+      "bytes": 70706,
+      "sha256": "0dc5ac4d92a813d0bbe3d11615009f2e774f928866712bb12bea13369dd957ee",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/conversation_actions.js",
+      "bytes": 1763,
+      "sha256": "f6442b4f7f197743249a4c53f6890c1f4e7fe9a22e3840eaa5388d9ccb31d9b3",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/desktop_visuals.js",
+      "bytes": 16100,
+      "sha256": "a7430ff2e4df537a37793c4d94b2b85aa8763b49f7663e2fda8723b5688b8498",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/env_settings.js",
+      "bytes": 30449,
+      "sha256": "0e6eb44e768e2d6dbc168df7b00bb9aa55142db523c016c8872ca3904bf059b5",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/gpu.js",
+      "bytes": 913,
+      "sha256": "cf44bbc8d5c1d6651574fdb411d74d2139fc58ee41807895c1dac624e24e6f63",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/model_catalog.js",
+      "bytes": 37834,
+      "sha256": "7079941d8ce8d0c2567aeb1fdb82103fb52136c1e948a42d69638e39e987ea0f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/net_quota_healer.js",
+      "bytes": 65218,
+      "sha256": "39e3b8079da31613694e5f6a3e9420a8ec37f1e5440184a4923eac4a0420df17",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/orchestrator_local.js",
+      "bytes": 4869,
+      "sha256": "a02359203754eb2bda40301461387dddc11decc397e9710e6362fcdf2cd0a9f4",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/pro_workbench.js",
+      "bytes": 38435,
+      "sha256": "80e58107ca73789c6651bd7705ac6179cd9c083af6e106deb01c1412e4bac476",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/public-api.js",
+      "bytes": 444,
+      "sha256": "115ce0655975ca2bdb8bfcd9cbbf45ab72703a2aafceb5d9b91f7430fb0bc3ab",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/quota_details.js",
+      "bytes": 3202,
+      "sha256": "7feb6305ef744fef8b644e106e1c6533702922dc7fe2b92e27f728d8592449de",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/settings_ui.js",
+      "bytes": 38635,
+      "sha256": "6be43c7c4933fcf253a8cc2fd530c39741b195b6359175898f2b44be0d8fe293",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/swipe_nav.js",
+      "bytes": 20676,
+      "sha256": "36552a0b3c4d77e28d7a531d7696180f5fba3cef9e241aa6bec4365f2adb7e24",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/system_prompts.js",
+      "bytes": 87472,
+      "sha256": "671bc259075ac5d7f05302c299a0024f1a8174f90d4672de1be26181b67de335",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/taps.js",
+      "bytes": 2655,
+      "sha256": "bf60d0cd99a049ad3faefbb02812ca86a2cd64d61359deed9441c11be7bd3393",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/task_store.js",
+      "bytes": 43747,
+      "sha256": "ab696d8c3c9bdc588970b960b7e0babd8ac144fb477e017d696e92dec0479fa9",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/usage_analytics.js",
+      "bytes": 49520,
+      "sha256": "b1b408315e04d2d6f3deb49920281ccd9afa118c9f9c209d15ef5d28f06f59e0",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/usage_export.js",
+      "bytes": 21421,
+      "sha256": "aa52a9014c7664416fd94784697c5bf2ae4a50aec51a4edd7654ba18cbdb628f",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/usage_repository.js",
+      "bytes": 46975,
+      "sha256": "e6ef47c0fed7e6d636ee7a75222442482a7906344fdfb0ff7fd4f861ae65ce58",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/viewport.js",
+      "bytes": 27476,
+      "sha256": "614a71573babaa82fd0a9a6ca2603c32c72e997dd8796be449cbd427a726b333",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/workbench_diff_git.js",
+      "bytes": 36881,
+      "sha256": "c43f3a56da67caf0e68720d750f2a87accc99e596d0fbd34be34d14b67e51a94",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src/patches/web_optimizations/workspace_store.js",
+      "bytes": 35862,
+      "sha256": "4a4ae7167e0a12d189ff269561a08149dcdddb618250df8b813c834db078615c",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/src.manifest",
+      "bytes": 3657,
+      "sha256": "5ee3e1a5eab8d46e609bb75b243e47130539c22e180881ed62f478f5b1db0f95",
+      "role": "source",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/account_avatar_hydration.test.mjs",
+      "bytes": 16077,
+      "sha256": "828e5dc151579f4f7c4b6d4c7be9eb41901bc72a8f7f30b021beb5e9473faba0",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/account_quota_missing.test.mjs",
+      "bytes": 4746,
+      "sha256": "633112d8b3207bedb75a5dc0cb7ad9c5de05962a4d9b4712212c8a4f7441ca9e",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/backup_restore_m3.test.mjs",
+      "bytes": 22912,
+      "sha256": "8696d9a6f18140baeaa4f60099e79911a21ea88823ee2acd2523350998eb8adb",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/context_auto_compression.test.mjs",
+      "bytes": 2626,
+      "sha256": "605665ee554341f5436ba1afa2a889b854339fc308c4320ba9cd1938a526e489",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/diff_worker_lifecycle.test.mjs",
+      "bytes": 2151,
+      "sha256": "5901a85859eeb9a43b2cce743c312df7180ce425b5e6b9a85e060ce90a1c3b92",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/env_settings.test.mjs",
+      "bytes": 18240,
+      "sha256": "8b37299ad40213bf58ccd2ecb484a7ca978f8b24399d64cb685496a3799ef42e",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/error_pane_scope.test.mjs",
+      "bytes": 5022,
+      "sha256": "4f1acd47ca85fb143794a02953338f692a486c9cb2a9233dd04d93384ec7035f",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/layout_responsive.test.mjs",
+      "bytes": 10767,
+      "sha256": "b96e313f10be4ea9fb883b10a6308d58846cc6cbb67fce58065e18483af9556f",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/m4_tasks_git.test.mjs",
+      "bytes": 29316,
+      "sha256": "6ad5da8456c0edc738b39faf048f5011213f6e5ff84efe32897b343b03ca4d52",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/model_catalog.test.mjs",
+      "bytes": 9361,
+      "sha256": "adc2cc760e7939ef72b265a453a6db7c3dedff932e72c5a667bc0c2acc3cfd88",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/net_quota_healer.test.mjs",
+      "bytes": 30568,
+      "sha256": "487a27f05aed48e2b4177a6a1757339059d6708e52b1002e322f2fc61cc2738e",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/orchestrator_local.test.mjs",
+      "bytes": 7345,
+      "sha256": "dfd2c10efbe54b663bb68843dbd0ae12ff041bba7b1556cf9b5a861dde607f1d",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/orchestrator_recovery.test.mjs",
+      "bytes": 6417,
+      "sha256": "27f35889180646a3fd8d43ea2224882613f7de368167affd39e7b6d6e442affb",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/prism_slider_physics.test.mjs",
+      "bytes": 4322,
+      "sha256": "2fc1bf6d292a75b3870e189ac740e6da726e08df93416b9a091c4d7041c191c5",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/pro_workbench_m4.test.mjs",
+      "bytes": 35593,
+      "sha256": "69d3a8848b34ec5c8781ab18629d78e4cbd6672e30a3208b639c48431d33113b",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/profile_plan_badge.test.mjs",
+      "bytes": 2059,
+      "sha256": "eed1e8c695d4330cc471c9a46c51d4805a76e5932696c13d1b2df38fecd323c8",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/prompt_composition.test.mjs",
+      "bytes": 39858,
+      "sha256": "e3efe0f94e2d776b6ee35d5d5eb4093ddd404204450dac2de7c9d6412ea2ae31",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/prompt_model_order.test.mjs",
+      "bytes": 1149,
+      "sha256": "1cb3edf74d323b2e6cdf4eef03c01650d013359e773ac56c0950b565f6db71d2",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/quota_response.test.mjs",
+      "bytes": 8085,
+      "sha256": "f210d8f016398805ca370aea1e011be7ff15f1ec67cec88820da553f578991c2",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/selftest.sh",
+      "bytes": 1532,
+      "sha256": "f21ee241101637b0c0aa18f0360889c92768a15a940dab3ef6d8f9ee88fcdd44",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/settings_action_target.test.mjs",
+      "bytes": 1368,
+      "sha256": "a887cb3ab6756bc8ccb985655636ee42e1e29c4d4be674461f2f135ebaa24a5e",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/settings_ui.test.mjs",
+      "bytes": 18232,
+      "sha256": "b748831f020501bb966895100a0901aa21755bc8bbc82fbde8a73dc730553822",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/task_deferred_rendering.test.mjs",
+      "bytes": 5723,
+      "sha256": "26a66ae254cdf67c2bbe1332ee319467ccf88689c05799c0d5125dd3103f6f46",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/task_output_bytes.test.mjs",
+      "bytes": 3379,
+      "sha256": "1cc61777ac32608cb430f293251b355c96711e44c8ddc3deb83622ad3465a60f",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/usage_analytics_m3.test.mjs",
+      "bytes": 29404,
+      "sha256": "a90c5b6f6019fce3539dc7fa9a51e95e197bd2c9b26b456c293b280140304987",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/workbench_async.test.mjs",
+      "bytes": 4643,
+      "sha256": "8d7ce974eb245933fa6163a211db11f4c0d69e970a7a8f813840dce329c56184",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/workbench_mobile_navigation.test.mjs",
+      "bytes": 954,
+      "sha256": "cba6d07963cfd676764b9f5829b15121d9a186c051b35be2339b553d0cf9c7c0",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/workbench_native_errors.test.mjs",
+      "bytes": 2617,
+      "sha256": "27992f542163897d61e12db55fabd89d86fa009c76e1e35f633c8ebee980b58d",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    },
+    {
+      "path": "web/tests/workbench_registration.test.mjs",
+      "bytes": 1376,
+      "sha256": "fe872bca7b26229edf15f233499f539839b7d05faa05516733c6f6092045fd01",
+      "role": "test",
+      "licenseExpression": "Apache-2.0"
+    }
+  ],
+  "fullApkBuildSource": false
+}

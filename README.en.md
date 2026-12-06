@@ -6,15 +6,15 @@
 
 Multiple accounts, configurable model roles, managed system prompts and a compact professional workbench.
 
-[Download public preview candidate v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [Earlier candidate v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[Download latest public preview v2.5.0-e4392687](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-e4392687) · [Previous candidate v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [Fixed baseline candidate v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## Downloads and versions
 
-**The local fixed baseline remains 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`); this publication does not promote it. v2.5.0-5755f472 is a public pre-release preview candidate, not a stable release. Complete-APK provenance, authentication, licensing and cross-device release gates remain open. Public r3/r4/r5 partial-source snapshots cannot rebuild the full APK. The new APK and SHA-256 sidecar use matching clean filenames and digest. GitHub’s “Source code” ZIP is not an installer.
+**The local fixed baseline remains 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`); this publication does not promote it. The latest public candidate `v2.5.0-e4392687` has SHA-256 `e4392687f2a16d2fbcb4a32e94e6f946201b5373291f2dec386477b84428c283` and is a Public Pre-release, not a Stable release. Stable-only release gates remain open. Public r3/r4/r5/r6 partial-source snapshots cannot rebuild the full APK. APK and SHA-256 sidecar filenames match. GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 
-- **Multiple accounts** — Manage and switch between signed-in accounts, and batch refresh saved profile details and available model quota without switching into each account. Plan tier is not included in this batch refresh.
+- **Multiple accounts** — Manage and switch between signed-in accounts, and batch refresh saved profile details, available model quota and available plan tier without switching accounts. Results depend on server data and each account’s existing saved authorization. The 23/23 tier-request HTTP 200 result and Xiaomi 11T upgrade were developer-reported earlier and not retested this round.
 - **System prompt management** — Create, name, edit and enable prompt profiles. Apply one dedicated rule per model family across reasoning levels, combine it with global prompts, and receive a warning for conflicting dedicated rules.
 - **Refined interface** — Consistent menus, buttons, model icons and compact spacing for wide and narrow layouts. Light and dark themes include optional seasonal snow, accumulation and frost effects.
 - **Orchestrator roles** — Choose available architect and engineer models and their reasoning levels separately. The engineer starts at the lowest supported level. Model availability depends on the account’s service entitlements.
@@ -31,7 +31,7 @@ These are MuMu development-build screenshots, privacy-masked using an image edit
 
 ### Multiple accounts and quota overview
 
-The account list supports **Refresh all** to update saved account names, avatars, email addresses and server-provided quota without switching accounts or signing in again. It uses each account’s already-saved authorization data; expired credentials may prevent an update. Plan tier is not included. Candidate `5755f472` passed a five-account batch-refresh check on MuMu without switching the active account or sending a model request.
+The account list supports **Refresh all** to update saved account names, avatars, email addresses, server-provided quota and available plan tier without switching accounts or signing in again. It uses each account’s existing saved authorization data; expired credentials may prevent an update. The reported 23/23 tier-related HTTP 200 result and Xiaomi 11T upgrade were not re-run for this publication.
 
 The **automatic account switching and resume on quota exhaustion** toggle is off by default. After an explicit server quota-exhaustion error, it selects a signed-in account with verifiable quota for the same model and invokes the native retry for the original conversation. Up to three accounts per task; retain the Orchestrator architect/executor configuration. Stop on unknown quota, unrelated errors or an uncertain retry result. **Actual cross-account generation following real quota exhaustion has not been tested.**
 
@@ -57,9 +57,7 @@ The **automatic account switching and resume on quota exhaustion** toggle is off
 
 ## Partial open source
 
-New: [r4 quota-failover source and tests](r4/README.md) and [r5 2a78213e locale source and tests](r5/README.md). The original r3 and r4 snapshots remain unchanged.
-
-The public **r3 subset contains nine client source/test files: six interface modules and three tests**. The original snapshot remains under `r3/`. This is not a complete Android project and cannot build the full APK on its own.
+Public source snapshots r3, r4 and r5 remain unchanged. The new [r6/e4392687 partial-source snapshot](r6/README.md) contains 371 allowlisted source/test files plus integrity and provenance records. It is not a complete Android project and cannot build the full APK on its own.
 
 - [Partial source, omitted dependencies and recorded checks](docs/PARTIAL_SOURCE.md)
 - [Source provenance](r3/source/SOURCE_PROVENANCE.md)

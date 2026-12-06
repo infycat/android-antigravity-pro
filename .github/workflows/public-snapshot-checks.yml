@@ -21,15 +21,22 @@ jobs:
           node-version: "22"
       - name: Verify frozen snapshot manifests
         run: python tools/verify_snapshot_manifests.py
-      - name: Verify public release record and checksum sidecar
+      - name: Verify public release records and checksum sidecars
         run: python tools/verify_public_release_record.py
       - name: Test release metadata validation
         run: python -m unittest tools.tests.test_public_release_record
       - name: Check JavaScript and module syntax in published snapshots
         shell: bash
         run: |
-          find r3 r4 r5 -type f \( -name '*.js' -o -name '*.mjs' \) -print0 | xargs -0 -n1 node --check
-      - name: Run complete standalone quota failover suites
+          find r3 r4 r5 r6 -type f \( -name '*.js' -o -name '*.mjs' \) -print0 | xargs -0 -n1 node --check
+      - name: Run standalone quota-failover and available r6 source suites
+        shell: bash
         run: |
           node r4/source/web/tests/quota_failover.test.mjs
           node r5/source/web/tests/quota_failover.test.mjs
+          mapfile -t available_tests < <(find r6/web/tests -type f -name '*.test.mjs' \
+            ! -name 'desktop_visuals.test.mjs' \
+            ! -name 'profile_plan_badge.test.mjs' \
+            ! -name 'pro_workbench_m4.test.mjs' \
+            ! -name 'orchestrator_recovery.test.mjs' | sort)
+          node --test --test-concurrency=1 "${available_tests[@]}"

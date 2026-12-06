@@ -1,3 +1,19 @@
+## 2026-12-07 — e4392687 public pre-release preview
+
+- Published `v2.5.0-e4392687` as a Public Pre-release; the local fixed baseline remains `2a78213e` and older releases are retained.
+- Added portrait/landscape/tablet/short-viewport layout corrections, saved-account tier refresh and avatar hydration, and reasoning-slider interaction/starfield refinements.
+- Published the reviewed r6 partial-source snapshot; it cannot build the full APK. Stable-only release gates remain open.
+- This publication round verified APK/core hashes, APK hygiene, 207 Node tests, Java suite exit 0, 9 public-release tests, source export and source-checkout exit 0. Four upstream-dependent suites remain unavailable.
+- The Xiaomi 11T upgrade result and 23/23 tier HTTP 200 result were previously reported by the developer and were not retested in this publication round. Real quota-exhaustion cross-account generation remains untested.
+
+## 2026-12-07 — e4392687 公開預覽候選版
+
+- 發佈 `v2.5.0-e4392687` Public Pre-release；本機固定基準仍為 `2a78213e`，舊版保留。
+- 更新直屏／橫屏／平板／短視口佈局、已儲存帳戶方案等級刷新與頭像補載，以及推理滑桿互動／星空效果。
+- 公開 r6 部分源碼快照，不能建置完整 APK；Stable 專用閘門仍未結案。
+- 本輪核對 APK／核心雜湊、APK 衛生、207 項 Node、Java suite exit 0、9 項公開發佈測試、源碼匯出及 checkout exit 0。四個依賴未公開上游資產的測試仍未執行。
+- 小米 11T 升級與 23/23 方案 HTTP 200 為開發者先前回報，本輪未重測；真實額度耗盡跨帳戶生成未測。
+
 ## 2026-12-07 — 公開預覽候選與多帳戶批次刷新 / Public preview and batch account refresh
 
 - 公開 Pre-release `v2.5.0-5755f472`，新增已儲存帳戶基本資料與可取得額度的批次刷新，不必逐一切換帳戶。方案等級不在此刷新範圍。

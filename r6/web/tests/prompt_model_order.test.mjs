@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+const source=fs.readFileSync(process.env.AGY_ORDER_SOURCE||new URL('../src/patches/web_optimizations/system_prompts.js',import.meta.url),'utf8');const start=source.indexOf('    function buildSavePayload(ed, disableConflictIds) {'),end=source.indexOf('    function handleConflictFailure',start);assert.ok(start>=0&&end>start);
+const payload=new Function('groups','catalog',source.slice(start,end)+'return buildSavePayload;')([{name:'Neon',ids:['a','b','c']},{name:'Argon',ids:['d']}],[{id:'a'},{id:'b'},{id:'c'},{id:'d'}]);
+test('unchanged save preserves model order and unknown IDs',()=>{const ed={models:['c','unknown','a','b'],families:['Neon'],content:'original'};assert.deepEqual(payload(ed).models,ed.models);assert.equal(payload(ed).content,'original');});
+test('actual condition edits remove excluded IDs and append new IDs without reordering retained ones',()=>{assert.deepEqual(payload({models:['c','a'],families:['Neon','Argon']}).models,['c','a','b','d']);assert.deepEqual(payload({models:['c','d'],families:['Argon']}).models,['d']);});

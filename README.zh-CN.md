@@ -6,15 +6,15 @@
 
 多账号切换、模型角色配置、可管理的系统提示词，以及紧凑的专业工作台。
 
-[下载公开预览候选版 v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [旧版候选 v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[下载最新公开预览候选版 v2.5.0-e4392687](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-e4392687) · [前一候选 v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [固定基准候选 v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## 下载与版本
 
-**目前本机固定基准仍为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）；本次公开预览候选为 `5755f472`，没有升级固定基准。v2.5.0-5755f472 是公开 Pre-release，不是稳定正式版。完整 APK 来源、认证安全、授权及跨设备发布闸门仍未结案；公开的 r3/r4/r5 部分源码不能重建完整 APK。新 APK 与 SHA-256 sidecar 使用相符的干净文件名与摘要。GitHub“Source code”ZIP不是安装包。
+**目前本机固定基准仍为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）；最新公开预览候选为 `e4392687`（SHA-256 `e4392687f2a16d2fbcb4a32e94e6f946201b5373291f2dec386477b84428c283`），没有升级固定基准。`v2.5.0-e4392687` 是 Public Pre-release，不是 Stable；Stable 专用发布闸门仍未结案。公开 r3/r4/r5/r6 部分源码不能重建完整 APK。APK 与 SHA-256 sidecar 文件名相符。
 
 ## Pro 有什么不同？
 
-- **多账号管理** — 管理及切换已登录账号，并批次刷新已保存账号的基本资料和可取得额度，无需逐一切换；方案等级不在本次批次刷新范围内。
+- **多账号管理** — 管理及切换已登录账号，并批次刷新已保存账号的基本资料、可取得额度与可获取的方案等级，无需逐一切换；数据取决于服务端及已保存授权。
 - **系统提示词管理** — 新增、命名、编辑与启停提示词；按模型家族应用专用规则，跨推理等级共用，并可叠加全局提示词。同模型的专用规则设有冲突提示。
 - **升级界面** — 统一菜单、按钮、模型图标与紧凑间距，兼顾横向大屏与窄屏；提供明暗外观与可开关的季节飘雪、积雪及霜花效果。
 - **Orchestrator 角色配置** — 分别选择架构师与工程师可用的模型及推理等级，工程师以最低支持等级作为初始默认值。实际可选模型取决于账号服务权益。
@@ -55,9 +55,7 @@
 
 ## 开源范围
 
-新增 [r4 额度切换增量四档源码／测试](r4/README.md) 和 [r5 2a78213e 多语言增量源码／测试](r5/README.md)，原 r3、r4 快照保持不变。
-
-目前公开 **r3 九个部分客户端源码文件（六个界面模块、三个测试）**，原始快照保存在 `r3/`。这不是完整 Android 项目，不能单独构建完整 APK。
+r3、r4、r5 历史快照保持不变；新增 [r6／e4392687 部分源代码快照](r6/README.md)，含 371 个 allowlist 源码／测试档及必要核对文件。它不是完整 Android 项目，不能单独构建完整 APK。
 
 - [部分源码、依赖省略与已执行检查](docs/PARTIAL_SOURCE.md)
 - [来源声明](r3/source/SOURCE_PROVENANCE.md)

@@ -4,6 +4,10 @@
 
 The published r3, r4 and r5 snapshots are historical exports. Their manifests use different field names and path roots. Do not rewrite those files to make the schemas look uniform: their recorded hashes and source history are part of the snapshot evidence. `tools/verify_snapshot_manifests.py` adapts each known format and checks the declared file sizes and SHA-256 values.
 
+## Published r6 example
+
+`r6/PACKAGE_MANIFEST.json` uses schema version 2 for candidate `e4392687`, with `baseSnapshot: r5-2a78213e`, the unchanged baseline APK hash and `fullApkBuildSource: false`. It covers every delivered r6 file except the manifest itself. The 371 source-export entries are independently listed in `r6/SOURCE_EXPORT.json`; its export-time `published:false` field records the state when the exporter ran.
+
 ## New snapshots
 
 New snapshots should use `schemaVersion: 2` and one `entries` array. Paths are relative to the snapshot directory; list every delivered payload file other than the manifest itself exactly once. Keep legal documents in the payload list, but distinguish their role from source code.

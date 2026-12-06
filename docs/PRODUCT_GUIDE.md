@@ -30,7 +30,7 @@ flowchart TD
 
 ### 多帳戶與額度切換
 
-在設定的帳戶入口新增或切換已登入帳戶，查看服務端可取得的方案與 Gemini／Claude-GPT 額度組；「刷新全部」會使用已保存的授權資料批次更新所有帳戶的名稱、頭像、Email 與可取得額度，不必逐一切換或重新登入。授權失效時該帳戶可能無法更新；方案等級不在此批次刷新欄位內。灰色／未知不是有可用額度。5小時與每週比例分開顯示，不能從34%推算剩餘token或方案倍率。歷史7／30天token統計則是已發生的消耗，與剩餘權益池不同。
+在設定的帳戶入口新增或切換已登入帳戶，查看服務端可取得的方案與 Gemini／Claude-GPT 額度組；「刷新全部」會使用已保存的授權資料批次更新所有帳戶的名稱、頭像、Email 與可取得額度，不必逐一切換或重新登入。授權失效時該帳戶可能無法更新；本候選已加入可取得方案等級的批次刷新；資料依服務端及已保存授權可用性而定。灰色／未知不是有可用額度。5小時與每週比例分開顯示，不能從34%推算剩餘token或方案倍率。歷史7／30天token統計則是已發生的消耗，與剩餘權益池不同。
 
 「額度不足自動切換帳戶並續跑」預設關閉；手動開啟後只處理原生明確分類的長期額度不足，不把登入、地區、過濾、網路或超額點數錯誤當成切換理由。候選帳戶需有新鮮、有效且為正的對應額度資訊；原模型／兩角色必須仍可用。同任務最多三個帳戶，包含原帳戶。會保留同一對話與原生重試，不重新貼送原問題。未知狀態、背景工作衝突或續跑是否送出不明就停止，避免重複送出。真實耗盡額度後跨帳戶生成仍未實測。
 
@@ -52,7 +52,7 @@ flowchart TD
 
 ### 安裝、更新與問題回報
 
-最新候選 APK 位於 [v2.5.0-5755f472 公開 Pre-release](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472)，不是穩定正式版；本機固定基準仍為 2a78213e。完整 APK 公開閘門尚未結案。候選 APK 與 sidecar 使用相符檔名；公開 r3/r4/r5 部分源碼不能重建完整 APK。Source code ZIP不是安裝檔。穩定版發布後只從本倉庫 Releases 的 Assets 下載，核對版本與已驗證 SHA-256 後安裝；正常更新使用同包名與正式簽章覆蓋安裝，先備份資料，不透過解除安裝保留登入。
+最新候選 APK 位於 [v2.5.0-e4392687 公開 Pre-release](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-e4392687)，不是穩定正式版；本機固定基準仍為 2a78213e。完整 APK 公開閘門尚未結案。候選 APK 與 sidecar 使用相符檔名；公開 r3/r4/r5/r6 部分源碼不能重建完整 APK。Source code ZIP不是安裝檔。穩定版發布後只從本倉庫 Releases 的 Assets 下載，核對版本與已驗證 SHA-256 後安裝；正常更新使用同包名與正式簽章覆蓋安裝，先備份資料，不透過解除安裝保留登入。
 
 無法啟動時先記錄版本、Android版本、ABI、是否Root、WebView版本與錯誤碼；工具未ready先查看環境狀態；額度未知不提供推算值；帳戶權益錯誤以服務端回報為準。回報前遮蔽頭像、名字、郵箱、對話、提示詞及權杖，不公開完整登入檔或私鑰。提交[Issues](https://github.com/infycat/android-antigravity-pro/issues)。
 
@@ -98,4 +98,4 @@ The main-area workbench has scrollable workspace, task and changes/Git tabs plus
 
 Provider icons, the rainbow Orchestrator A, compact responsive controls, light/dark themes and optional snow/snow accumulation/frost form the enhanced interface. Sound and volume are separately configurable. The target includes rooted and non-rooted Android devices; Root/Shizuku provide optional privileged system operations, not ordinary-chat prerequisites. Tool installation readiness is separate from root status. See [compatibility](COMPATIBILITY.md) for the actual minimum OS and architecture limits.
 
-The latest public preview APK is [v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472), not a stable release; the local fixed baseline remains 2a78213e. Complete-APK release gates remain open. The public r3/r4/r5 partial source cannot rebuild the full APK. Source ZIPs are not installers. After a stable release, download from Release Assets and verify an independently confirmed SHA-256. Preserve data through same-package/same-signer updates, not uninstall/reinstall. Issue reports should include app/Android/ABI/WebView versions and error codes, with identities, conversations, prompts and credentials removed.
+The latest public preview APK is [v2.5.0-e4392687](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-e4392687), not a stable release; the local fixed baseline remains 2a78213e. Complete-APK release gates remain open. The public r3/r4/r5/r6 partial source cannot rebuild the full APK. Source ZIPs are not installers. After a stable release, download from Release Assets and verify an independently confirmed SHA-256. Preserve data through same-package/same-signer updates, not uninstall/reinstall. Issue reports should include app/Android/ABI/WebView versions and error codes, with identities, conversations, prompts and credentials removed.

@@ -1,8 +1,12 @@
+## Latest snapshot — r6 / e4392687 (2026-12-07)
+
+The public r6 partial-source snapshot contains 371 allowlisted exported source/test files plus review, provenance and integrity records. It is not a complete Android build tree and cannot reproduce the APK. The source export and independent checkout verification both exited 0: 67 JavaScript syntax files and 25 available web tests passed; four upstream-dependent suites were unavailable and are not counted as passed. The Xiaomi 11T result is a prior developer report, not a re-test in this publication round. The local fixed baseline remains `2a78213e`; r3/r4/r5 remain unchanged.
+
 ## 2026-12-06 最新狀態 / Current status
 
-目前本機固定基準仍為 2.5.0／2a78213e；公開預覽候選 `v2.5.0-5755f472` 不會升級固定基準。GitHub Pre-release 不是穩定正式版；完整 APK 來源、認證安全、授權與跨裝置發布閘門仍未結案。r3/r4/r5 是不同時點的不可變部分源碼快照，不能重建完整 APK。新候選已在 MuMu 驗收五帳戶批次刷新；真實耗盡額度後的跨帳戶生成未實測。
+歷史狀態（5755f472 發佈時）：本機固定基準為 2.5.0／2a78213e；該候選不升級固定基準。GitHub Pre-release 不是穩定正式版；完整 APK 來源、認證安全、授權與跨裝置發布閘門仍未結案。r3/r4/r5 是不同時點的不可變部分源碼快照，不能重建完整 APK。新候選已在 MuMu 驗收五帳戶批次刷新；真實耗盡額度後的跨帳戶生成未實測。
 
-The local fixed baseline remains 2.5.0/2a78213e; public preview candidate `v2.5.0-5755f472` does not promote it. The GitHub pre-release is not a stable release; complete-APK provenance, authentication, licensing and cross-device release gates remain open. Immutable r3/r4/r5 partial-source snapshots cannot rebuild the full APK. The new candidate passed a five-account batch-refresh check on MuMu. Real cross-account generation after quota exhaustion is untested.
+Historical status at the 5755f472 publication: the local fixed baseline was 2.5.0/2a78213e; that candidate did not promote it. The GitHub pre-release is not a stable release; complete-APK provenance, authentication, licensing and cross-device release gates remain open. Immutable r3/r4/r5 partial-source snapshots cannot rebuild the full APK. The new candidate passed a five-account batch-refresh check on MuMu. Real cross-account generation after quota exhaustion is untested.
 
 # 部分源碼說明 / Partial source
 
@@ -29,7 +33,7 @@ The local fixed baseline remains 2.5.0/2a78213e; public preview candidate `v2.5.
 - [檢查結果與限制](../r3/CHECK_RESULTS.md)
 - [逐檔來源聲明](../r3/source/SOURCE_PROVENANCE.md)
 
-從儲存庫根目錄執行 `python tools/verify_snapshot_manifests.py` 可核對三個快照的列檔大小與 SHA-256。GitHub Actions 另外檢查 r3/r4/r5 的 `.js`／`.mjs` 語法及完整獨立 r4/r5 測試。r3 的兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。這些檢查不建置 APK、不操作裝置或呼叫模型。
+從儲存庫根目錄執行 `python tools/verify_snapshot_manifests.py` 可核對四個快照的列檔大小與 SHA-256。GitHub Actions 檢查 r3/r4/r5/r6 的 `.js`／`.mjs` 語法、r4 回歸，以及 r6 可用的 25 個測試；四個依賴保留上游資產的 suite 不執行、不計為通過。r3 的兩個設定整合案例與兩份缺相依完整 suite **未執行，不算通過**。這些檢查不建置 APK、不操作裝置或呼叫模型。
 
 ## 私密資料與發佈界線
 
