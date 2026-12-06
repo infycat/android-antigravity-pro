@@ -10,7 +10,7 @@
 
 ## 下載與版本
 
-**目前本機固定基準為 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。此 APK 已附加到 [GitHub Release 草稿](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-848cba1644caf96775d6)，但草稿尚未發布，因此附件目前不能作為公開下載連結；正式 APK 尚未公開發佈。發佈後請從 Releases 的 Assets 下載 `.apk`，不要把「Source code」ZIP 當成安裝包。
+**目前本機固定基準為 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。此版本的增量部分源碼見 [r5](r5/README.md)；它與 r3、r4 一樣不是完整 APK 建置樹。正式 APK 尚未公開發佈；請以 [Releases](https://github.com/infycat/android-antigravity-pro/releases) 頁面實際列出的版本與附件為準，不要把 GitHub「Source code」ZIP 當成安裝包。
 
 ## Pro 有什麼不同？
 
@@ -55,7 +55,7 @@
 
 ## 開源範圍
 
-目前公開 **r3 九檔部分客戶端源碼**（原始快照保存在 `r3/`），以及 [r4 額度切換增量四檔源碼／測試](r4/README.md)。這不是完整 Android 專案，不能單獨建置完整 APK。
+目前公開 **r3 九檔部分客戶端源碼**（原始快照保存在 `r3/`）、[r4 額度切換增量四檔源碼／測試](r4/README.md)，以及 [r5 對應 2a78213e 的多語系增量源碼／測試](r5/README.md)。這不是完整 Android 專案，不能單獨建置完整 APK。
 
 - [部分源碼、相依省略與已執行檢查](docs/PARTIAL_SOURCE.md)
 - [來源聲明](r3/source/SOURCE_PROVENANCE.md)

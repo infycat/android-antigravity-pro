@@ -10,7 +10,7 @@ Multiple accounts, configurable model roles, managed system prompts and a compac
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). This APK is attached to the [GitHub release draft](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-848cba1644caf96775d6), but the draft is unpublished, so its asset is not a public download. No official APK has been publicly released. Once released, download the `.apk` from Release Assets; GitHub’s “Source code” ZIP is not an installer.
+**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it is not a complete APK build tree. No official APK is publicly released. Use the [Releases](https://github.com/infycat/android-antigravity-pro/releases) page for versions and assets actually listed there; GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 
@@ -55,7 +55,7 @@ New **automatic account switching and resume on quota exhaustion** toggle (off b
 
 ## Partial open source
 
-New: [r4 quota-failover source and tests](r4/README.md), containing two original implementations and two test files. The original r3 snapshot remains unchanged.
+New: [r4 quota-failover source and tests](r4/README.md) and [r5 2a78213e locale source and tests](r5/README.md). The original r3 and r4 snapshots remain unchanged.
 
 The public **r3 subset contains nine client source/test files: six interface modules and three tests**. The original snapshot remains under `r3/`. This is not a complete Android project and cannot build the full APK on its own.
 

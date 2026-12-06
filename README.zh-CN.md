@@ -10,7 +10,7 @@
 
 ## 下载与版本
 
-**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。此 APK 已附加到 [GitHub Release 草稿](https://github.com/infycat/android-antigravity-pro/releases/tag/untagged-848cba1644caf96775d6)，但草稿尚未发布，因此附件暂不可公开下载；正式 APK 尚未公开发布。发布后请从 Releases 的 Assets 下载 `.apk`，不要把 GitHub 的“Source code”ZIP 当成安装包。
+**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。对应的增量部分源码见 [r5](r5/README.md)；与 r3、r4 一样，它不是完整 APK 建置树。正式 APK 尚未公开发布；版本与附件以 [Releases](https://github.com/infycat/android-antigravity-pro/releases) 页面实际列出的内容为准，GitHub“Source code”ZIP 不是安装包。
 
 ## Pro 有什么不同？
 
@@ -55,7 +55,7 @@
 
 ## 开源范围
 
-新增 [r4 额度切换增量四档源码／测试](r4/README.md)，原 r3 快照保持不变。
+新增 [r4 额度切换增量四档源码／测试](r4/README.md) 和 [r5 2a78213e 多语言增量源码／测试](r5/README.md)，原 r3、r4 快照保持不变。
 
 目前公开 **r3 九个部分客户端源码文件（六个界面模块、三个测试）**，原始快照保存在 `r3/`。这不是完整 Android 项目，不能单独构建完整 APK。
 

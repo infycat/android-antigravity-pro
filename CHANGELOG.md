@@ -1,17 +1,17 @@
-## 2.5.0 / 2a78213e — 最新候選與固定基準 / Latest candidate and local baseline
+## 2.5.0 / 2a78213e — 本機固定基準與 r5 部分源碼 / Local baseline and r5 partial source
 
 - 已通過既有 MuMu 零生成驗收的 2a78213e 現為本機唯讀固定基準；58b433ed 與其他舊固定副本保留。
-- 2a78213e APK 已附加到 GitHub Release 草稿；草稿尚未發布，因此附件不是公開下載。
+- 公開 r5 增量：額度切換區塊多語系文案與對應合成測試；完整 APK 仍未公開，Releases 頁目前沒有版本附件。
 - 英文介面下額度不足自動切換區塊文案與無障礙名稱即時更新；桌面／窄屏及冷重啟驗收沿用該候選收據。
 - 真實額度耗盡後的跨帳戶生成仍未實測，正式公開閘門未全部完成。
 
-2a78213e, covered by the existing MuMu zero-generation acceptance, is now the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The APK is attached to an unpublished GitHub release draft, so it is not publicly downloadable. Locale-aware quota-failover labels/accessibility text, desktop/narrow layouts and cold-restart checks are included in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and public release gates remain open.
+2a78213e, covered by existing MuMu zero-generation acceptance, is the local read-only fixed baseline; 58b433ed and older fixed copies remain intact. The public r5 increment contains locale-aware quota-failover UI text and synthetic tests. No APK is publicly released or downloadable from Releases. Desktop/narrow layouts and cold-restart checks are in the existing candidate evidence. Real quota-exhaustion cross-account generation remains untested and complete-APK release gates remain open.
 
 ## 2026-12-06 Documentation / 文件更新（當時狀態，歷史紀錄）
 
 當時補充三語 Orchestrator 官方與本地角色差異、Android 有無 Root 目標與實際 API／ABI 邊界、產品使用指南及 Mermaid 架構文件。後續候選與固定基準請以本檔最新 2a78213e 項目和 README 為準。
 
-This earlier documentation-only entry is historical. Refer to the latest 2a78213e entry above for the current local baseline and draft status.
+This earlier documentation-only entry is historical. Refer to the latest 2a78213e entry above for the current local baseline and public-release status.
 
 # Changelog
 

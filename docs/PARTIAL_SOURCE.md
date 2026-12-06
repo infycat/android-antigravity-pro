@@ -1,8 +1,8 @@
 ## 2026-12-06 更新 / Update
 
-新增 [r4 額度切換增量](../r4/README.md)：兩份原創實作與兩份測試；原 r3 不變。內部 APK 版本為 2.5.0/e00a36a5，完整 APK 公開條件仍未結案；目前沒有公開 APK 下載。尚未實測真實耗盡額度後的跨帳戶生成，請勿把零生成／設定／隔離持久化 PASS 當成真實生成結果。下方 r3 的九檔說明保持原快照範圍，不是整個儲存庫目前新增檔案數。
+新增 [r4 額度切換增量](../r4/README.md)：兩份原創實作與兩份測試；[r5 對應 2a78213e 的多語系增量](../r5/README.md)：一份介面實作及一份合成測試。r3、r4 位元組保持不變。完整 APK 公開條件仍未結案；目前沒有公開 APK 下載。尚未實測真實耗盡額度後的跨帳戶生成，請勿把零生成／設定／隔離持久化 PASS 當成真實生成結果。下方 r3 的九檔說明保持原快照範圍，不是整個儲存庫目前新增檔案數。
 
-Added the four-file r4 incremental source snapshot; original r3 is unchanged. Internal APK version: 2.5.0/e00a36a5. APK public-release gates remain open, and there is no public APK download. Actual cross-account generation after real quota exhaustion is untested. Zero-generation simulation, settings and isolated persistence results are narrower evidence.
+Added the four-file r4 incremental source snapshot and the two-file r5 locale increment corresponding to local baseline 2a78213e; r3 and r4 are unchanged. Complete APK release gates remain open, and there is no public APK download. Actual cross-account generation after real quota exhaustion is untested. Zero-generation simulation, settings and isolated persistence results are narrower evidence.
 
 # 部分源碼說明 / Partial source
 

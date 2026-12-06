@@ -1,0 +1,27 @@
+{
+  "snapshot": "r5-2a78213e",
+  "date": "2026-12-06",
+  "kind": "incremental-partial-source-not-complete-apk-source",
+  "baseSnapshot": "r4-e00a36a5",
+  "apkSha256": "2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea",
+  "codeFiles": {
+    "source/web/src/patches/web_optimizations/quota_failover.js": {
+      "sha256": "d49a7f2edaccb546bacb9ae142c4c38bf68dabf829b232e9e5b59803d275835a",
+      "bytes": 8289
+    },
+    "source/web/tests/quota_failover.test.mjs": {
+      "sha256": "33980f6c3e78d4775113b7a9487eee9d23b5d6e28f091ad122ece062675524a1",
+      "bytes": 9225
+    },
+    "LICENSE": {
+      "sha256": "8d8d2cf79af9a91ef15495930c25a28072ba50ddac622be2194de5ee30896e88",
+      "bytes": 10340
+    },
+    "NOTICE": {
+      "sha256": "59e2be303fb9db0d299da02e093d599c0f29ca40e413c260101814a967b55d1d",
+      "bytes": 2137
+    }
+  },
+  "realExhaustionCrossAccountGenerationTested": false,
+  "publicApkRelease": false
+}
