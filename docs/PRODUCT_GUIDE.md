@@ -52,7 +52,7 @@ flowchart TD
 
 ### 安裝、更新與問題回報
 
-GitHub 目前有公開 Pre-release 候選 APK，但不是穩定正式版；完整 APK 公開閘門尚未結案。APK 與舊版封存 APK 的 checksum sidecar 檔名均與各自附件不符，APK sidecar 另含內部建置標籤；r4 部分源碼 ZIP sidecar 檔名相符。修正前不要依賴兩個 APK sidecar 驗證安裝檔。Source code ZIP不是安裝檔。穩定版發布後只從本倉庫 Releases 的 Assets 下載，核對版本與已驗證 SHA-256 後安裝；正常更新使用同包名與正式簽章覆蓋安裝，先備份資料，不透過解除安裝保留登入。
+GitHub 目前有公開 Pre-release 候選 APK，但不是穩定正式版；完整 APK 公開閘門尚未結案。APK、舊版封存 APK 與 r4 部分源碼 ZIP 的 checksum sidecar 檔名及 SHA-256 均已與下載附件核對一致。Source code ZIP不是安裝檔。穩定版發布後只從本倉庫 Releases 的 Assets 下載，核對版本與已驗證 SHA-256 後安裝；正常更新使用同包名與正式簽章覆蓋安裝，先備份資料，不透過解除安裝保留登入。
 
 無法啟動時先記錄版本、Android版本、ABI、是否Root、WebView版本與錯誤碼；工具未ready先查看環境狀態；額度未知不提供推算值；帳戶權益錯誤以服務端回報為準。回報前遮蔽頭像、名字、郵箱、對話、提示詞及權杖，不公開完整登入檔或私鑰。提交[Issues](https://github.com/infycat/android-antigravity-pro/issues)。
 
@@ -76,7 +76,7 @@ Pro表示Android客户端增强，不是Google AI Pro／Ultra订阅，也不增�
 
 统一供应商图标、Orchestrator彩虹A、紧凑布局和明暗主题，季节效果包含飘雪／积雪／霜花及开关；提示音与音量独立设置。目标覆盖有Root与无Root的Android设备，Root／Shizuku只用于已授权的额外系统操作；工具链未安装与Root状态是不同问题。当前最低系统及ABI要求见[兼容性](COMPATIBILITY.md)。
 
-GitHub目前有公开Pre-release候选APK，但不是稳定正式版；完整APK发布闸门尚未结案。APK与旧版封存APK的checksum sidecar文件名均与各自附件不符，APK sidecar另含内部构建标签；r4部分源码ZIP sidecar文件名相符。修正前不要依赖两个APK sidecar验证安装包。Source code不是安装包。稳定版发布后从Releases Assets下载并校验已验证的SHA-256；同包名／签名覆盖更新以保留数据，不先卸载。回报问题应包含应用版本、Android／ABI、WebView及错误码，先遮盖身份、对话和提示词，不上传凭证或签名私钥。
+GitHub目前有公开Pre-release候选APK，但不是稳定正式版；完整APK发布闸门尚未结案。APK、旧版封存APK与r4部分源码ZIP的checksum sidecar文件名及SHA-256均已与下载附件核对一致。Source code不是安装包。稳定版发布后从Releases Assets下载并校验已验证的SHA-256；同包名／签名覆盖更新以保留数据，不先卸载。回报问题应包含应用版本、Android／ABI、WebView及错误码，先遮盖身份、对话和提示词，不上传凭证或签名私钥。
 
 ## English
 
@@ -98,4 +98,4 @@ The main-area workbench has scrollable workspace, task and changes/Git tabs plus
 
 Provider icons, the rainbow Orchestrator A, compact responsive controls, light/dark themes and optional snow/snow accumulation/frost form the enhanced interface. Sound and volume are separately configurable. The target includes rooted and non-rooted Android devices; Root/Shizuku provide optional privileged system operations, not ordinary-chat prerequisites. Tool installation readiness is separate from root status. See [compatibility](COMPATIBILITY.md) for the actual minimum OS and architecture limits.
 
-GitHub currently has a public pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. The APK and archived-APK checksum sidecars record filenames that differ from their respective assets; the APK sidecar also contains an internal build label. The r4 source ZIP sidecar filename matches its asset. Do not rely on the two APK sidecars to verify the installer until corrected. Source ZIPs are not installers. After a stable release, download from Release Assets and verify an independently confirmed SHA-256. Preserve data through same-package/same-signer updates, not uninstall/reinstall. Issue reports should include app/Android/ABI/WebView versions and error codes, with identities, conversations, prompts and credentials removed.
+GitHub currently has a public pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. The APK, archived APK and r4 source ZIP checksum sidecars now use matching asset filenames, and their SHA-256 values were checked against downloaded assets. Source ZIPs are not installers. After a stable release, download from Release Assets and verify an independently confirmed SHA-256. Preserve data through same-package/same-signer updates, not uninstall/reinstall. Issue reports should include app/Android/ABI/WebView versions and error codes, with identities, conversations, prompts and credentials removed.

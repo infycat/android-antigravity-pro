@@ -1,16 +1,16 @@
 ## 2026-12-06 最新狀態 / Current status
 
-目前本機固定基準為 2.5.0／2a78213e，對應的增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 [v2.5.0／2a78213e Pre-release 候選](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e)，其中含 APK 附件；它不是穩定正式版，完整 APK 的來源、認證安全、授權及裝置發布閘門尚未全部結案。該 tag 指向部分源碼提交 `1098e0b`，不是可重建完整 APK 的來源樹。APK 與舊版封存 APK 的 checksum sidecar 內檔名均與各自附件不符；APK sidecar 另含內部建置識別。r4 部分源碼 ZIP sidecar 檔名相符。修正前勿依賴兩個 APK sidecar 作檔名式驗證。真實耗盡額度後的跨帳戶生成仍未實測。零生成模擬與隔離持久化結果不等於真實生成驗收。
+目前本機固定基準為 2.5.0／2a78213e，對應的增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 [v2.5.0／2a78213e Pre-release 候選](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e)，其中含 APK 附件；它不是穩定正式版，完整 APK 的來源、認證安全、授權及裝置發布閘門尚未全部結案。該 tag 指向部分源碼提交 `1098e0b`，不是可重建完整 APK 的來源樹。APK、舊版封存 APK 與 r4 源碼 ZIP 的 checksum sidecar 檔名均已修正，且 SHA-256 已與下載附件核對一致。真實耗盡額度後的跨帳戶生成仍未實測。零生成模擬與隔離持久化結果不等於真實生成驗收。
 
 The current local fixed baseline is 2.5.0/2a78213e and its incremental partial-source snapshot is [r5](../r5/README.md). GitHub has a public [v2.5.0/2a78213e pre-release candidate](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) with an APK asset; it is not a stable release. Complete-APK provenance, authentication, licensing and device-release gates remain open. Its tag points to partial-source commit `1098e0b`, not a complete APK build tree. The APK and archived-APK checksum sidecars record filenames that differ from their respective assets; the APK sidecar also contains an internal build label. The r4 source ZIP sidecar filename matches its asset. Do not rely on the two APK sidecars for filename-based verification until corrected. Real cross-account generation after quota exhaustion is untested; zero-generation simulation and isolated persistence are not substitutes.
 
 # APK 版本與下載 / APK releases and downloads
 
-本儲存庫是 Antigravity Pro 的下載入口。現有公開候選 APK 位於 [v2.5.0／2a78213e Pre-release](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e)；穩定正式版仍未通過完整發布閘門。候選版 tag 與 APK 完整建置來源不同，且 checksum sidecar 目前不適合檔名式驗證。所有版本索引仍見 [Releases](https://github.com/infycat/android-antigravity-pro/releases)。
+本儲存庫是 Antigravity Pro 的下載入口。現有公開候選 APK 位於 [v2.5.0／2a78213e Pre-release](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e)；穩定正式版仍未通過完整發布閘門。候選版 tag 與 APK 完整建置來源不同，且 checksum sidecar 已修正並與附件核對一致。所有版本索引仍見 [Releases](https://github.com/infycat/android-antigravity-pro/releases)。
 
 ## 給使用者
 
-目前候選 APK 可在上述 Pre-release 的 Assets 取得，但它不是穩定正式版；checksum sidecar 修正並獨立核對前，勿把其檔名式驗證當成通過。穩定正式版發佈後，再從 Releases Assets 下載 APK，核對版本／SHA-256、Android／架構需求及已驗證裝置。Source code ZIP 只包含本儲存庫的部分源碼與文件，不是安裝包。
+目前候選 APK 可在上述 Pre-release 的 Assets 取得，但它不是穩定正式版；checksum sidecar 已修正，檔名及 SHA-256 均與下載附件核對一致。穩定正式版發佈後，再從 Releases Assets 下載 APK，核對版本／SHA-256、Android／架構需求及已驗證裝置。Source code ZIP 只包含本儲存庫的部分源碼與文件，不是安裝包。
 
 穩定版發佈後，最新穩定版入口使用 `https://github.com/infycat/android-antigravity-pro/releases/latest`；首版之前不把這個尚無目標的網址當成可下載連結。
 
@@ -28,7 +28,7 @@ The current local fixed baseline is 2.5.0/2a78213e and its incremental partial-s
 
 ## English
 
-GitHub has a public [v2.5.0/2a78213e pre-release candidate](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) with an APK asset, but it is not a stable release. Complete-APK gates remain open. Its tag points to partial-source commit `1098e0b`, not a complete APK build tree. The checksum sidecar embeds a mismatched filename and an internal build identifier; do not use it for filename-based verification until corrected. The Releases index remains the canonical version list.
+GitHub has a public [v2.5.0/2a78213e pre-release candidate](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) with an APK asset, but it is not a stable release. Complete-APK gates remain open. Its tag points to partial-source commit `1098e0b`, not a complete APK build tree. The APK, archived APK and r4 source ZIP checksum sidecars now use matching asset filenames and their hashes were checked against downloaded assets. The Releases index remains the canonical version list.
 
 Each future release must clear its provenance/redistribution, authentication security, signing and applicable device checks. Identify the actual build revision separately from this partial-source snapshot when they differ. Publish a new version/tag with bilingual notes, platform requirements, verified support, limitations, filename, byte size and SHA-256. Attach the APK and checksum, then independently download and verify the assets before updating stable links and the changelog. Keep older versions intact and require explicit publication authorization.
 

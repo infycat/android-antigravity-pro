@@ -10,7 +10,7 @@
 
 ## 下載與版本
 
-**目前本機固定基準為 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。GitHub 有一個公開 Pre-release 候選版及 APK 附件，但它不是穩定正式版；完整 APK 的來源與發布閘門仍未結案。其增量部分源碼見 [r5](r5/README.md)，與 r3、r4 一樣不能重建完整 APK。該 Release 的 APK 與舊版封存 APK 校驗 sidecar 內檔名均與各自附件不符；APK 校驗檔另含內部建置標籤。r4 部分源碼 ZIP 的校驗檔名相符。修正前不要依賴兩個 APK sidecar 做檔名式驗證。GitHub「Source code」ZIP 不是安裝包。
+**目前本機固定基準為 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。GitHub 有一個公開 Pre-release 候選版及 APK 附件，但它不是穩定正式版；完整 APK 的來源與發布閘門仍未結案。其增量部分源碼見 [r5](r5/README.md)，與 r3、r4 一樣不能重建完整 APK。Release 中 APK、舊版封存 APK 與 r4 部分源碼 ZIP 的 SHA-256 sidecar 均已修正檔名並與下載附件逐位元組核對一致。GitHub「Source code」ZIP 不是安裝包。
 
 ## Pro 有什麼不同？
 

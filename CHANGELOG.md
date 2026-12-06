@@ -1,13 +1,19 @@
 # Changelog / 更新紀錄
 
+## 2026-12-06 — Pre-release checksum correction / 預覽版校驗修正
+
+- 修正現有公開 Pre-release 的雙語狀態文字，明確標示它是公開預覽候選而非穩定正式版；保留 APK、舊版封存 APK、r4 源碼及 Pre-release 標記。
+- 重傳 APK 與封存 APK 的 SHA-256 sidecar，檔名與附件一致、移除內部建置標籤；對三個 sidecar（含 r4 ZIP）及實際下載附件重新核對。
+- Corrected the bilingual release status and both APK checksum sidecars. The public candidate remains a pre-release; APK files and the r4 source archive were retained. All three sidecar hashes and filenames were checked against downloaded assets.
+
 ## 2026-12-06 — 公開倉庫維護 / Public repository maintenance
 
-- 對齊三語首頁、產品指南、架構圖及發布說明：遠端存在公開 Pre-release APK 候選，但不是穩定正式版；Release 文字誤稱「草稿／尚未公開」，APK 與封存 APK 的 checksum sidecar 檔名均不符各自附件，APK sidecar 另含內部建置識別；r4 ZIP sidecar 檔名相符。
+- 對齊三語首頁、產品指南、架構圖及發布說明：遠端存在公開 Pre-release APK 候選，但不是穩定正式版；截至該提交，Release 文字誤稱「草稿／尚未公開」，APK 與封存 APK 的 checksum sidecar 檔名均不符各自附件並含內部建置識別；r4 ZIP sidecar 檔名相符。以上 Release 問題已由後續項目修正。
 - 新增 r3／r4／r5 封存快照雜湊驗證與 GitHub Actions；檢查 `.js`／`.mjs` 語法及可獨立測試，不偽裝成完整 APK 建置。
 - Workflow 採用支援 Node.js 24 的官方 Actions 版本，消除舊版執行環境棄用警告。
 - 對四張公開預覽 PNG 作無損重新編碼，像素完全相同，連結名稱不變。
 
-Aligned public APK status across the three READMEs, product guide, architecture and release docs: a public pre-release candidate exists, while its body incorrectly calls it a draft/not public. The APK and archived-APK checksum sidecars record filenames that differ from their assets; the APK sidecar also contains an internal build label. The r4 source ZIP sidecar filename matches its asset. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
+Aligned public APK status across the three READMEs, product guide, architecture and release docs: a public pre-release candidate exists, while at that commit its body incorrectly called it a draft/not public. The APK and archived-APK checksum sidecars recorded mismatched filenames; the APK sidecar also contained an internal build label. The r4 source ZIP sidecar filename matched its asset. Those release issues were corrected in the subsequent entry above. Added hash verification for frozen r3/r4/r5 snapshots and a source-only GitHub Actions workflow. Losslessly recompressed four preview PNGs with identical decoded pixels.
 
 ## 2.5.0 / 2a78213e — 本機固定基準與 r5 部分源碼 / Local baseline and r5 partial source
 
