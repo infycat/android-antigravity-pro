@@ -1,4 +1,4 @@
-<h1><img src="docs/images/antigravity-mark.png" width="36" height="36" align="center" alt="Antigravity" /> Antigravity Pro</h1>
+<h1><img src="docs/images/antigravity-mark.png" width="32" align="middle" alt="Antigravity" /> Antigravity Pro</h1>
 
 [繁體中文](README.md) · [English](README.en.md)
 
