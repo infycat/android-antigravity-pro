@@ -21,6 +21,10 @@ jobs:
           node-version: "22"
       - name: Verify frozen snapshot manifests
         run: python tools/verify_snapshot_manifests.py
+      - name: Verify public release record and checksum sidecar
+        run: python tools/verify_public_release_record.py
+      - name: Test release metadata validation
+        run: python -m unittest tools.tests.test_public_release_record
       - name: Check JavaScript and module syntax in published snapshots
         shell: bash
         run: |

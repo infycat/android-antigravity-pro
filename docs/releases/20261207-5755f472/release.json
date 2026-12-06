@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "tag": "v2.5.0-5755f472",
+  "version": "2.5.0",
+  "candidate": "5755f472",
+  "releaseType": "public-prerelease-preview",
+  "stableRelease": false,
+  "fixedBaseline": {
+    "version": "2.5.0",
+    "candidate": "2a78213e",
+    "sha256": "2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea",
+    "promoted": false
+  },
+  "apk": {
+    "filename": "Antigravity-Pro-v2.5.0-5755f472-android.apk",
+    "bytes": 165061728,
+    "sha256": "5755f47281df5074a8754081ee238a1ac5d64a49c33032b9485d9aabdbd918f3"
+  },
+  "verification": {
+    "environment": "MuMu Android API 35",
+    "savedAccountsRefreshed": 5,
+    "http200Count": 5,
+    "activeAccountPreserved": true,
+    "savedAccountIdsPreserved": true,
+    "activeAuthorizationFileUnchanged": true,
+    "modelRequests": 0,
+    "manualRefreshBypassedCooldown": true
+  },
+  "limitations": [
+    "Plan tier is not included in batch refresh.",
+    "Real quota-exhaustion cross-account generation has not been tested.",
+    "Only MuMu/API 35 was validated; broad Android device support is not established.",
+    "The public r3/r4/r5 partial-source snapshots cannot rebuild this full APK.",
+    "Complete-APK provenance, authentication security, redistribution licensing and cross-device release gates remain open."
+  ]
+}

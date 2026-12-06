@@ -6,15 +6,15 @@
 
 Multiple accounts, configurable model roles, managed system prompts and a compact professional workbench.
 
-[View public candidate pre-release v2.5.0](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[Download public preview candidate v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [Earlier candidate v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## Downloads and versions
 
-**The current local fixed baseline is 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`). GitHub currently has a public pre-release candidate with an APK asset, but it is not a stable release; complete-APK provenance and release gates remain open. Its incremental partial source is in [r5](r5/README.md); like r3 and r4, it cannot rebuild the APK. The APK, archived APK and r4 source ZIP checksum sidecars now use matching asset filenames and their hashes were independently checked against downloaded assets. GitHub’s “Source code” ZIP is not an installer.
+**The local fixed baseline remains 2.5.0/2a78213e** (SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`); this publication does not promote it. v2.5.0-5755f472 is a public pre-release preview candidate, not a stable release. Complete-APK provenance, authentication, licensing and cross-device release gates remain open. Public r3/r4/r5 partial-source snapshots cannot rebuild the full APK. The new APK and SHA-256 sidecar use matching clean filenames and digest. GitHub’s “Source code” ZIP is not an installer.
 
 ## What makes it Pro?
 
-- **Multiple accounts** — Manage and switch between signed-in accounts in one app, with available plan and model quota status for each account.
+- **Multiple accounts** — Manage and switch between signed-in accounts, and batch refresh saved profile details and available model quota without switching into each account. Plan tier is not included in this batch refresh.
 - **System prompt management** — Create, name, edit and enable prompt profiles. Apply one dedicated rule per model family across reasoning levels, combine it with global prompts, and receive a warning for conflicting dedicated rules.
 - **Refined interface** — Consistent menus, buttons, model icons and compact spacing for wide and narrow layouts. Light and dark themes include optional seasonal snow, accumulation and frost effects.
 - **Orchestrator roles** — Choose available architect and engineer models and their reasoning levels separately. The engineer starts at the lowest supported level. Model availability depends on the account’s service entitlements.
@@ -31,7 +31,9 @@ These are MuMu development-build screenshots, privacy-masked using an image edit
 
 ### Multiple accounts and quota overview
 
-New **automatic account switching and resume on quota exhaustion** toggle (off by default): after an explicit server quota-exhaustion error, select a signed-in account with verifiable quota for the same model and invoke the native retry for the original conversation. Up to three accounts per task; retain the Orchestrator architect/executor configuration. Stop on unknown quota, unrelated errors or an uncertain retry result. **Actual cross-account generation following real quota exhaustion has not been tested.** Completed checks cover zero-generation simulation, settings and isolated preference persistence through cold restart.
+The account list supports **Refresh all** to update saved account names, avatars, email addresses and server-provided quota without switching accounts or signing in again. It uses each account’s already-saved authorization data; expired credentials may prevent an update. Plan tier is not included. Candidate `5755f472` passed a five-account batch-refresh check on MuMu without switching the active account or sending a model request.
+
+The **automatic account switching and resume on quota exhaustion** toggle is off by default. After an explicit server quota-exhaustion error, it selects a signed-in account with verifiable quota for the same model and invokes the native retry for the original conversation. Up to three accounts per task; retain the Orchestrator architect/executor configuration. Stop on unknown quota, unrelated errors or an uncertain retry result. **Actual cross-account generation following real quota exhaustion has not been tested.**
 
 ![Multiple accounts and quota overview](docs/images/accounts-failover-e00a36a5-redacted.png)
 

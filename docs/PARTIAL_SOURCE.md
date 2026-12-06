@@ -1,8 +1,8 @@
 ## 2026-12-06 最新狀態 / Current status
 
-目前本機固定基準為 2.5.0／2a78213e，最新增量部分源碼為 [r5](../r5/README.md)。GitHub 有公開的 v2.5.0／2a78213e Pre-release APK 候選，但不是穩定正式版；完整 APK 公開閘門仍未結案。APK、舊版封存 APK 與 r4 部分源碼 ZIP 的 checksum sidecar 檔名均已修正，SHA-256 與下載附件核對一致。真實耗盡額度後的跨帳戶生成未實測。r3、r4、r5 是不同時點的不可變部分源碼快照，下方 r3 九檔介紹只描述 r3 範圍。
+目前本機固定基準仍為 2.5.0／2a78213e；公開預覽候選 `v2.5.0-5755f472` 不會升級固定基準。GitHub Pre-release 不是穩定正式版；完整 APK 來源、認證安全、授權與跨裝置發布閘門仍未結案。r3/r4/r5 是不同時點的不可變部分源碼快照，不能重建完整 APK。新候選已在 MuMu 驗收五帳戶批次刷新；真實耗盡額度後的跨帳戶生成未實測。
 
-The current local fixed baseline is 2.5.0/2a78213e and the latest incremental partial-source snapshot is [r5](../r5/README.md). GitHub has a public v2.5.0/2a78213e pre-release APK candidate, but it is not a stable release and complete-APK release gates remain open. The APK, archived APK and r4 source ZIP checksum sidecars now use matching asset filenames, and their SHA-256 values were checked against downloaded assets. Real cross-account generation after quota exhaustion is untested. r3, r4 and r5 are immutable source snapshots from different points in time.
+The local fixed baseline remains 2.5.0/2a78213e; public preview candidate `v2.5.0-5755f472` does not promote it. The GitHub pre-release is not a stable release; complete-APK provenance, authentication, licensing and cross-device release gates remain open. Immutable r3/r4/r5 partial-source snapshots cannot rebuild the full APK. The new candidate passed a five-account batch-refresh check on MuMu. Real cross-account generation after quota exhaustion is untested.
 
 # 部分源碼說明 / Partial source
 
@@ -10,7 +10,7 @@ The current local fixed baseline is 2.5.0/2a78213e and the latest incremental pa
 
 維護者：[infycat](https://github.com/infycat) · r3／r4：[Apache-2.0](../LICENSE) · [NOTICE](../NOTICE) · r5 兩個程式／測試檔：Apache-2.0 或 [MIT](../r5/LICENSE-MIT)（二選一）
 
-這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。GitHub 目前有公開 Pre-release 候選 APK；它不是穩定正式版，APK 與封存 APK sidecar 已修正並核對一致。**
+這是 Antigravity Pro 的 **r3 九檔部分客戶端源碼**：六個介面模組與三個測試，附來源與相依說明。**這不是完整應用程式源碼，不能單獨建置或執行完整 Android APK。GitHub 公開預覽候選 `v2.5.0-5755f472` 不是穩定正式版；完整 APK 發布閘門仍未結案。**
 
 ## 公開內容
 
@@ -41,7 +41,7 @@ r3/ 的 README／NOTICE／CHECK_RESULTS 保留封裝準備當時的原文；mani
 
 ## English
 
-This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree. A public pre-release APK candidate exists, but it is not a stable release; its checksum sidecar filename does not match the APK asset.
+This repository publishes immutable partial-source snapshots. r3/r4 use the included Apache-2.0 LICENSE and NOTICE; the two code/test files listed in r5/PACKAGE_MANIFEST.json are dual-licensed Apache-2.0 or MIT, at the recipient's option. See r5/LICENSE-MIT and r5/SOURCE_PROVENANCE.md for scope. This is not a standalone Android application or complete APK build tree. Public pre-release APK candidates are previews, not stable releases; release asset filenames and SHA-256 sidecars are checked separately from the partial-source snapshot manifests.
 
 The original 19-file snapshot is preserved under `r3/`; the nine code/test files are unchanged. See the dependency omissions, runnable source-only checks and per-file provenance linked above. Prior results cover nine syntax checks and eight runnable SettingsUI cases; omitted integration cases and workbench/usage suites are not counted as passed. The r3 manifest's `published:false` and its preparation wording record the export-time state, not the current public visibility of r3; frozen snapshot files remain unchanged.
 

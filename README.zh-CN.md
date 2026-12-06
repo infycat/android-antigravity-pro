@@ -6,15 +6,15 @@
 
 多账号切换、模型角色配置、可管理的系统提示词，以及紧凑的专业工作台。
 
-[查看公开候选版 Pre-release v2.5.0](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
+[下载公开预览候选版 v2.5.0-5755f472](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-5755f472) · [旧版候选 v2.5.0-2a78213e](https://github.com/infycat/android-antigravity-pro/releases/tag/v2.5.0-2a78213e) · [Issues](https://github.com/infycat/android-antigravity-pro/issues)
 
 ## 下载与版本
 
-**目前本机固定基准为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）。GitHub 目前有公开 Pre-release 候选版和 APK 附件，但不是稳定正式版；完整 APK 来源与发布闸门尚未结案。增量部分源码见 [r5](r5/README.md)，与 r3、r4 一样不能重建完整 APK。Release 中 APK、旧版封存 APK 与 r4 部分源码 ZIP 的 SHA-256 sidecar 均已修正档名，并与下载附件逐位元组核对一致。GitHub“Source code”ZIP 不是安装包。
+**目前本机固定基准仍为 2.5.0／2a78213e**（SHA-256 `2a78213e1c815988daa9b6551e53fb018f81905ece0d403ee74fe5b3658d2cea`）；本次公开预览候选为 `5755f472`，没有升级固定基准。v2.5.0-5755f472 是公开 Pre-release，不是稳定正式版。完整 APK 来源、认证安全、授权及跨设备发布闸门仍未结案；公开的 r3/r4/r5 部分源码不能重建完整 APK。新 APK 与 SHA-256 sidecar 使用相符的干净文件名与摘要。GitHub“Source code”ZIP不是安装包。
 
 ## Pro 有什么不同？
 
-- **多账号管理** — 在同一应用中管理及切换已登录账号，查看各账号可取得的方案与模型额度状态。
+- **多账号管理** — 管理及切换已登录账号，并批次刷新已保存账号的基本资料和可取得额度，无需逐一切换；方案等级不在本次批次刷新范围内。
 - **系统提示词管理** — 新增、命名、编辑与启停提示词；按模型家族应用专用规则，跨推理等级共用，并可叠加全局提示词。同模型的专用规则设有冲突提示。
 - **升级界面** — 统一菜单、按钮、模型图标与紧凑间距，兼顾横向大屏与窄屏；提供明暗外观与可开关的季节飘雪、积雪及霜花效果。
 - **Orchestrator 角色配置** — 分别选择架构师与工程师可用的模型及推理等级，工程师以最低支持等级作为初始默认值。实际可选模型取决于账号服务权益。

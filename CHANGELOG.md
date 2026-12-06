@@ -1,3 +1,11 @@
+## 2026-12-07 — 公開預覽候選與多帳戶批次刷新 / Public preview and batch account refresh
+
+- 公開 Pre-release `v2.5.0-5755f472`，新增已儲存帳戶基本資料與可取得額度的批次刷新，不必逐一切換帳戶。方案等級不在此刷新範圍。
+- MuMu/API 35 驗收 5 個帳戶更新成功，活躍帳戶與其授權檔未變，未送模型請求。真實額度耗盡後跨帳戶生成未測。
+- 本機固定基準維持 `2a78213e`；本倉庫公開的 r3/r4/r5 是部分源碼，不能重建完整 APK。此版本是預覽候選，不是穩定正式版。
+
+Published public pre-release `v2.5.0-5755f472` with batch refresh of saved account profile details and available quota, without switching accounts. Plan tier is not included. Five accounts passed on MuMu/API 35; the active account and its authorization file remained unchanged, and no model request was sent. Real cross-account generation after quota exhaustion remains untested. The local fixed baseline stays `2a78213e`. Public r3/r4/r5 are partial source and cannot rebuild the full APK. This is a preview candidate, not a stable release.
+
 # Changelog / 更新紀錄
 
 ## 2026-12-06 — Pre-release checksum correction / 預覽版校驗修正
