@@ -89,6 +89,18 @@ See the [CHANGELOG](CHANGELOG.md) for the full record.
 
 The interface screenshots show a development build, with avatars, names, email addresses, private prompts, and conversation titles redacted. Redaction may alter local visual details; the screenshots are for feature and appearance preview only and are not acceptance evidence for the official APK. The Xiaomi 11T in-place upgrade result was reported by the developer earlier and was not retested when the latest candidate was published.
 
+**Main interface and appearance (snow theme)**
+
+![Main interface and appearance, private content redacted](docs/images/appearance-redacted.png)
+
+**System prompt management**
+
+![System prompt management, private content redacted](docs/images/system-prompts-redacted.png)
+
+**Multiple accounts and usage**
+
+![Multiple accounts and usage, private content redacted](docs/images/accounts-redacted.png)
+
 ## Usage and feature details
 
 - [Product guide: accounts, official/local Orchestrator, prompts, workbench, usage, and notifications](docs/PRODUCT_GUIDE.md)

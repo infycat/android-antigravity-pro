@@ -89,6 +89,18 @@ Antigravity Pro 是非官方社群開發的 Android 客戶端增強版本，把�
 
 介面截圖為開發版本畫面，已遮蔽頭像、姓名、郵箱、私人提示詞與對話標題。遮蔽處理可能改變局部畫面細節；供功能及外觀預覽，並非正式 APK 驗收證據。小米 11T 覆蓋升級結果為開發者先前回報，最新候選版發佈時未重測。
 
+**主介面與外觀（雪景主題）**
+
+![主介面與外觀，私人內容已遮蔽](docs/images/appearance-redacted.png)
+
+**系統提示詞管理**
+
+![系統提示詞管理，私人內容已遮蔽](docs/images/system-prompts-redacted.png)
+
+**多帳戶與用量**
+
+![多帳戶與用量，私人內容已遮蔽](docs/images/accounts-redacted.png)
+
 ## 使用與功能詳解
 
 - [產品使用指南：帳戶、官方／本地 Orchestrator、提示詞、工作台、用量與通知](docs/PRODUCT_GUIDE.md)
