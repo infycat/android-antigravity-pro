@@ -97,9 +97,6 @@ The interface screenshots show a development build, with avatars, names, email a
 
 ![System prompt management, private content redacted](docs/images/system-prompts-redacted.png)
 
-**Multiple accounts and usage**
-
-![Multiple accounts and usage, private content redacted](docs/images/accounts-redacted.png)
 
 ## Usage and feature details
 

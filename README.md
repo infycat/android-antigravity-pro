@@ -97,9 +97,6 @@ Antigravity Pro 是非官方社群開發的 Android 客戶端增強版本，把�
 
 ![系統提示詞管理，私人內容已遮蔽](docs/images/system-prompts-redacted.png)
 
-**多帳戶與用量**
-
-![多帳戶與用量，私人內容已遮蔽](docs/images/accounts-redacted.png)
 
 ## 使用與功能詳解
 
