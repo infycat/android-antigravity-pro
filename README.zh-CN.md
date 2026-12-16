@@ -106,6 +106,7 @@ Antigravity Pro 是非官方社区开发的 Android 客户端增强版本，把�
 - [产品使用指南：账号、官方／本地 Orchestrator、提示词、工作台、用量与通知](docs/PRODUCT_GUIDE.md)
 - [Android 兼容性、ABI、Root／Shizuku 与已验证范围](docs/COMPATIBILITY.md)
 - [更新记录](CHANGELOG.md)
+- [架构说明](docs/ARCHITECTURE.md) · [部分开源范围](docs/PARTIAL_SOURCE.md) · [发布流程](docs/RELEASING.md) · [r6 部分源码](r6/README.md)
 
 无法启动时，先记录应用版本、Android 版本、ABI、是否 Root、WebView 版本与错误码；工具未 ready 时先查看运行环境状态；账号权益错误以服务端回报为准。
 

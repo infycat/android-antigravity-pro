@@ -106,6 +106,7 @@ The interface screenshots show a development build, with avatars, names, email a
 - [Product guide: accounts, official/local Orchestrator, prompts, workbench, usage, and notifications](docs/PRODUCT_GUIDE.md)
 - [Android compatibility, ABI, Root / Shizuku, and verified scope](docs/COMPATIBILITY.md)
 - [Changelog](CHANGELOG.md)
+- [Architecture](docs/ARCHITECTURE.md) · [Partial open-source scope](docs/PARTIAL_SOURCE.md) · [Release process](docs/RELEASING.md) · [r6 partial source](r6/README.md)
 
 If the app fails to start, first record the app version, Android version, ABI, whether the device is rooted, the WebView version, and any error code; if tools are not ready, check the runtime environment status first; account entitlement errors are governed by the server's response.
 
